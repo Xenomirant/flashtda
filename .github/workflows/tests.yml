@@ -88,12 +88,15 @@ jobs:
           path: dist
       - name: Exercise installed wheel and inference
         shell: bash
+        env:
+          PLATFORM: ${{ matrix.os }}
+          BACKENDS: ${{ matrix.backend }}
         run: |
-          if [[ "${{ matrix.os }}" == ubuntu-24.04 && "${{ matrix.backend }}" == *torch* ]]; then
+          if [[ "$PLATFORM" == ubuntu-24.04 && "$BACKENDS" == *torch* ]]; then
             python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
           fi
           for wheel in dist/flashtda-*.whl; do
-            python -m pip install "$wheel[${{ matrix.backend }}]"
+            python -m pip install "${wheel}[${BACKENDS}]"
           done
           python -I tests/check_install.py "${{ matrix.backend }}"
           for backend in $(echo "${{ matrix.backend }}" | tr ',' ' '); do

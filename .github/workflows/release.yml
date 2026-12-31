@@ -34,7 +34,7 @@ jobs:
           sha256sum -c SHA256SUMS
           version=$(python3 -c 'import glob; (file,) = glob.glob("flashtda-*.whl"); print(file.split("-")[1])')
           gh release create "v$version" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-            --draft --title "FlashTDA $version" --generate-notes *.whl *.tar.gz SHA256SUMS
+            --draft --title "FlashTDA $version" --generate-notes ./*.whl ./*.tar.gz SHA256SUMS
   pypi:
     if: inputs.destination == 'pypi'
     needs: verify

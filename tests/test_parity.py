@@ -15,6 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1] / "flashtda"
 
 # modules of one backend only
 ONE_BACKEND = {
+    "adaptive": "jax",  # statically bounded H1 retries inside JIT
     "bounds": "jax",   # static bounds of the kernels: calibration, enlargement on overflow
     "static": "jax",   # one cloud with static shapes, for use inside jit
     "morse": "torch",  # the middle degree of volumes on critical cells; JAX keeps the clique kernel until it is ported (cubical_pairs(kernel="torch"))
@@ -22,6 +23,8 @@ ONE_BACKEND = {
 
 # public names of one backend only: module -> (only in PyTorch, only in JAX)
 NAMES = {
+    # Torch modules own graph state. JAX compiles the shared functional API with jit.
+    "geometry": ({"H1Loss", "H2Loss"}, set()),
     # the middle degree of volumes with static bounds (for `static` and `bounds`)
     # the pairs of a batch through one hand-over to the PyTorch kernels (PyTorch takes batches in `cubical_pairs` itself)
     "cubical": (set(), {"static_h1_pairs", "volume_sizes", "cubical_pairs_batch", "cubical_bars_batch"}),
