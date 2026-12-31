@@ -116,9 +116,14 @@ def highlight(sweep):
     alt = (f"Median wall time for {min(sweep):,} to {max(sweep):,} point clouds on a log scale. "
            f"At {max(sweep):,} clouds Ripser++ took {t['Ripser++']:,.2f} ms, GUDHI {t['GUDHI']:.2f} ms, "
            f"FlashTDA PyTorch {t['PyTorch']:.2f} ms and FlashTDA JAX {t['JAX']:.2f} ms.")
+    chart = picture("docs/figures/gpu-comparison", alt)
     return (f"**Up to {peaks['JAX']:.0f}× faster in JAX and {peaks['PyTorch']:.0f}× in PyTorch** "
-            f"for batches of 64-point clouds [vs. GUDHI CPU pairing]({link}).\n\n"
-            f'<a href="{link}">\n' + picture("docs/figures/gpu-comparison", alt) + "\n</a>")
+            f"than [GUDHI CPU pairing]({link}) on batches of 64-point clouds.\n\n"
+            f'<a href="{link}">\n{chart}\n</a>\n\n'
+            f"On an H100, the BF16 loop loss and gradient for {max(sweep):,} clouds took "
+            f"**{t['JAX']:.2f} ms in JAX** and **{t['PyTorch']:.2f} ms in PyTorch**, "
+            f"compared with {t['GUDHI']:.2f} ms using GUDHI. "
+            f"[Full benchmark results]({link})")
 
 
 def scaling_chart(sweep, heading, palette):

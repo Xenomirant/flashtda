@@ -2,10 +2,11 @@
 
 [PyTorch](#pytorch) · [JAX](#jax) · [Installation options](deployment.md)
 
-Start with GPU-enabled PyTorch or JAX. Install the [preview wheel](https://github.com/Xenomirant/flashtda/releases/tag/v0.1.0) in the same environment as your model.
+Start with GPU-enabled PyTorch or JAX. In the same environment, install [FlashTDA from PyPI](https://pypi.org/project/flashtda/) with the extra for your framework.
 
 ```sh
-python -m pip install 'numpy>=2' https://github.com/Xenomirant/flashtda/releases/download/v0.1.0/flashtda-0.1.0-py3-none-any.whl
+python -m pip install "flashtda[torch]"  # PyTorch
+python -m pip install "flashtda[jax]"    # JAX
 ```
 
 PyTorch CUDA kernels come with the wheel. For JAX, install the [matching CUDA add-on](deployment.md#jax-cuda).
