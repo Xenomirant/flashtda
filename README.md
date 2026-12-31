@@ -11,15 +11,17 @@ loss = task_loss + weight * h1_loss(teacher_features, student_features)
 ## Performance
 
 <!-- highlight -->
-Compute the topological loss **up to 109× faster in JAX and 64× faster in PyTorch** compared with [GUDHI CPU pairing](docs/library-comparison.md#batch-scaling).
+Compute the topological loss **up to 99× faster in JAX and 60× faster in PyTorch** compared with [GUDHI CPU pairing](docs/library-comparison.md#gpu-comparison).
 
-<a href="docs/library-comparison.md#batch-scaling">
+<a href="docs/library-comparison.md#gpu-comparison">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/h1-benchmark-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/figures/h1-benchmark.svg">
-  <img alt="Median wall time for 128 to 4,096 point clouds on a log scale. At 4,096 clouds GUDHI took 672.90 ms, FlashTDA PyTorch 14.99 ms and FlashTDA JAX 8.11 ms." src="docs/figures/h1-benchmark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/gpu-comparison-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/figures/gpu-comparison.svg">
+  <img alt="Median wall time for 8 to 4,096 point clouds on a log scale. At 4,096 clouds Ripser++ took 29,729.43 ms, GUDHI 704.60 ms, FlashTDA PyTorch 12.99 ms and FlashTDA JAX 7.15 ms." src="docs/figures/gpu-comparison.svg">
 </picture>
 </a>
+
+Each cloud has 64 points. [Ripser++](docs/library-comparison.md#gpu-comparison) uses the GPU one cloud at a time. FlashTDA processes the batch together.
 <!-- /highlight -->
 
 [Compare H1 and H2 across batch sizes](docs/library-comparison.md) · [Enable CUDA Graphs in PyTorch](docs/prepared.md)

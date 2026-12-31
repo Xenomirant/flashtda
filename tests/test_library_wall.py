@@ -1,4 +1,4 @@
-"""GUDHI's diagram values must map to the actual endpoint edges on ties."""
+"""Benchmark adapters must map diagram values back to endpoint edges on ties."""
 from pathlib import Path
 
 import numpy as np
@@ -29,4 +29,41 @@ def test_gudhi_tied_edges(monkeypatch, dim):
     expected = np.zeros_like(distances)
     expected[0] = -1  # owned by a different worker
     expected[1, m-3, m-1] = expected[1, 0, 1] = 1
+    np.testing.assert_array_equal(counts, expected)
+
+
+@pytest.mark.parametrize("dim", [1, 2])
+def test_ripserpp_rank_mapping(monkeypatch, dim):
+    """Test the packed input and structured barcode adapter without requiring a GPU."""
+    import sys
+    from types import SimpleNamespace
+
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[1] / "benchmarks"))
+    import bench_library_wall as bench
+
+    n = 64 // dim
+    u, v = np.triu_indices(n, 1)
+    # Only (0, 1) is out of order. Every other edge is tied.
+    distances = np.zeros((2, n, n), dtype="f")
+    distances[0, 0, 1] = distances[0, 1, 0] = 1
+    counts = np.full_like(distances, -1.)
+    for name, value in dict(shared=distances, counts=counts, triangle={dim: (u, v)}).items():
+        monkeypatch.setattr(bench, name, value, raising=False)
+    packed = []
+
+    def run(options, matrix):
+        assert options == f"--format lower-distance --dim {dim}"
+        packed.append(matrix)
+        if len(packed) == 2:
+            return {dim: np.array([])}
+        bars = np.array([(1, len(u))], dtype=[("birth", "f4"), ("death", "f4")])
+        return {dim: bars}
+
+    monkeypatch.setitem(sys.modules, "ripserplusplus", SimpleNamespace(run=run))
+    bench.pair(("Ripser++", dim, 0, 2))
+    # Lower triangle starts with (1,0), (2,0), (2,1).
+    np.testing.assert_array_equal(packed[0][:3], [len(u), 1, n-1])
+    np.testing.assert_array_equal(packed[1][:3], [1, 2, n])
+    expected = np.zeros_like(counts)
+    expected[0, 0, 1:3] = 1
     np.testing.assert_array_equal(counts, expected)

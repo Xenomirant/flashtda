@@ -27,22 +27,39 @@ def init(distances, weights, ready):
     ready.put(True)
 
 
+def ripserpp_diagrams(ranked, dim):
+    """Run the GPU binding once per cloud, using its packed input format."""
+    import ripserplusplus
+
+    lower = np.tril_indices(ranked.shape[-1], -1)
+    for matrix in ranked:
+        bars = ripserplusplus.run(f"--format lower-distance --dim {dim}", matrix[lower])[dim]
+        # The binding returns a structured array, or an unstructured empty array.
+        if len(bars):
+            yield np.column_stack((bars["birth"], bars["death"]))
+        else:
+            yield np.empty((0, 2))
+
+
 def pair(job):
     method, dim, start, end = job
     n = 64//dim
     matrices = np.frombuffer(shared, np.float32, count=end*n*n).reshape(-1, n, n)[start:]
     hist = np.frombuffer(counts, np.float32, count=end*n*n).reshape(-1, n, n)[start:]
     hist.fill(0)
-    if method == "GUDHI":
-        # RipsPersistence returns filtration values. Encode the input edge
+    if method in ("GUDHI", "Ripser++"):
+        # Both libraries return filtration values. Encode the input edge
         # order exactly so tied values cannot be mapped back to the wrong edge.
         u, v = triangle[dim]
         order = np.argsort(matrices[:, u, v], axis=1, kind="stable")
         ranked = np.zeros_like(matrices)
         k = np.arange(len(matrices))[:, None]
         ranked[k, u[order], v[order]] = ranked[k, v[order], u[order]] = np.arange(1, len(u)+1)
-        diagrams = gudhi[dim].transform(ranked)
+        diagrams = (gudhi[dim].transform(ranked) if method == "GUDHI"
+                    else ripserpp_diagrams(ranked, dim))
         for w, indices, bars in zip(hist, order, diagrams, strict=True):
+            if not ((bars >= 1) & (bars <= len(u)) & (bars == np.floor(bars))).all():
+                raise ValueError(f"Invalid {method} endpoint ranks")
             ij = indices[bars.ravel().astype(np.intp)-1]
             np.add.at(w, (u[ij], v[ij]), 1)
         return
@@ -94,6 +111,8 @@ def compare(pool, distances, weights, features, dim, groups, args):
         return loss.detach(), grad
 
     methods = (*CPU, "PyTorch", "JAX")
+    if args.ripserpp:
+        methods += ("Ripser++",)
     samples = {m: [] for m in methods}
     checks = {m: [] for m in methods}
     for k in range(-args.warmup, args.runs):
@@ -115,6 +134,11 @@ def compare(pool, distances, weights, features, dim, groups, args):
             if k >= 0:
                 samples[method].append(elapsed)
         assert module.has_graph
+        if args.ripserpp:
+            # Compare the loss and every student gradient entry outside the timers.
+            for actual, expected in zip(results["Ripser++"], results["GUDHI"], strict=True):
+                if not torch.equal(actual, expected):
+                    raise ValueError(f"Ripser++ and GUDHI disagree at batch {k}")
         ref, g = results["giotto-ph"]
         ref, g = float(ref), g.float().cpu().numpy()
         norm = np.linalg.norm(g)
@@ -142,7 +166,11 @@ def main():
     parser.add_argument("--warmup", type=int, default=5)
     parser.add_argument("--groups", type=int, nargs="+", default=[128, 256, 512])
     parser.add_argument("--dims", type=int, choices=[1, 2], nargs="+", default=[1, 2])
+    parser.add_argument("--ripserpp", action="store_true",
+                        help="also use GPU Ripser++ and require exact agreement with GUDHI")
     args = parser.parse_args()
+    if args.ripserpp:
+        metadata.version("ripserplusplus")  # fail before spawning workers if missing
     if min(args.workers, args.runs, args.warmup) < 1 or args.workers > 2*min(args.groups):
         parser.error("positive counts and at most two workers per group required")
     ctx = mp.get_context("spawn")
@@ -164,6 +192,9 @@ def main():
                                                                 "torch", "jax", "numpy")},
                       gpu=torch.cuda.get_device_name(), workers=args.workers, runs=args.runs,
                       warmup=args.warmup, cases=[])
+        if args.ripserpp:
+            report["versions"]["ripserplusplus"] = metadata.version("ripserplusplus")
+            report["ripserpp_reference"] = "GUDHI: exact loss and elementwise gradient"
         for file in args.features:
             with np.load(file) as data:
                 print("features", file.name, flush=True)
