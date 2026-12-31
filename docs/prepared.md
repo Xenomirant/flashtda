@@ -1,6 +1,6 @@
 # CUDA Graph replay for H1 and H2 in eager PyTorch training
 
-Use `H1Loss(cuda_graph=True)` for repeated groups of 64 points or `H2Loss(cuda_graph=True)` for groups of 32. Only the loss runs in a CUDA Graph. The rest of the training loop can use ordinary PyTorch, autocast and the optimizer of your choice. The [preview wheel](../README.md#quick-start) supplies the CUDA kernels.
+Use `H1Loss(cuda_graph=True)` for repeated groups of 64 points or `H2Loss(cuda_graph=True)` for groups of 32. Only the loss runs in a CUDA Graph. The rest of the training loop can use ordinary PyTorch, autocast and the optimizer of your choice. The [preview wheel](quick-start.md) supplies the CUDA kernels.
 
 ## Training example
 
@@ -33,7 +33,7 @@ The [feature loss](endpoint-kernels.md) freezes the reference and supports first
 * The module defaults to `cuda_graph=False`. With `cuda_graph=True`, the first eligible training call captures one graph. To make setup explicit, use `penalty.capture(example_reference, example_student)` before training. Match the shapes and dtypes the loss will see after autocast. Explicit capture raises a validation error for unsupported inputs.
 * Capture uses contiguous FP16, BF16 or FP32 tensors on the current CUDA device and needs the compiled histogram accelerator. Call setup when other threads in the process are not launching CUDA work. PyTorch synchronizes the device during capture. Capture failures propagate to the caller.
 * `penalty.has_graph` indicates a resident graph. A different shape, dtype, device, thread, CUDA stream or projection uses the eager implementation for that call. This includes short final batches. Unsupported inputs still follow the ordinary loss validation rules. Calling inside an outer graph capture or under `torch.compile` bypasses internal capture and replay.
-* Each module retains a single graph. Use a separate instance for another frequently repeated shape, or call `penalty.clear_graph()` to release the graph before changing the workload. Checkpoints exclude the cached graph. Capture again after loading. For JAX, continue using [JIT and the XLA FFI kernels](../README.md#jax).
+* Each module retains a single graph. Use a separate instance for another frequently repeated shape, or call `penalty.clear_graph()` to release the graph before changing the workload. Checkpoints exclude the cached graph. Capture again after loading. For JAX, continue using [JIT and the XLA FFI kernels](quick-start.md#jax).
 
 ## Measured cost and benefit
 

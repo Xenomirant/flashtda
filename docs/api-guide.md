@@ -1,6 +1,6 @@
 # FlashTDA API guide
 
-[Quick start](../README.md#quick-start) · [Interface contract](contract.md) · [Endpoint losses](endpoint-kernels.md)
+[Quick start](quick-start.md) · [Interface contract](contract.md) · [Endpoint losses](endpoint-kernels.md)
 
 JAX users need PyTorch for sparse Rips, radius graphs, clique H2 and Betti matching pairs.
 On CUDA, JAX widens half-precision coordinates to float32 for Gram multiplication

@@ -1,7 +1,7 @@
 # Research preview and stress test guide
 
 Start with a small input on the device and backend you plan to use. For BF16 feature
-matching, run the [quick start](../README.md#quick-start) and compare your timings with
+matching, run the [quick start](quick-start.md) and compare your timings with
 the [H1 and H2 benchmarks](endpoint-kernels.md). The [engineering review](review.md)
 covers measured configurations, exceptions and outstanding checks across the library.
 
