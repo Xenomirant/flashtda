@@ -7,14 +7,14 @@ If FlashTDA only regularizes training, **the deployed model needs no FlashTDA in
 | Environment | What ships and what was tested |
 |---|---|
 | Linux x86-64, NVIDIA H100 | PyTorch CUDA binaries in the main wheel and optional JAX CUDA wheels. Both ran BF16 inference and first-order gradient tests. |
-| Linux x86-64, CPU | Installed package checks on Python 3.12–3.15. Both frameworks also ran small FP32 inference examples on Python 3.12. |
-| Windows x86-64 | CPU wheel checks configured in CI for both frameworks. PyTorch has an NVIDIA driver loader for Windows. Native Windows CPU and CUDA results are pending. No Windows JAX CUDA wheel. |
-| macOS, Apple Silicon | CPU wheel checks configured in CI for both frameworks. PyTorch MPS has a separate probe and remains unverified. No custom Metal kernels. |
-| Linux ARM64 | CPU wheel checks configured in CI. CUDA hardware has not been tested. The JAX binaries in this preview are x86-64 only. |
+| Linux x86-64, CPU | Installed package checks on Python 3.12–3.15. Both frameworks passed FP32 inference checks on Python 3.12–3.15. |
+| Windows x86-64 | Both frameworks passed installed-wheel CPU inference on Python 3.12. PyTorch has an NVIDIA driver loader for Windows. Windows CUDA remains unverified. No Windows JAX CUDA wheel. |
+| macOS, Apple Silicon | Both frameworks passed installed-wheel CPU inference on Python 3.12. PyTorch MPS has a separate probe and remains unverified. No custom Metal kernels. |
+| Linux ARM64 | Both frameworks passed installed-wheel CPU inference on Python 3.12. CUDA hardware has not been tested. The JAX binaries in this preview are x86-64 only. |
 | AMD ROCm | Outside the scope of this preview. No HIP kernels or AMD hardware validation. |
 | WSL2, Intel Macs, Intel GPUs, TPUs and embedded GPUs | Unverified. This distribution includes no dedicated accelerator binaries for these environments. |
 
-CUDA is independent of the CPU wheel checks. See the [JAX platform matrix](https://docs.jax.dev/en/latest/installation.html) for upstream availability, including experimental Windows CPU and WSL2 GPU support. Apple's [PyTorch Metal guide](https://developer.apple.com/metal/pytorch/) describes MPS. Framework availability alone does not establish that every FlashTDA operation runs on a device.
+The [v0.1.0 distribution jobs](https://github.com/Xenomirant/flashtda/actions/runs/52921202037) tested small H1 and H2 inputs using PyTorch 2.16.0 and JAX 0.12.2 on CPU. GPU coverage is listed separately. See the [JAX platform matrix](https://docs.jax.dev/en/latest/installation.html) for upstream availability, including experimental Windows CPU and WSL2 GPU support. Apple's [PyTorch Metal guide](https://developer.apple.com/metal/pytorch/) describes MPS. Framework availability alone does not establish that every FlashTDA operation runs on a device.
 
 ## Install from GitHub
 
