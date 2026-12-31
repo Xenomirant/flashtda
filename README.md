@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Xenomirant/flashtda/actions/workflows/tests.yml"><img src="https://github.com/Xenomirant/flashtda/actions/workflows/tests.yml/badge.svg?branch=main" alt="CI"></a>
-  <a href="https://pypi.org/project/flashtda/"><img src="https://img.shields.io/pypi/v/flashtda" alt="PyPI version"></a>
+  <a href="https://pypi.org/project/flashtda/0.2.1/">PyPI v0.2.1</a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
 </p>
 
