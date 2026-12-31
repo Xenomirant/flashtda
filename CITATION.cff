@@ -6,8 +6,8 @@ authors:
   - family-names: Kudriashov
     given-names: Sergei
     orcid: "https://orcid.org/0000-0003-1899-4405"
-version: 0.1.0
-date-released: 2026-12-31
+version: 0.2.0
+date-released: 2027-01-01
 license: MIT
 repository-code: "https://github.com/Xenomirant/flashtda"
 url: "https://github.com/Xenomirant/flashtda"

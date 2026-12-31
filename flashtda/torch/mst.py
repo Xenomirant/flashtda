@@ -81,7 +81,8 @@ def _mst_boruvka(D: torch.Tensor):
     dev = D.device
     bar, ar = torch.arange(B, device=dev)[:, None], torch.arange(n, device=dev)
     comp = ar.repeat(B, 1)                                         # component of a vertex: its smallest vertex
-    inf, none = float("inf"), n * n
+    inf = float("inf") if D.is_floating_point() else torch.iinfo(D.dtype).max
+    none = n * n
     rounds = max(1, math.ceil(math.log2(n)))
     check = B * n * n >= _tuning.BORUVKA_CHECK_WORK                # a host check per round pays when a round is large
     ends = torch.zeros((2, B, n), dtype=torch.long, device=dev)    # slot n - 1 takes the edges not kept

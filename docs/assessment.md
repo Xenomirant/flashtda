@@ -12,12 +12,12 @@ full assessment. In a PyTorch-only or JAX-only environment, select the correspon
 and run the native examples below. For an NVIDIA installation select GPU-enabled builds
 of both frameworks compatible with the host driver.
 
-Download the [release assets](deployment.md#install-from-github) into `dist/`, verify them and use the wheel. This local build shares the package version 0.1.0 with the checkout.
+Download the [release assets](deployment.md#install-from-github) into `dist/`, verify them and use the wheel. This local build shares the package version 0.2.0 with the checkout.
 Record the wheel hash in reports. The isolated check verifies the installed copy.
 
 ```sh
 (cd dist && sha256sum -c SHA256SUMS)
-python -m pip install 'dist/flashtda-0.1.0-py3-none-any.whl[torch,jax,test]' cripser
+python -m pip install 'dist/flashtda-0.2.0-py3-none-any.whl[torch,jax,test]' cripser
 python -I tests/check_install.py torch,jax
 ```
 

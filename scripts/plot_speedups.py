@@ -233,6 +233,8 @@ def single_cloud_report():
 
 def gpu_report(sweep):
     rows = [
+        "For Ascend 910C timings against Ripser CPU pairing and the PyTorch tensor path on the NPU, see the [Ascend benchmark report](ascend.md#modelmate-results).",
+        "",
         "## GPU comparison", "",
         "We compared FlashTDA with [Ripser++](https://github.com/simonzhang00/ripser-plusplus) on the same H100. "
         "All methods compute the loop loss and gradient on the same BF16 MNIST features, with 64 points per cloud. "

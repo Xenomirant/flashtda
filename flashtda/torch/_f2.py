@@ -1,9 +1,9 @@
 '''
 Vectors over F2 as packed bits (PyTorch) and their left-to-right reduction.
 
-A vector of F2^K is stored in int64 words of 53 bits each (24 on MPS), coordinate k is bit
+A vector of F2^K is stored in int64 words of 53 bits each (24 on MPS and Ascend), coordinate k is bit
 k % bits of word k // bits. Addition is a xor of words. Such a word converts to float64
-(float32 on MPS) exactly, so `frexp` gives its highest bit.
+(float32 on MPS and Ascend) exactly, so `frexp` gives its highest bit.
 '''
 import torch
 
@@ -12,7 +12,7 @@ from . import _compiled, _tuning
 
 def word_bits(device: torch.device):
     '''Bits used per int64 word on the device.'''
-    return 24 if device.type == "mps" else 53                      # MPS has no float64
+    return 24 if device.type in ("mps", "npu") else 53
 
 
 def unit(k: torch.Tensor, bits: int):

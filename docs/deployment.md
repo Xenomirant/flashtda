@@ -10,6 +10,7 @@ If FlashTDA only regularizes training, **the deployed model needs no FlashTDA in
 | Linux x86-64, CPU | Installed package checks on Python 3.12–3.15. Both frameworks passed FP32 inference checks on Python 3.12–3.15. |
 | Windows x86-64 | Both frameworks passed installed-wheel CPU inference on Python 3.12. PyTorch has an NVIDIA driver loader for Windows. Windows CUDA remains unverified. No Windows JAX CUDA wheel. |
 | macOS, Apple Silicon | Both frameworks passed installed-wheel CPU inference on Python 3.12. PyTorch MPS has a separate probe and remains unverified. No custom Metal kernels. |
+| Linux ARM64, Ascend 910C (Atlas A3) | PyTorch Vietoris–Rips kernels compiled on first use. See [Ascend setup and hardware results](ascend.md). |
 | Linux ARM64 | Both frameworks passed installed-wheel CPU inference on Python 3.12. CUDA hardware has not been tested. The JAX binaries in this preview are x86-64 only. |
 | AMD ROCm | Outside the scope of this preview. No HIP kernels or AMD hardware validation. |
 | WSL2, Intel Macs, Intel GPUs, TPUs and embedded GPUs | Unverified. This distribution includes no dedicated accelerator binaries for these environments. |
@@ -18,10 +19,10 @@ The [v0.1.0 distribution jobs](https://github.com/Xenomirant/flashtda/actions/ru
 
 ## Install from GitHub
 
-Download the main wheel and any matching JAX add-on from [v0.1.0](https://github.com/Xenomirant/flashtda/releases/tag/v0.1.0) into `dist/`. To get the tests as well, extract the GitHub source archive and run these commands from its root. The automatic source archive excludes compiled kernels. With GitHub CLI, download and verify all release assets using
+Download the main wheel and any matching JAX add-on from [v0.2.0](https://github.com/Xenomirant/flashtda/releases/tag/v0.2.0) into `dist/`. To get the tests as well, extract the GitHub source archive and run these commands from its root. The automatic source archive excludes compiled kernels. With GitHub CLI, download and verify all release assets using
 
 ```sh
-gh release download v0.1.0 -R Xenomirant/flashtda -D dist
+gh release download v0.2.0 -R Xenomirant/flashtda -D dist
 (cd dist && sha256sum -c SHA256SUMS)
 ```
 
@@ -30,14 +31,14 @@ Use a fresh virtual environment for each configuration. Start with a working ins
 **PyTorch** works with the main wheel alone.
 
 ```sh
-python -m pip install "dist/flashtda-0.1.0-py3-none-any.whl[torch]"
+python -m pip install "dist/flashtda-0.2.0-py3-none-any.whl[torch]"
 python -I tests/check_inference.py torch --device cpu
 ```
 
 **JAX** uses the same main wheel for CPU execution and general tensor algorithms.
 
 ```sh
-python -m pip install "dist/flashtda-0.1.0-py3-none-any.whl[jax]"
+python -m pip install "dist/flashtda-0.2.0-py3-none-any.whl[jax]"
 python -I tests/check_inference.py jax --device cpu
 ```
 
@@ -49,21 +50,21 @@ After installing the main wheel, install the add-on directly from GitHub.
 
 ```sh
 version=$(python -c 'import jaxlib; print(jaxlib.__version__)')
-python -m pip install "https://github.com/Xenomirant/flashtda/releases/download/v0.1.0/flashtda_jax_cuda-0.1.0%2Bjaxlib.${version}-py3-none-linux_x86_64.whl"
+python -m pip install "https://github.com/Xenomirant/flashtda/releases/download/v0.2.0/flashtda_jax_cuda-0.2.0%2Bjaxlib.${version}-py3-none-linux_x86_64.whl"
 ```
 
-If you already downloaded the assets, use `python -m pip install "dist/flashtda_jax_cuda-0.1.0+jaxlib.${version}-py3-none-linux_x86_64.whl"` instead.
+If you already downloaded the assets, use `python -m pip install "dist/flashtda_jax_cuda-0.2.0+jaxlib.${version}-py3-none-linux_x86_64.whl"` instead.
 
 Install only the matching file. The two wheels are alternatives. For other compatible Linux JAX environments, use the main wheel and build once with `python -I -m flashtda.build_histogram` using nvcc and a C++17 compiler. Rebuild local kernels after changing GPU architecture, kernel sources or `jaxlib`. A matching local build takes precedence over the optional wheel. Restart the interpreter after installation.
 
 ## Upgrading a preview
 
-The CUDA workspace layout changed while the preview version stayed at 0.1.0. Replace the main wheel and any installed JAX CUDA add-on together. In an environment with the dependencies already installed, run the first command for PyTorch or CPU use. For the JAX accelerator run all three.
+Replace the main wheel and any installed JAX CUDA add-on together when upgrading to 0.2.0. In an environment with the dependencies already installed, run the first command for PyTorch or CPU use. For the JAX accelerator run all three.
 
 ```sh
-python -m pip install --force-reinstall --no-deps dist/flashtda-0.1.0-py3-none-any.whl
+python -m pip install --force-reinstall --no-deps dist/flashtda-0.2.0-py3-none-any.whl
 version=$(python -c 'import jaxlib; print(jaxlib.__version__)')
-python -m pip install --force-reinstall --no-deps "dist/flashtda_jax_cuda-0.1.0+jaxlib.${version}-py3-none-linux_x86_64.whl"
+python -m pip install --force-reinstall --no-deps "dist/flashtda_jax_cuda-0.2.0+jaxlib.${version}-py3-none-linux_x86_64.whl"
 ```
 
 For local builds, rebuild the CUDA binaries from the same source revision as the Python package. Restart Python and recapture any graphs. The public loss API is unchanged.

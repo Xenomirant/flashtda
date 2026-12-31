@@ -2,6 +2,8 @@
 
 We report median wall time in **milliseconds per batch** for the BF16 loss and student gradient. Speedups divide the indicated baseline time by FlashTDA time before rounding.
 
+For Ascend 910C timings against Ripser CPU pairing and the PyTorch tensor path on the NPU, see the [Ascend benchmark report](ascend.md#modelmate-results).
+
 ## GPU comparison
 
 We compared FlashTDA with [Ripser++](https://github.com/simonzhang00/ripser-plusplus) on the same H100. All methods compute the loop loss and gradient on the same BF16 MNIST features, with 64 points per cloud. The graph shows five batch sizes. The table includes the 32-cloud run as well. The 4,096-cloud case ran separately after an interruption, with the same inputs, settings and warmup count.

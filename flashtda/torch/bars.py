@@ -21,7 +21,7 @@ from typing import NamedTuple
 
 import torch
 
-from . import _compiled, _tuning
+from . import _compiled, _npu, _tuning
 from .distances import _differences, _working, gram_distances, pair_distances, pairwise_distances
 from .h1 import rips_h1_pairs
 from .h2 import rips_h2_pairs
@@ -181,6 +181,11 @@ def cloud_bars(x: torch.Tensor, dim: int = 1, order: str = "auto", threshold: fl
     '''
     require(x.ndim == 3 and x.shape[1] > 0 and not x.is_complex(), "cloud_bars expects real (B, n, d) points with n > 0")
     require(order in ORDERS, "order must be 'auto', 'exact', 'differences' or 'gram'")
+    use_npu_distances = (order == "auto" and threshold is None and kernel == "torch"
+                         and 0 < x.shape[0] * x.shape[1] ** 2 < 2**31
+                         and 0 < x.shape[2] <= _tuning.DIFFERENCES_MAX_COORDINATES
+                         and x.dtype in (torch.float32, torch.float16, torch.bfloat16)
+                         and _npu.available(x.device))
     if order == "auto":
         order = "exact"
     x, absent = _without_nan(x)
@@ -188,7 +193,7 @@ def cloud_bars(x: torch.Tensor, dim: int = 1, order: str = "auto", threshold: fl
         if dim == 0 and order in ("exact", "differences") and kernel == "torch" and _points_route(x):
             birth, death, mask, alive = _h0_pairs_of_points(x, absent, threshold)   # (up to 128 coordinates: the same)
         else:
-            D = {"exact": pairwise_distances, "differences": _differences, "gram": lambda c: gram_distances(c, c.dtype)}[order](x)
+            D = _npu.distances(_working(x)) if use_npu_distances else {"exact": pairwise_distances, "differences": _differences, "gram": lambda c: gram_distances(c, c.dtype)}[order](x)
             D.masked_fill_(absent[:, :, None], float("inf")).masked_fill_(absent[:, None, :], float("inf"))
             birth, death, mask, alive = rips_pairs(D, dim, threshold, kernel, batch_size)
     return _with_essential(bars_from_points(x, birth, death, mask | alive), mask, alive, essential)

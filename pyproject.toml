@@ -4,15 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "flashtda"
-version = "0.1.0"
-description = "Differentiable persistent homology on the GPU, for PyTorch and JAX"
+version = "0.2.0"
+description = "Differentiable persistent homology for PyTorch and JAX on accelerators"
 readme = "docs/pypi.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Sergei Kudriashov" }]
 keywords = [
-    "persistent homology", "topological data analysis", "TDA", "GPU", "CUDA", "PyTorch", "JAX",
+    "persistent homology", "topological data analysis", "TDA", "GPU", "CUDA", "Ascend", "NPU", "PyTorch", "JAX",
     "differentiable", "topological loss", "Vietoris-Rips", "cubical complex", "persistence diagram",
 ]
 classifiers = [
