@@ -99,6 +99,7 @@ class Palette(NamedTuple):
 # GitHub default background, foreground, success, muted text and border.
 LIGHT = Palette("#ffffff", "#1f2328", "#1a7f37", "#59636e", "#d1d9e0")
 DARK = Palette("#0d1117", "#f0f6fc", "#3fb950", "#9198a1", "#3d444d")
+GPU_COMPARISON_ALT = "H1 loss and gradient runtimes by batch size on NVIDIA H100"
 
 
 def picture(stem, alt):
@@ -113,10 +114,7 @@ def highlight(sweep):
     peaks = {backend: max(t["GUDHI"] / t[backend] for t in sweep.values()) for backend in GPU}
     link = "docs/library-comparison.md#gpu-comparison"
     t = sweep[max(sweep)]
-    alt = (f"Median wall time for {min(sweep):,} to {max(sweep):,} point clouds on a log scale. "
-           f"At {max(sweep):,} clouds Ripser++ took {t['Ripser++']:,.2f} ms, GUDHI {t['GUDHI']:.2f} ms, "
-           f"FlashTDA PyTorch {t['PyTorch']:.2f} ms and FlashTDA JAX {t['JAX']:.2f} ms.")
-    chart = picture("docs/figures/gpu-comparison", alt)
+    chart = picture("docs/figures/gpu-comparison", GPU_COMPARISON_ALT)
     return (f"On batches of 64-point clouds, the loop loss and gradient ran "
             f"**up to {peaks['JAX']:.0f}× faster in JAX and {peaks['PyTorch']:.0f}× in PyTorch** "
             f"than the same loss with [GUDHI CPU pairing]({link}).\n\n"
@@ -239,7 +237,7 @@ def gpu_report(sweep):
         "We compared FlashTDA with [Ripser++](https://github.com/simonzhang00/ripser-plusplus) on the same H100. "
         "All methods compute the loop loss and gradient on the same BF16 MNIST features, with 64 points per cloud. "
         "The graph shows five batch sizes. The table includes the 32-cloud run as well. The 4,096-cloud case ran separately after an interruption, with the same inputs, settings and warmup count.", "",
-        picture("figures/gpu-comparison", "Median batch times with Ripser++, GUDHI and FlashTDA"), "",
+        picture("figures/gpu-comparison", GPU_COMPARISON_ALT), "",
         "The times below are in milliseconds. Multiples in this table use **Ripser++** as the baseline. "
         "The README headline uses **GUDHI**.", "",
         "| Clouds | Ripser++ | GUDHI | giotto-ph | torch-topological | FlashTDA PyTorch | FlashTDA JAX |",

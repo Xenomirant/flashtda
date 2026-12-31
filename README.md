@@ -31,7 +31,7 @@ On batches of 64-point clouds, the loop loss and gradient ran **up to 99× faste
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/gpu-comparison-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/figures/gpu-comparison.svg">
-  <img alt="Median wall time for 8 to 4,096 point clouds on a log scale. At 4,096 clouds Ripser++ took 29,729.43 ms, GUDHI 704.60 ms, FlashTDA PyTorch 12.99 ms and FlashTDA JAX 7.15 ms." src="docs/figures/gpu-comparison.svg">
+  <img alt="H1 loss and gradient runtimes by batch size on NVIDIA H100" src="docs/figures/gpu-comparison.svg">
 </picture>
 </a>
 

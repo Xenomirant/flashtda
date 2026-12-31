@@ -11,7 +11,7 @@ We compared FlashTDA with [Ripser++](https://github.com/simonzhang00/ripser-plus
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/gpu-comparison-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="figures/gpu-comparison.svg">
-  <img alt="Median batch times with Ripser++, GUDHI and FlashTDA" src="figures/gpu-comparison.svg">
+  <img alt="H1 loss and gradient runtimes by batch size on NVIDIA H100" src="figures/gpu-comparison.svg">
 </picture>
 
 The times below are in milliseconds. Multiples in this table use **Ripser++** as the baseline. The README headline uses **GUDHI**.
