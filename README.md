@@ -11,9 +11,9 @@ loss = task_loss + weight * h1_loss(teacher_features, student_features)
 ## Performance
 
 <!-- highlight -->
-**Up to 103× faster in JAX and 76× faster in PyTorch** for batched BF16 H1 loss and gradients compared with [GUDHI CPU pairing](docs/library-comparison.md#mnist).
+Compute the topological loss **up to 109× faster in JAX and 64× faster in PyTorch** compared with [GUDHI CPU pairing](docs/library-comparison.md#batch-scaling).
 
-[![BF16 H1 loss and gradient for 512 groups. GUDHI took 103.12 ms, FlashTDA PyTorch 1.35 ms and FlashTDA JAX 1.00 ms.](docs/figures/h1-benchmark.svg)](docs/library-comparison.md#mnist)
+[![Speedup and time per batch for 128 to 4,096 point clouds. See the benchmark table for all five methods.](docs/figures/h1-benchmark.svg)](docs/library-comparison.md#batch-scaling)
 <!-- /highlight -->
 
 [Compare H1 and H2 across batch sizes](docs/library-comparison.md) · [Enable CUDA Graphs in PyTorch](docs/prepared.md)

@@ -2,6 +2,7 @@
 import argparse
 from html import escape
 import json
+from math import isfinite
 from pathlib import Path
 from statistics import median
 
@@ -31,36 +32,38 @@ def feature_cases():
 CPU = ("giotto-ph", "GUDHI", "torch-topological")
 GPU = ("PyTorch", "JAX")
 METHODS = (*CPU, *GPU)
+BATCHES = (128, 256, 512, 1024, 2048, 4096)
 
 
-def library_cases():
-    data = json.loads((DATA / "library-wall.json").read_text())
+def library_cases(data):
     assert data["runs"] == 20 and data["workers"] == 12 and data["warmup"] == 5
     cases = {}
     for case in data["cases"]:
+        assert case["points"] == 64 // case["dim"]
         samples = case["samples_ms"]
         assert set(samples) == set(METHODS)
         for method in METHODS:
             speedup(samples, "giotto-ph", method)
-            assert len(case["vs_giotto"][method]) == data["runs"]
+            checks = case["vs_giotto"][method]
+            assert len(checks) == data["runs"]
+            assert all(isfinite(q[k]) for q in checks for k in ("loss", "loss_abs", "grad_rel"))
         cases[case["dataset"], case["dim"], case["groups"]] = {
             k: median(samples[k]) for k in METHODS}
     assert len(cases) == len(data["cases"]) == 12
     return cases
 
 
-def library_table(cases, dataset):
+def library_table(cases, dataset, dims=(1, 2), batches=(128, 256, 512)):
     lines = [
-        "| Loss | Groups | giotto-ph | GUDHI | torch-topological | FlashTDA PyTorch | FlashTDA JAX |",
+        "| Loss | Clouds | giotto-ph | GUDHI | torch-topological | FlashTDA PyTorch | FlashTDA JAX |",
         "|:--|--:|--:|--:|--:|--:|--:|",
     ]
-    for dim in (1, 2):
-        for n in (128, 256, 512):
+    for dim in dims:
+        for n in batches:
             t = cases[dataset, dim, n]
-            best = min(t[k] for k in CPU)
-            assert t["GUDHI"] == best
-            row = [f"H{dim}", str(n)] + [f"{t[k]:.2f}" for k in CPU]
-            row += [f"**{t[k]:.2f}** ({100*(t[k]/best-1):+.1f}%)" for k in GPU]
+            baseline = t["GUDHI"]
+            row = [f"H{dim}", f"{n:,}"] + [f"{t[k]:.2f}" for k in CPU]
+            row += [f"**{t[k]:.2f}** ({baseline/t[k]:.1f}×)" for k in GPU]
             lines.append("| "+" | ".join(row)+" |")
     return "\n".join(lines)
 
@@ -76,97 +79,105 @@ def library_csv(cases):
     return "\n".join(lines)+"\n"
 
 
-def highlight(cases):
-    """Show the best measured H1 speedup over the fastest external pairing."""
-    times = cases["mnist", 1, 512]
-    peaks = {}
-    for backend in GPU:
-        peaks[backend] = max(min(t[m] for m in CPU) / t[backend]
-                             for (_, dim, _), t in cases.items() if dim == 1)
-        assert peaks[backend] == times["GUDHI"] / times[backend]
-    return (f"**Up to {peaks['JAX']:.0f}× faster in JAX and {peaks['PyTorch']:.0f}× faster in PyTorch** "
-            "for batched BF16 H1 loss and gradients compared with "
-            "[GUDHI CPU pairing](docs/library-comparison.md#mnist).\n\n"
-            f"[![BF16 H1 loss and gradient for 512 groups. GUDHI took {times['GUDHI']:.2f} ms, "
-            f"FlashTDA PyTorch {times['PyTorch']:.2f} ms and FlashTDA JAX {times['JAX']:.2f} ms.]"
-            "(docs/figures/h1-benchmark.svg)](docs/library-comparison.md#mnist)")
+def highlight(sweep):
+    peaks = {backend: max(t["GUDHI"] / t[backend] for t in sweep.values()) for backend in GPU}
+    return (f"Compute the topological loss **up to {peaks['JAX']:.0f}× faster in JAX and "
+            f"{peaks['PyTorch']:.0f}× faster in PyTorch** compared with "
+            "[GUDHI CPU pairing](docs/library-comparison.md#batch-scaling).\n\n"
+            f"[![Speedup and time per batch for {min(sweep):,} to {max(sweep):,} point clouds. "
+            "See the benchmark table for all five methods.]"
+            "(docs/figures/h1-benchmark.svg)](docs/library-comparison.md#batch-scaling)")
 
 
-def highlight_chart(cases):
-    times = cases["mnist", 1, 512]
-    scale = 415 / max(times.values())
+def scaling_chart(sweep, heading, peak):
+    """Linear speedups above the measured times, all aligned by batch."""
+    columns = [(f"{n:,}", t) for n, t in sweep.items()]
+    colors = {"PyTorch": "#673965", "JAX": "#008469"}
+    ink = "#251f29"
+    height = 486
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="860" height="244" viewBox="0 0 860 244" '
-        'font-family="DejaVu Sans,Arial,sans-serif" fill="#24292f" role="img">',
-        '<title>BF16 H1 loss and gradient on MNIST features, 512 groups</title>',
-        '<desc>Median wall time per batch. Percentages show time saved relative to GUDHI.</desc>',
-        '<rect width="100%" height="100%" fill="white"/>',
-        '<g font-size="17" font-weight="bold">',
-        '<text x="20" y="31">H1 loss + gradient · 512 groups</text>',
-        '<text x="728" y="31" text-anchor="end">Time</text>',
-        '<text x="838" y="31" text-anchor="end">vs GUDHI</text></g>',
-        '<path d="M20 45H840" stroke="#d0d7de"/>',
-    ]
-    for i, key in enumerate(sorted(times, key=times.get, reverse=True)):
-        y = 68 + i*38
-        label = f"FlashTDA ({key})" if key in GPU else key
-        color = "#245886" if key in GPU else "#929ca6"
-        parts.append(f'<g font-size="17" fill="{color if key in GPU else "#24292f"}">')
-        parts.append(f'<text x="20" y="{y+6}">{escape(label)}</text>')
-        parts.append(f'<rect x="205" y="{y-10}" width="{times[key]*scale:.3f}" height="20" fill="{color}"/>')
-        parts.append(f'<text x="728" y="{y+6}" text-anchor="end">{times[key]:.2f} ms</text>')
-        if key in GPU:
-            saved = 100 * (1 - times[key] / times["GUDHI"])
-            parts.append(f'<text x="838" y="{y+6}" text-anchor="end">−{saved:.1f}%</text>')
-        parts.append("</g>")
-    return "\n".join(parts+["</svg>", ""])
-
-
-def library_chart(cases):
-    """Measured wall times, with the same zero and scale in both panels."""
-    values = [cases["cifar10", dim, 512] for dim in (1, 2)]
-    scale = 265 / max(t[k] for t in values for k in METHODS)
-    parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="980" height="308" viewBox="0 0 980 308" '
-        'font-family="DejaVu Sans,Arial,sans-serif" fill="#222" role="img">',
-        '<title>BF16 loss and gradient on CIFAR-10 features, 512 groups</title>',
-        '<desc>Median wall time in milliseconds. Lower is better. Shared NVIDIA H100.</desc>',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="{height}" '
+        f'viewBox="0 0 1020 {height}" font-family="DejaVu Sans,Arial,sans-serif" role="img">',
+        f'<title>{escape(heading)}</title>',
+        '<desc>Each pair shows GUDHI median batch time divided by FlashTDA median batch time. Higher is better.</desc>',
         '<rect width="100%" height="100%" fill="white"/>',
     ]
 
-    def text(x, y, label, size=17, anchor="start"):
-        parts.append(f'<text x="{x:.2f}" y="{y}" font-size="{size}" text-anchor="{anchor}">{escape(label)}</text>')
+    def text(x, y, label, size=17, color=ink, bold=False, anchor="middle"):
+        parts.append(f'<text x="{x:g}" y="{y:.2f}" font-size="{size}" fill="{color}" '
+                     f'font-weight="{700 if bold else 400}" text-anchor="{anchor}">{escape(label)}</text>')
 
-    text(490, 30, "BF16 loss and gradient · CIFAR-10 features · 512 groups", 22, "middle")
-    text(14, 68, "Wall time (ms)", 17)
-    for x, label in [(230, "H1 · 64 points"), (612, "H2 · 32 points")]:
-        text(x, 68, label)
-        parts.append(f'<path d="M{x} 80v190" stroke="#888"/>')
-    for i, key in enumerate(METHODS):
-        y = 100 + i*38
-        label = {"PyTorch": "FlashTDA (PyTorch)", "JAX": "FlashTDA (JAX)"}.get(key, key)
-        text(14, y+6, label)
-        color = "#245886" if key in GPU else "#94a0ab"
-        for x, t in zip((230, 612), values):
-            width = t[key]*scale
-            parts.append(f'<rect x="{x}" y="{y-11}" width="{width:.3f}" height="22" fill="{color}"/>')
-            label = f"{t[key]:.2f}"
-            if key in GPU:
-                label += f'  ({100*(t[key]/t["GUDHI"]-1):+.1f}%)'
-            text(x+width+8, y+6, label, 16)
-    text(14, 295, "Shared H100 · 12 workers per CPU baseline · Median of 20 batches · Percent change vs GUDHI", 15)
+    text(22, 34, heading, 22, bold=True, anchor="start")
+    for x, key in zip((603, 837), GPU):
+        parts.append(f'<rect x="{x}" y="19" width="16" height="16" fill="{colors[key]}"/>')
+        text(x+24, 33, f"FlashTDA {key}", 17, bold=True, anchor="start")
+
+    centers = [202 + (i+0.5)*804/len(columns) for i in range(len(columns))]
+    tick = max(5, 5 * round(peak/20))
+    scale = 212 / peak
+    for i in range(0, int(peak)+1, tick):
+        y = 281 - i*scale
+        style = 'stroke="#ddd6dc" stroke-dasharray="5 5"' if i else 'stroke="#3c323d"'
+        parts.append(f'<path d="M202 {y:.2f}H1006" {style}/>')
+        text(187, y+6, f"{i}×", 16, anchor="end")
+
+    text(24, 165, "Speedup", 19, bold=True, anchor="start")
+    text(24, 189, "vs GUDHI", 18, anchor="start")
+    text(24, 311, "Clouds per batch", 17, bold=True, anchor="start")
+    for x, (label, t) in zip(centers, columns):
+        text(x, 311, label, 18, bold=True)
+        for key, offset in zip(GPU, (-28, 28)):
+            ratio = t["GUDHI"]/t[key]
+            h = ratio*scale
+            parts.append(f'<rect x="{x+offset-24:g}" y="{281-h:.2f}" width="48" height="{h:.2f}" fill="{colors[key]}"/>')
+            parts.append(f'<rect x="{x+offset-26:g}" y="{257-h:.2f}" width="52" height="19" fill="white"/>')
+            text(x+offset, 272-h, f"{ratio:.0f}×", 16, colors[key], True)
+
+    parts.append('<path d="M22 325H1006" stroke="#cfc5cd"/>')
+    for i, key in enumerate(("torch-topological", "giotto-ph", "GUDHI", *GPU)):
+        y = 353 + 28*i
+        label = f"FlashTDA {key}" if key in GPU else key
+        color = colors.get(key, ink)
+        text(24, y, label, 17, color, key in GPU, "start")
+        for x, (_, t) in zip(centers, columns):
+            text(x, y, f"{t[key]:.2f} ms", 16, color, key in GPU)
     return "\n".join(parts+["</svg>", ""])
 
 
-def library_report(cases):
+def numerical_table(data):
+    count = len(data["cases"]) * data["runs"]
+    rows = [f"Maximum differences from giotto-ph across {count} timed batches per method.", "",
+            "| Method | Absolute loss difference | Relative gradient L2 difference |",
+            "|:--|--:|--:|"]
+    for method in (*CPU[1:], *GPU):
+        checks = [q for c in data["cases"] for q in c["vs_giotto"][method]]
+        absolute = max(q["loss_abs"] for q in checks)
+        relative = max(q["grad_rel"] for q in checks)
+        rows.append(f"| {method} | {absolute:.3g} | {100*relative:.4g}% |")
+    return rows
+
+
+def library_report(cases, scaling, original, extended):
     rows = [
-        "# BF16 loss and gradient by library",
-        "",
-        "Median wall time in **milliseconds per batch**. Percentages compare FlashTDA with GUDHI, the fastest external route in every row. H1 uses 64 points per group and H2 uses 32.",
-        "",
-        "## CIFAR-10", "", "![H1 and H2 wall times for 512 groups](figures/library-wall.svg)", "",
-        library_table(cases, "cifar10"), "",
-        "## MNIST", "", library_table(cases, "mnist"), "",
+        "# Topological loss benchmarks", "",
+        "We report median wall time in **milliseconds per batch** for the BF16 loss and student gradient. "
+        "Speedups divide GUDHI time by FlashTDA time before rounding. We keep GUDHI as the baseline even when giotto-ph is faster.", "",
+        "## Batch scaling", "",
+        "Each cloud contains 64 aligned points. We vary the number of clouds processed together, "
+        "from 128 to 4,096 (8,192 to 262,144 point positions). The README shows the MNIST run. "
+        "Both runs use the loop loss (H1). The two datasets were timed separately.", "",
+        "### MNIST features", "", "![MNIST batch scaling](figures/h1-benchmark.svg)", "",
+        "<details><summary>Show table and speedups to one decimal place</summary>", "",
+        library_table(scaling, "mnist", (1,), BATCHES), "", "</details>", "",
+        "### CIFAR-10 features", "", "![CIFAR-10 batch scaling](figures/library-wall.svg)", "",
+        "<details><summary>Show table and speedups to one decimal place</summary>", "",
+        library_table(scaling, "cifar10", (1,), BATCHES), "", "</details>", "",
+        "[Scaling comparisons](../benchmarks/results/assessment/library-scaling.csv) · [Raw scaling runs](../benchmarks/results/assessment/library-scaling.json)", "",
+        "## H1 and H2 comparison", "",
+        "These earlier runs compare loops (H1, 64 points per cloud) and cavities (H2, 32 points per cloud). "
+        "Shared GPU load varies between runs. Compare methods within each row.", "",
+        "### CIFAR-10", "", library_table(cases, "cifar10"), "",
+        "### MNIST", "", library_table(cases, "mnist"), "",
         "[All pairwise comparisons](../benchmarks/results/assessment/library-wall.csv) · [Raw times and numerical checks](../benchmarks/results/assessment/library-wall.json)",
         "",
         "## Method",
@@ -183,15 +194,11 @@ def library_report(cases):
         "## Numerical checks",
         "",
     ]
-    raw = json.loads((DATA / "library-wall.json").read_text())
-    rows += ["Maximum differences from giotto-ph across 240 timed batches per method.", "",
-             "| Method | Absolute loss difference | Relative gradient L2 difference |",
-             "|:--|--:|--:|"]
-    for method in (*CPU[1:], *GPU):
-        checks = [q for c in raw["cases"] for q in c["vs_giotto"][method]]
-        absolute = max(q["loss_abs"] for q in checks)
-        relative = max(q["grad_rel"] for q in checks)
-        rows.append(f"| {method} | {absolute:.3g} | {100*relative:.4g}% |")
+    rows += ["### Batch scaling", ""] + numerical_table(extended)
+    if all(c["vs_giotto"]["PyTorch"] == c["vs_giotto"]["GUDHI"] for c in extended["cases"]):
+        rows += ["", "PyTorch and GUDHI recorded identical losses and identical gradient error norms "
+                 "relative to giotto-ph on every timed batch. Matching norms alone do not establish elementwise equality."]
+    rows += ["", "### Earlier H1 and H2 runs", ""] + numerical_table(original)
     rows += ["", "Two 512-group MNIST batches had exact ties where giotto-ph chose a different edge from FlashTDA PyTorch. Replaying giotto-ph with stable ranks matched the CUDA endpoints on both affected matrices. The largest JAX difference occurred on MNIST H2 at 256 groups. FP32 rounding near ties can change the selected edges. See [numerical limits](endpoint-kernels.md#one-near-tie-changed-a-gradient).",
              "", "## Reproduce", "",
              "Use the [released wheels](deployment.md#install-from-github) with Python 3.12 and the [plain classifier feature files](promotion.md#reproduction). Run from the checkout with GPU-enabled PyTorch and JAX.",
@@ -200,6 +207,7 @@ def library_report(cases):
              "export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1",
              "export XLA_PYTHON_CLIENT_PREALLOCATE=false NVIDIA_TF32_OVERRIDE=0",
              "python -I benchmarks/bench_library_wall.py results/cifar10.npz results/mnist.npz --out results/library-wall.json",
+             "python -I benchmarks/bench_library_wall.py results/mnist.npz results/cifar10.npz --dims 1 --groups 128 256 512 1024 2048 4096 --out results/library-scaling.json",
              "```"]
     return "\n".join(rows)+"\n"
 
@@ -321,11 +329,18 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     cases = feature_cases()
-    wall = library_cases()
+    original = json.loads((DATA / "library-wall.json").read_text())
+    extended = json.loads((DATA / "library-scaling.json").read_text())
+    wall = library_cases(original)
+    scaling = library_cases(extended)
+    mnist = {n: scaling["mnist", 1, n] for n in BATCHES}
+    cifar = {n: scaling["cifar10", 1, n] for n in BATCHES}
+    # Use the same linear axis for the two datasets.
+    peak = max(t["GUDHI"]/t[k] for t in scaling.values() for k in GPU)
     plots = {
-        "figures/h1-benchmark.svg": highlight_chart(wall),
-        "figures/library-wall.svg": library_chart(wall),
-        "library-comparison.md": library_report(wall),
+        "figures/h1-benchmark.svg": scaling_chart(mnist, "Topological loss in BF16 training", peak),
+        "figures/library-wall.svg": scaling_chart(cifar, "Topological loss on CIFAR-10 features", peak),
+        "library-comparison.md": library_report(wall, scaling, original, extended),
         "timings.md": report(cases),
         "figures/feature-speedups.svg": feature_chart(cases),
         "figures/recovery-speedups.svg": recovery_chart(),
@@ -335,7 +350,8 @@ def main():
     _, after = section.split("<!-- /highlight -->")
     outputs = {ROOT / "docs" / name: content for name, content in plots.items()}
     outputs[DATA / "library-wall.csv"] = library_csv(wall)
-    outputs[readme] = before+"<!-- highlight -->\n"+highlight(wall)+"\n<!-- /highlight -->"+after
+    outputs[DATA / "library-scaling.csv"] = library_csv(scaling)
+    outputs[readme] = before+"<!-- highlight -->\n"+highlight(mnist)+"\n<!-- /highlight -->"+after
     for dest, content in outputs.items():
         if args.check:
             if dest.read_bytes() != content.encode():

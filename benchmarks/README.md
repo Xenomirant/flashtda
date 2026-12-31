@@ -90,4 +90,4 @@ gradient regularizers and reference caching. Its optional CUDA endpoint
 histogram is built with `bash benchmarks/build_h1_counts.sh`. The report
 includes instructions for the PyTorch, JAX and giotto-ph comparisons.
 
-The [large-batch comparison](../docs/library-comparison.md) measures wall time for giotto-ph, GUDHI, torch-topological and the FlashTDA CUDA wheels at 128, 256 and 512 groups. The [benchmark](bench_library_wall.py) saves raw timings and loss and gradient checks. Run `python scripts/plot_speedups.py --check` to verify the published tables and figures against the saved measurements.
+The [large-batch comparison](../docs/library-comparison.md) measures wall time for giotto-ph, GUDHI, torch-topological and the FlashTDA CUDA wheels. The H1 sweep covers 128 to 4,096 clouds per batch on MNIST and CIFAR-10 features. A separate comparison covers both H1 and H2 at 128, 256 and 512 clouds. The [benchmark](bench_library_wall.py) saves raw timings and loss and gradient checks. Run `python scripts/plot_speedups.py --check` to verify the published tables and figures against the saved measurements.
