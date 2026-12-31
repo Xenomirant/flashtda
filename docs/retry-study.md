@@ -19,7 +19,7 @@ On ordinary MNIST and CIFAR-10 features, the median across 16 cases was **1.004�
 
 All **560 paired loss and gradient checks** matched exactly within each backend. The selector checks also matched strict-rank giotto-ph. PyTorch used the packaged kernels and CUDA Graph replay, and JAX used a local build of the same CUDA source via JIT and FFI. Both prebuilt JAX add-ons were checked separately with installed-wheel tests.
 
-[Library measurements](../benchmarks/results/assessment/parallel-replay.csv) · [Raw samples and widths](../benchmarks/results/assessment/parallel-replay.json)
+[Serial and parallel wall times for every stress case](timings.md#overflow-stress-test) · [Library measurements](../benchmarks/results/assessment/parallel-replay.csv) · [Raw samples and widths](../benchmarks/results/assessment/parallel-replay.json)
 
 ### Memory cost
 

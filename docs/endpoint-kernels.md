@@ -60,6 +60,8 @@ Median latency reductions for the complete feature loss and gradient, relative t
 
 ## Comparison with prior software
 
+[Compare measured milliseconds, time saved and throughput gains for all 36 feature cases](timings.md).
+
 The baseline is a resident 12-process giotto-ph 0.2.4 pool with one thread per worker. Both routes use GPU normalization and a matrix backward pass. The pool includes distance transfers and returns endpoint indices. Measurements use shared H100s, PyTorch 2.16.0+cu132 and JAX 0.12.2. Each case has 20 shuffled measured batches after four warmups, rotating method order. Times include synchronization and graph staging. This compares feature loss and gradient cost only. The H1 classifier experiments are in the [previous report](promotion.md). H2 training quality remains unmeasured.
 
 The table uses the repeat with our other tests off the timed GPU. Other workloads still shared the devices. The raw files also include the first pass, when our own checks could contend for a GPU. The CSV labels those passes `isolated` and `final` respectively. No idle-GPU extrapolation is intended.
