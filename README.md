@@ -13,7 +13,13 @@ loss = task_loss + weight * h1_loss(teacher_features, student_features)
 <!-- highlight -->
 Compute the topological loss **up to 109× faster in JAX and 64× faster in PyTorch** compared with [GUDHI CPU pairing](docs/library-comparison.md#batch-scaling).
 
-[![Speedup and time per batch for 128 to 4,096 point clouds. See the benchmark table for all five methods.](docs/figures/h1-benchmark.svg)](docs/library-comparison.md#batch-scaling)
+<a href="docs/library-comparison.md#batch-scaling">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/h1-benchmark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/figures/h1-benchmark.svg">
+  <img alt="Speedup and time per batch for 128 to 4,096 point clouds. See the benchmark table for all five methods." src="docs/figures/h1-benchmark.svg">
+</picture>
+</a>
 <!-- /highlight -->
 
 [Compare H1 and H2 across batch sizes](docs/library-comparison.md) · [Enable CUDA Graphs in PyTorch](docs/prepared.md)

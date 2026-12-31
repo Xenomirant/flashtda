@@ -1,62 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" font-family="DejaVu Sans,Arial,sans-serif" fill="#222" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" font-family="DejaVu Sans,Arial,sans-serif" fill="#1f2328" role="img">
 <title>BF16 loss and gradient on H100 · groups requiring recovery</title><desc>Speedup over serial GPU recovery on a shared NVIDIA H100.</desc>
-<rect width="100%" height="100%" fill="white"/>
+<rect width="100%" height="100%" fill="#ffffff"/>
 <text x="480" y="30" font-size="22" text-anchor="middle">BF16 loss and gradient on H100 · groups requiring recovery</text>
 <text x="68" y="66" font-size="17" text-anchor="start">Speedup over serial GPU recovery</text>
-<rect x="602.00" y="52.00" width="16" height="14.00" fill="#245886"/>
+<rect x="602.00" y="52.00" width="16" height="14.00" fill="#1f2328"/>
 <text x="626" y="65" font-size="17" text-anchor="start">PyTorch CUDA Graph</text>
-<rect x="835.00" y="52.00" width="16" height="14.00" fill="#80b5dc"/>
+<rect x="835.00" y="52.00" width="16" height="14.00" fill="#1a7f37"/>
 <text x="859" y="65" font-size="17" text-anchor="start">JAX JIT</text>
 <text x="56" y="332" font-size="16" text-anchor="end">0×</text>
-<rect x="68.00" y="326.00" width="870" height="1.00" fill="#777"/>
+<rect x="68.00" y="326.00" width="870" height="1.00" fill="#59636e"/>
 <text x="56" y="272.5" font-size="16" text-anchor="end">5×</text>
-<rect x="68.00" y="266.50" width="870" height="1.00" fill="#ddd"/>
+<rect x="68.00" y="266.50" width="870" height="1.00" fill="#d1d9e0"/>
 <text x="56" y="213" font-size="16" text-anchor="end">10×</text>
-<rect x="68.00" y="207.00" width="870" height="1.00" fill="#ddd"/>
+<rect x="68.00" y="207.00" width="870" height="1.00" fill="#d1d9e0"/>
 <text x="56" y="153.5" font-size="16" text-anchor="end">15×</text>
-<rect x="68.00" y="147.50" width="870" height="1.00" fill="#ddd"/>
+<rect x="68.00" y="147.50" width="870" height="1.00" fill="#d1d9e0"/>
 <text x="56" y="94" font-size="16" text-anchor="end">20×</text>
-<rect x="68.00" y="88.00" width="870" height="1.00" fill="#ddd"/>
+<rect x="68.00" y="88.00" width="870" height="1.00" fill="#d1d9e0"/>
 <text x="140.5" y="357" font-size="17" text-anchor="middle">H1 · 1/16</text>
-<rect x="89.50" y="305.75" width="49" height="20.25" fill="#245886"/>
-<rect x="89.50" y="284.75" width="49" height="20.00" fill="white"/>
+<rect x="89.50" y="305.75" width="49" height="20.25" fill="#1f2328"/>
+<rect x="89.50" y="284.75" width="49" height="20.00" fill="#ffffff"/>
 <text x="114" y="298.748" font-size="16" text-anchor="middle">1.7</text>
-<rect x="142.50" y="312.09" width="49" height="13.91" fill="#80b5dc"/>
-<rect x="142.50" y="291.09" width="49" height="20.00" fill="white"/>
+<rect x="142.50" y="312.09" width="49" height="13.91" fill="#1a7f37"/>
+<rect x="142.50" y="291.09" width="49" height="20.00" fill="#ffffff"/>
 <text x="167" y="305.093" font-size="16" text-anchor="middle">1.2</text>
 <text x="285.5" y="357" font-size="17" text-anchor="middle">H1 · 4/16</text>
-<rect x="234.50" y="284.27" width="49" height="41.73" fill="#245886"/>
-<rect x="234.50" y="263.27" width="49" height="20.00" fill="white"/>
+<rect x="234.50" y="284.27" width="49" height="41.73" fill="#1f2328"/>
+<rect x="234.50" y="263.27" width="49" height="20.00" fill="#ffffff"/>
 <text x="259" y="277.267" font-size="16" text-anchor="middle">3.5</text>
-<rect x="287.50" y="283.16" width="49" height="42.84" fill="#80b5dc"/>
-<rect x="287.50" y="262.16" width="49" height="20.00" fill="white"/>
+<rect x="287.50" y="283.16" width="49" height="42.84" fill="#1a7f37"/>
+<rect x="287.50" y="262.16" width="49" height="20.00" fill="#ffffff"/>
 <text x="312" y="276.163" font-size="16" text-anchor="middle">3.6</text>
 <text x="430.5" y="357" font-size="17" text-anchor="middle">H1 · 16/16</text>
-<rect x="379.50" y="163.76" width="49" height="162.24" fill="#245886"/>
-<rect x="379.50" y="142.76" width="49" height="20.00" fill="white"/>
+<rect x="379.50" y="163.76" width="49" height="162.24" fill="#1f2328"/>
+<rect x="379.50" y="142.76" width="49" height="20.00" fill="#ffffff"/>
 <text x="404" y="156.76" font-size="16" text-anchor="middle">13.6</text>
-<rect x="432.50" y="106.33" width="49" height="219.67" fill="#80b5dc"/>
-<rect x="432.50" y="85.33" width="49" height="20.00" fill="white"/>
+<rect x="432.50" y="106.33" width="49" height="219.67" fill="#1a7f37"/>
+<rect x="432.50" y="85.33" width="49" height="20.00" fill="#ffffff"/>
 <text x="457" y="99.3277" font-size="16" text-anchor="middle">18.5</text>
 <text x="575.5" y="357" font-size="17" text-anchor="middle">H2 · 1/16</text>
-<rect x="524.50" y="307.58" width="49" height="18.42" fill="#245886"/>
-<rect x="524.50" y="286.58" width="49" height="20.00" fill="white"/>
+<rect x="524.50" y="307.58" width="49" height="18.42" fill="#1f2328"/>
+<rect x="524.50" y="286.58" width="49" height="20.00" fill="#ffffff"/>
 <text x="549" y="300.576" font-size="16" text-anchor="middle">1.5</text>
-<rect x="577.50" y="307.46" width="49" height="18.54" fill="#80b5dc"/>
-<rect x="577.50" y="286.46" width="49" height="20.00" fill="white"/>
+<rect x="577.50" y="307.46" width="49" height="18.54" fill="#1a7f37"/>
+<rect x="577.50" y="286.46" width="49" height="20.00" fill="#ffffff"/>
 <text x="602" y="300.458" font-size="16" text-anchor="middle">1.6</text>
 <text x="720.5" y="357" font-size="17" text-anchor="middle">H2 · 4/16</text>
-<rect x="669.50" y="284.91" width="49" height="41.09" fill="#245886"/>
-<rect x="669.50" y="263.91" width="49" height="20.00" fill="white"/>
+<rect x="669.50" y="284.91" width="49" height="41.09" fill="#1f2328"/>
+<rect x="669.50" y="263.91" width="49" height="20.00" fill="#ffffff"/>
 <text x="694" y="277.905" font-size="16" text-anchor="middle">3.5</text>
-<rect x="722.50" y="284.11" width="49" height="41.89" fill="#80b5dc"/>
-<rect x="722.50" y="263.11" width="49" height="20.00" fill="white"/>
+<rect x="722.50" y="284.11" width="49" height="41.89" fill="#1a7f37"/>
+<rect x="722.50" y="263.11" width="49" height="20.00" fill="#ffffff"/>
 <text x="747" y="277.109" font-size="16" text-anchor="middle">3.5</text>
 <text x="865.5" y="357" font-size="17" text-anchor="middle">H2 · 16/16</text>
-<rect x="814.50" y="176.08" width="49" height="149.92" fill="#245886"/>
-<rect x="814.50" y="155.08" width="49" height="20.00" fill="white"/>
+<rect x="814.50" y="176.08" width="49" height="149.92" fill="#1f2328"/>
+<rect x="814.50" y="155.08" width="49" height="20.00" fill="#ffffff"/>
 <text x="839" y="169.08" font-size="16" text-anchor="middle">12.6</text>
-<rect x="867.50" y="173.16" width="49" height="152.84" fill="#80b5dc"/>
-<rect x="867.50" y="152.16" width="49" height="20.00" fill="white"/>
+<rect x="867.50" y="173.16" width="49" height="152.84" fill="#1a7f37"/>
+<rect x="867.50" y="152.16" width="49" height="20.00" fill="#ffffff"/>
 <text x="892" y="166.161" font-size="16" text-anchor="middle">12.8</text>
 </svg>

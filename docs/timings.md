@@ -2,7 +2,11 @@
 
 For the current release, see the [large-batch library comparison](library-comparison.md). The tables below cover earlier kernel benchmarks.
 
-![Feature loss and gradient speedups at 128 groups](figures/feature-speedups.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/feature-speedups-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="figures/feature-speedups.svg">
+  <img alt="Feature loss and gradient speedups at 128 groups" src="figures/feature-speedups.svg">
+</picture>
 
 **One batch includes the BF16 feature loss and student gradient.** Times are synchronized wall-clock medians after four warmups, with 20 measured batches per case on shared NVIDIA H100s. Model training and compilation are excluded.
 

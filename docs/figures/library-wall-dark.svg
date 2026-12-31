@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="486" viewBox="0 0 1020 486" font-family="DejaVu Sans,Arial,sans-serif" role="img">
+<title>Topological loss on CIFAR-10 features</title>
+<desc>Each pair shows GUDHI median batch time divided by FlashTDA median batch time. Higher is better.</desc>
+<rect width="100%" height="100%" fill="#0d1117"/>
+<text x="22" y="34.00" font-size="22" fill="#f0f6fc" font-weight="700" text-anchor="start">Topological loss on CIFAR-10 features</text>
+<rect x="603" y="19" width="16" height="16" fill="#f0f6fc"/>
+<text x="627" y="33.00" font-size="17" fill="#f0f6fc" font-weight="700" text-anchor="start">FlashTDA PyTorch</text>
+<rect x="837" y="19" width="16" height="16" fill="#3fb950"/>
+<text x="861" y="33.00" font-size="17" fill="#f0f6fc" font-weight="700" text-anchor="start">FlashTDA JAX</text>
+<path d="M202 281.00H1006" stroke="#9198a1"/>
+<text x="187" y="287.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="end">0×</text>
+<path d="M202 232.39H1006" stroke="#3d444d" stroke-dasharray="5 5"/>
+<text x="187" y="238.39" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="end">25×</text>
+<path d="M202 183.79H1006" stroke="#3d444d" stroke-dasharray="5 5"/>
+<text x="187" y="189.79" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="end">50×</text>
+<path d="M202 135.18H1006" stroke="#3d444d" stroke-dasharray="5 5"/>
+<text x="187" y="141.18" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="end">75×</text>
+<path d="M202 86.57H1006" stroke="#3d444d" stroke-dasharray="5 5"/>
+<text x="187" y="92.57" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="end">100×</text>
+<text x="24" y="165.00" font-size="19" fill="#f0f6fc" font-weight="700" text-anchor="start">Speedup</text>
+<text x="24" y="189.00" font-size="18" fill="#f0f6fc" font-weight="400" text-anchor="start">vs GUDHI</text>
+<text x="24" y="311.00" font-size="17" fill="#f0f6fc" font-weight="700" text-anchor="start">Clouds per batch</text>
+<text x="269" y="311.00" font-size="18" fill="#f0f6fc" font-weight="700" text-anchor="middle">128</text>
+<rect x="217" y="236.32" width="48" height="44.68" fill="#f0f6fc"/>
+<rect x="215" y="212.32" width="52" height="19" fill="#0d1117"/>
+<text x="241" y="227.32" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">23×</text>
+<rect x="273" y="233.36" width="48" height="47.64" fill="#3fb950"/>
+<rect x="271" y="209.36" width="52" height="19" fill="#0d1117"/>
+<text x="297" y="224.36" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">25×</text>
+<text x="403" y="311.00" font-size="18" fill="#f0f6fc" font-weight="700" text-anchor="middle">256</text>
+<rect x="351" y="238.18" width="48" height="42.82" fill="#f0f6fc"/>
+<rect x="349" y="214.18" width="52" height="19" fill="#0d1117"/>
+<text x="375" y="229.18" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">22×</text>
+<rect x="407" y="235.67" width="48" height="45.33" fill="#3fb950"/>
+<rect x="405" y="211.67" width="52" height="19" fill="#0d1117"/>
+<text x="431" y="226.67" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">23×</text>
+<text x="537" y="311.00" font-size="18" fill="#f0f6fc" font-weight="700" text-anchor="middle">512</text>
+<rect x="485" y="247.85" width="48" height="33.15" fill="#f0f6fc"/>
+<rect x="483" y="223.85" width="52" height="19" fill="#0d1117"/>
+<text x="509" y="238.85" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">17×</text>
+<rect x="541" y="205.24" width="48" height="75.76" fill="#3fb950"/>
+<rect x="539" y="181.24" width="52" height="19" fill="#0d1117"/>
+<text x="565" y="196.24" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">39×</text>
+<text x="671" y="311.00" font-size="18" fill="#f0f6fc" font-weight="700" text-anchor="middle">1,024</text>
+<rect x="619" y="242.45" width="48" height="38.55" fill="#f0f6fc"/>
+<rect x="617" y="218.45" width="52" height="19" fill="#0d1117"/>
+<text x="643" y="233.45" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">20×</text>
+<rect x="675" y="212.72" width="48" height="68.28" fill="#3fb950"/>
+<rect x="673" y="188.72" width="52" height="19" fill="#0d1117"/>
+<text x="699" y="203.72" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">35×</text>
+<text x="805" y="311.00" font-size="18" fill="#f0f6fc" font-weight="700" text-anchor="middle">2,048</text>
+<rect x="753" y="231.86" width="48" height="49.14" fill="#f0f6fc"/>
+<rect x="751" y="207.86" width="52" height="19" fill="#0d1117"/>
+<text x="777" y="222.86" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">25×</text>
+<rect x="809" y="188.74" width="48" height="92.26" fill="#3fb950"/>
+<rect x="807" y="164.74" width="52" height="19" fill="#0d1117"/>
+<text x="833" y="179.74" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">47×</text>
+<text x="939" y="311.00" font-size="18" fill="#f0f6fc" font-weight="700" text-anchor="middle">4,096</text>
+<rect x="887" y="236.25" width="48" height="44.75" fill="#f0f6fc"/>
+<rect x="885" y="212.25" width="52" height="19" fill="#0d1117"/>
+<text x="911" y="227.25" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">23×</text>
+<rect x="943" y="196.35" width="48" height="84.65" fill="#3fb950"/>
+<rect x="941" y="172.35" width="52" height="19" fill="#0d1117"/>
+<text x="967" y="187.35" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">44×</text>
+<path d="M22 325H1006" stroke="#3d444d"/>
+<text x="24" y="353.00" font-size="17" fill="#f0f6fc" font-weight="400" text-anchor="start">torch-topological</text>
+<text x="269" y="353.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">29.18 ms</text>
+<text x="403" y="353.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">49.42 ms</text>
+<text x="537" y="353.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">98.73 ms</text>
+<text x="671" y="353.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">197.80 ms</text>
+<text x="805" y="353.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">439.24 ms</text>
+<text x="939" y="353.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">804.56 ms</text>
+<text x="24" y="381.00" font-size="17" fill="#f0f6fc" font-weight="400" text-anchor="start">giotto-ph</text>
+<text x="269" y="381.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">25.10 ms</text>
+<text x="403" y="381.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">44.01 ms</text>
+<text x="537" y="381.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">81.26 ms</text>
+<text x="671" y="381.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">175.53 ms</text>
+<text x="805" y="381.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">382.82 ms</text>
+<text x="939" y="381.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">692.52 ms</text>
+<text x="24" y="409.00" font-size="17" fill="#f0f6fc" font-weight="400" text-anchor="start">GUDHI</text>
+<text x="269" y="409.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">25.47 ms</text>
+<text x="403" y="409.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">34.71 ms</text>
+<text x="537" y="409.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">68.47 ms</text>
+<text x="671" y="409.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">150.36 ms</text>
+<text x="805" y="409.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">369.59 ms</text>
+<text x="939" y="409.00" font-size="16" fill="#f0f6fc" font-weight="400" text-anchor="middle">650.95 ms</text>
+<text x="24" y="437.00" font-size="17" fill="#f0f6fc" font-weight="700" text-anchor="start">FlashTDA PyTorch</text>
+<text x="269" y="437.00" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">1.11 ms</text>
+<text x="403" y="437.00" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">1.58 ms</text>
+<text x="537" y="437.00" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">4.02 ms</text>
+<text x="671" y="437.00" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">7.58 ms</text>
+<text x="805" y="437.00" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">14.62 ms</text>
+<text x="939" y="437.00" font-size="16" fill="#f0f6fc" font-weight="700" text-anchor="middle">28.28 ms</text>
+<text x="24" y="465.00" font-size="17" fill="#3fb950" font-weight="700" text-anchor="start">FlashTDA JAX</text>
+<text x="269" y="465.00" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">1.04 ms</text>
+<text x="403" y="465.00" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">1.49 ms</text>
+<text x="537" y="465.00" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">1.76 ms</text>
+<text x="671" y="465.00" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">4.28 ms</text>
+<text x="805" y="465.00" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">7.79 ms</text>
+<text x="939" y="465.00" font-size="16" fill="#3fb950" font-weight="700" text-anchor="middle">14.95 ms</text>
+</svg>

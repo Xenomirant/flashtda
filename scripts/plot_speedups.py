@@ -5,6 +5,7 @@ import json
 from math import isfinite
 from pathlib import Path
 from statistics import median
+from typing import NamedTuple
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "benchmarks/results/assessment"
@@ -79,28 +80,50 @@ def library_csv(cases):
     return "\n".join(lines)+"\n"
 
 
+class Palette(NamedTuple):
+    background: str
+    foreground: str
+    accent: str
+    muted: str
+    border: str
+
+
+# GitHub default background, foreground, success, muted text and border.
+LIGHT = Palette("#ffffff", "#1f2328", "#1a7f37", "#59636e", "#d1d9e0")
+DARK = Palette("#0d1117", "#f0f6fc", "#3fb950", "#9198a1", "#3d444d")
+
+
+def picture(stem, alt):
+    return (f'<picture>\n'
+            f'  <source media="(prefers-color-scheme: dark)" srcset="{stem}-dark.svg">\n'
+            f'  <source media="(prefers-color-scheme: light)" srcset="{stem}.svg">\n'
+            f'  <img alt="{escape(alt)}" src="{stem}.svg">\n'
+            '</picture>')
+
+
 def highlight(sweep):
     peaks = {backend: max(t["GUDHI"] / t[backend] for t in sweep.values()) for backend in GPU}
+    link = "docs/library-comparison.md#batch-scaling"
+    alt = (f"Speedup and time per batch for {min(sweep):,} to {max(sweep):,} point clouds. "
+           "See the benchmark table for all five methods.")
     return (f"Compute the topological loss **up to {peaks['JAX']:.0f}× faster in JAX and "
             f"{peaks['PyTorch']:.0f}× faster in PyTorch** compared with "
-            "[GUDHI CPU pairing](docs/library-comparison.md#batch-scaling).\n\n"
-            f"[![Speedup and time per batch for {min(sweep):,} to {max(sweep):,} point clouds. "
-            "See the benchmark table for all five methods.]"
-            "(docs/figures/h1-benchmark.svg)](docs/library-comparison.md#batch-scaling)")
+            f"[GUDHI CPU pairing]({link}).\n\n"
+            f'<a href="{link}">\n' + picture("docs/figures/h1-benchmark", alt) + "\n</a>")
 
 
-def scaling_chart(sweep, heading, peak):
+def scaling_chart(sweep, heading, peak, palette):
     """Linear speedups above the measured times, all aligned by batch."""
     columns = [(f"{n:,}", t) for n, t in sweep.items()]
-    colors = {"PyTorch": "#673965", "JAX": "#008469"}
-    ink = "#251f29"
+    ink = palette.foreground
+    colors = {"PyTorch": ink, "JAX": palette.accent}
     height = 486
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="{height}" '
         f'viewBox="0 0 1020 {height}" font-family="DejaVu Sans,Arial,sans-serif" role="img">',
         f'<title>{escape(heading)}</title>',
         '<desc>Each pair shows GUDHI median batch time divided by FlashTDA median batch time. Higher is better.</desc>',
-        '<rect width="100%" height="100%" fill="white"/>',
+        f'<rect width="100%" height="100%" fill="{palette.background}"/>',
     ]
 
     def text(x, y, label, size=17, color=ink, bold=False, anchor="middle"):
@@ -117,7 +140,7 @@ def scaling_chart(sweep, heading, peak):
     scale = 212 / peak
     for i in range(0, int(peak)+1, tick):
         y = 281 - i*scale
-        style = 'stroke="#ddd6dc" stroke-dasharray="5 5"' if i else 'stroke="#3c323d"'
+        style = f'stroke="{palette.border}" stroke-dasharray="5 5"' if i else f'stroke="{palette.muted}"'
         parts.append(f'<path d="M202 {y:.2f}H1006" {style}/>')
         text(187, y+6, f"{i}×", 16, anchor="end")
 
@@ -130,10 +153,10 @@ def scaling_chart(sweep, heading, peak):
             ratio = t["GUDHI"]/t[key]
             h = ratio*scale
             parts.append(f'<rect x="{x+offset-24:g}" y="{281-h:.2f}" width="48" height="{h:.2f}" fill="{colors[key]}"/>')
-            parts.append(f'<rect x="{x+offset-26:g}" y="{257-h:.2f}" width="52" height="19" fill="white"/>')
+            parts.append(f'<rect x="{x+offset-26:g}" y="{257-h:.2f}" width="52" height="19" fill="{palette.background}"/>')
             text(x+offset, 272-h, f"{ratio:.0f}×", 16, colors[key], True)
 
-    parts.append('<path d="M22 325H1006" stroke="#cfc5cd"/>')
+    parts.append(f'<path d="M22 325H1006" stroke="{palette.border}"/>')
     for i, key in enumerate(("torch-topological", "giotto-ph", "GUDHI", *GPU)):
         y = 353 + 28*i
         label = f"FlashTDA {key}" if key in GPU else key
@@ -166,10 +189,10 @@ def library_report(cases, scaling, original, extended):
         "Each cloud contains 64 aligned points. We vary the number of clouds processed together, "
         "from 128 to 4,096 (8,192 to 262,144 point positions). The README shows the MNIST run. "
         "Both runs use the loop loss (H1). The two datasets were timed separately.", "",
-        "### MNIST features", "", "![MNIST batch scaling](figures/h1-benchmark.svg)", "",
+        "### MNIST features", "", picture("figures/h1-benchmark", "MNIST batch scaling"), "",
         "<details><summary>Show table and speedups to one decimal place</summary>", "",
         library_table(scaling, "mnist", (1,), BATCHES), "", "</details>", "",
-        "### CIFAR-10 features", "", "![CIFAR-10 batch scaling](figures/library-wall.svg)", "",
+        "### CIFAR-10 features", "", picture("figures/library-wall", "CIFAR-10 batch scaling"), "",
         "<details><summary>Show table and speedups to one decimal place</summary>", "",
         library_table(scaling, "cifar10", (1,), BATCHES), "", "</details>", "",
         "[Scaling comparisons](../benchmarks/results/assessment/library-scaling.csv) · [Raw scaling runs](../benchmarks/results/assessment/library-scaling.json)", "",
@@ -216,7 +239,7 @@ def report(cases):
     rows = [
         "# Wall time and speedup", "",
         "For the current release, see the [large-batch library comparison](library-comparison.md). The tables below cover earlier kernel benchmarks.",
-        "", "![Feature loss and gradient speedups at 128 groups](figures/feature-speedups.svg)",
+        "", picture("figures/feature-speedups", "Feature loss and gradient speedups at 128 groups"),
         "",
         "**One batch includes the BF16 feature loss and student gradient.** Times are synchronized wall-clock medians after four warmups, with 20 measured batches per case on shared NVIDIA H100s. Model training and compilation are excluded.",
         "",
@@ -257,15 +280,15 @@ def report(cases):
     return "\n".join(rows)+"\n"
 
 
-def chart(title, baseline, groups, maximum, tick):
+def chart(title, baseline, groups, maximum, tick, palette):
     """One shared zero-based axis, with PyTorch first in every pair."""
     width, left, right, bottom = 960, 68, 938, 326
-    colors = ("#245886", "#80b5dc")
+    colors = (palette.foreground, palette.accent)
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="376" viewBox="0 0 {width} 376" '
-        'font-family="DejaVu Sans,Arial,sans-serif" fill="#222" role="img">',
+        f'font-family="DejaVu Sans,Arial,sans-serif" fill="{palette.foreground}" role="img">',
         f'<title>{escape(title)}</title><desc>Speedup over {escape(baseline)} on a shared NVIDIA H100.</desc>',
-        '<rect width="100%" height="100%" fill="white"/>',
+        f'<rect width="100%" height="100%" fill="{palette.background}"/>',
     ]
 
     def text(x, y, label, size=17, anchor="middle"):
@@ -284,7 +307,7 @@ def chart(title, baseline, groups, maximum, tick):
     for n in range(0, maximum+1, tick):
         y = bottom-n*scale
         text(left-12, y+6, f"{n}×", 16, "end")
-        bar(left, y, right-left, 1, "#ddd" if n else "#777")
+        bar(left, y, right-left, 1, palette.border if n else palette.muted)
 
     step = (right-left)/len(groups)
     w = min(64, int(step*.34))
@@ -296,22 +319,22 @@ def chart(title, baseline, groups, maximum, tick):
                 raise ValueError(f"Check axis scale for {label}")
             y = bottom-ratio*scale
             bar(center+offset, y, w, bottom-y, color)
-            bar(center+offset, y-21, w, 20, "white")
+            bar(center+offset, y-21, w, 20, palette.background)
             text(center+offset+w/2, y-7, f"{ratio:.1f}", 16)
     return "\n".join(parts+["</svg>", ""])
 
 
-def feature_chart(cases):
+def feature_chart(cases, palette):
     groups = []
     for dim in (1, 2):
         for name in ("MNIST", "CIFAR-10"):
             times = cases[128, dim, name]
             ratios = [speedup(times, "pool", key) for key in ("graph", "jax")]
             groups.append((f"H{dim} · {name}", ratios))
-    return chart("BF16 loss and gradient on H100 · 128 groups", "giotto-ph (12 workers)", groups, 60, 10)
+    return chart("BF16 loss and gradient on H100 · 128 groups", "giotto-ph (12 workers)", groups, 60, 10, palette)
 
 
-def recovery_chart():
+def recovery_chart(palette):
     raw = json.loads((DATA / "parallel-replay.json").read_text())
     timings = {(c["dim"], c["case"], c["backend"]): c["ms"]
                for run in raw.values() for c in run["cases"]}
@@ -321,7 +344,7 @@ def recovery_chart():
             ratios = [speedup(timings[dim, f"stress-{n}", backend], "base", "library")
                       for backend in ("torch", "jax")]
             groups.append((f"H{dim} · {n}/16", ratios))
-    return chart("BF16 loss and gradient on H100 · groups requiring recovery", "serial GPU recovery", groups, 20, 5)
+    return chart("BF16 loss and gradient on H100 · groups requiring recovery", "serial GPU recovery", groups, 20, 5, palette)
 
 
 def main():
@@ -338,13 +361,16 @@ def main():
     # Use the same linear axis for the two datasets.
     peak = max(t["GUDHI"]/t[k] for t in scaling.values() for k in GPU)
     plots = {
-        "figures/h1-benchmark.svg": scaling_chart(mnist, "Topological loss in BF16 training", peak),
-        "figures/library-wall.svg": scaling_chart(cifar, "Topological loss on CIFAR-10 features", peak),
         "library-comparison.md": library_report(wall, scaling, original, extended),
         "timings.md": report(cases),
-        "figures/feature-speedups.svg": feature_chart(cases),
-        "figures/recovery-speedups.svg": recovery_chart(),
     }
+    for suffix, palette in (("", LIGHT), ("-dark", DARK)):
+        plots[f"figures/h1-benchmark{suffix}.svg"] = scaling_chart(
+            mnist, "Topological loss in BF16 training", peak, palette)
+        plots[f"figures/library-wall{suffix}.svg"] = scaling_chart(
+            cifar, "Topological loss on CIFAR-10 features", peak, palette)
+        plots[f"figures/feature-speedups{suffix}.svg"] = feature_chart(cases, palette)
+        plots[f"figures/recovery-speedups{suffix}.svg"] = recovery_chart(palette)
     readme = ROOT / "README.md"
     before, section = readme.read_text(encoding="utf-8").split("<!-- highlight -->")
     _, after = section.split("<!-- /highlight -->")

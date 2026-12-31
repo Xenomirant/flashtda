@@ -23,7 +23,10 @@ for name in sorted(paths):
         errors.append(f"unexpected public file {name}")
     if path.suffix != ".md":
         continue
-    for href in re.findall(r'\]\(([^)]*)\)', path.read_text(encoding="utf-8")):
+    content = path.read_text(encoding="utf-8")
+    links = re.findall(r'\]\(([^)]*)\)', content)
+    links += re.findall(r'<(?:a|img|source)\b[^>]*?\b(?:href|src|srcset)="([^"]+)"', content)
+    for href in links:
         link = href.split("#")[0]
         if not link or ":" in link:
             continue

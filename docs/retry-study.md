@@ -6,7 +6,11 @@
 
 Each row measures the feature loss and BF16 student gradient for 16 groups on shared NVIDIA H100s. A stressed group triggers recovery for both the reference and the student. Speedup is the serial median divided by the library median over 20 paired batches after four warmups.
 
-![Parallel versus serial GPU recovery. Speedups range from 1.2–1.7× with one stressed group to 12.6–18.5× with all 16 stressed.](figures/recovery-speedups.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/recovery-speedups-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="figures/recovery-speedups.svg">
+  <img alt="Parallel versus serial GPU recovery. Speedups range from 1.2–1.7× with one stressed group to 12.6–18.5× with all 16 stressed." src="figures/recovery-speedups.svg">
+</picture>
 
 | Backend | 1 stressed group | 4 stressed groups | 16 stressed groups | All stressed, serial → library |
 |---|---:|---:|---:|---:|

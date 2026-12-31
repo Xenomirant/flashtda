@@ -8,7 +8,11 @@ Each cloud contains 64 aligned points. We vary the number of clouds processed to
 
 ### MNIST features
 
-![MNIST batch scaling](figures/h1-benchmark.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/h1-benchmark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="figures/h1-benchmark.svg">
+  <img alt="MNIST batch scaling" src="figures/h1-benchmark.svg">
+</picture>
 
 <details><summary>Show table and speedups to one decimal place</summary>
 
@@ -25,7 +29,11 @@ Each cloud contains 64 aligned points. We vary the number of clouds processed to
 
 ### CIFAR-10 features
 
-![CIFAR-10 batch scaling](figures/library-wall.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/library-wall-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="figures/library-wall.svg">
+  <img alt="CIFAR-10 batch scaling" src="figures/library-wall.svg">
+</picture>
 
 <details><summary>Show table and speedups to one decimal place</summary>
 
