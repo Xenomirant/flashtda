@@ -1,7 +1,8 @@
 # Benchmarks and checks
 
 [Ascend NPU evaluation](../docs/ascend.md) compares the custom kernels and end-to-end H1 training
-against the PyTorch tensor implementation on the same Ascend device.
+against the PyTorch tensor implementation on the same Ascend device. It also compares the
+BF16 H1 endpoint loss against an independent Ripser CPU pairing baseline.
 
 Use the [assessment guide](../docs/assessment.md) for the portable commands, required
 dependencies and failure criteria. Timing comparisons require an idle GPU, quiet CPUs

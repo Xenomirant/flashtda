@@ -103,15 +103,18 @@ def test_cloud_bars(npu, dim, threshold, dtype):
 def test_h1_endpoint_loss(npu):
     from flashtda.torch.geometry import h1_loss
 
-    phi = torch.arange(16) * (2 * torch.pi / 16)
-    reference = torch.stack((phi.cos(), phi.sin()), dim=1)[None]
-    jitter = torch.randn(reference.shape, generator=torch.Generator().manual_seed(16)) * 0.03
+    phi = torch.arange(64) * (2 * torch.pi / 64)
+    rng = torch.Generator().manual_seed(31)
+    circle = torch.stack((phi.cos(), phi.sin()), dim=1) @ torch.randn((2, 16), generator=rng)
+    reference = circle + 0.08 * torch.randn((8, 64, 16), generator=rng)
+    features = reference + 0.04 * torch.randn(reference.shape, generator=rng)
 
     def evaluate(device):
-        features = (reference + jitter).to(device).requires_grad_()
-        loss = h1_loss(reference.to(device), features)
-        grad, = torch.autograd.grad(loss, features)
+        student = features.to(device=device, dtype=torch.bfloat16).requires_grad_()
+        teacher = reference.to(device=device, dtype=torch.bfloat16)
+        loss = h1_loss(teacher, student)
+        grad, = torch.autograd.grad(loss, student)
         return loss.cpu(), grad.cpu()
 
     for actual, expected in zip(evaluate(npu), evaluate("cpu")):
-        torch.testing.assert_close(actual, expected, atol=2e-5, rtol=2e-5)
+        torch.testing.assert_close(actual, expected, atol=1e-7, rtol=0.01)

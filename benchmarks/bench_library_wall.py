@@ -41,27 +41,31 @@ def ripserpp_diagrams(ranked, dim):
             yield np.empty((0, 2))
 
 
+def ranked_endpoint_counts(matrices, triangle, diagram_fn, counts):
+    """Map diagram levels to filtration edges with a common stable tie order."""
+    u, v = triangle
+    order = np.argsort(matrices[:, u, v], axis=1, kind="stable")
+    ranked = np.zeros_like(matrices)
+    cloud = np.arange(len(matrices))[:, None]
+    ranked[cloud, u[order], v[order]] = ranked[cloud, v[order], u[order]] = np.arange(1, len(u) + 1)
+    for weights, indices, diagram in zip(counts, order, diagram_fn(ranked), strict=True):
+        if not ((diagram >= 1) & (diagram <= len(u)) & (diagram == np.floor(diagram))).all():
+            raise ValueError("Invalid persistence endpoint ranks")
+        edge = indices[diagram.ravel().astype(np.intp) - 1]
+        np.add.at(weights, (u[edge], v[edge]), 1)
+
+
 def pair(job):
     method, dim, start, end = job
     n = 64//dim
     matrices = np.frombuffer(shared, np.float32, count=end*n*n).reshape(-1, n, n)[start:]
     hist = np.frombuffer(counts, np.float32, count=end*n*n).reshape(-1, n, n)[start:]
     hist.fill(0)
-    if method in ("GUDHI", "Ripser++"):
-        # Both libraries return filtration values. Encode the input edge
-        # order exactly so tied values cannot be mapped back to the wrong edge.
-        u, v = triangle[dim]
-        order = np.argsort(matrices[:, u, v], axis=1, kind="stable")
-        ranked = np.zeros_like(matrices)
-        k = np.arange(len(matrices))[:, None]
-        ranked[k, u[order], v[order]] = ranked[k, v[order], u[order]] = np.arange(1, len(u)+1)
-        diagrams = (gudhi[dim].transform(ranked) if method == "GUDHI"
-                    else ripserpp_diagrams(ranked, dim))
-        for w, indices, bars in zip(hist, order, diagrams, strict=True):
-            if not ((bars >= 1) & (bars <= len(u)) & (bars == np.floor(bars))).all():
-                raise ValueError(f"Invalid {method} endpoint ranks")
-            ij = indices[bars.ravel().astype(np.intp)-1]
-            np.add.at(w, (u[ij], v[ij]), 1)
+    if method == "GUDHI":
+        ranked_endpoint_counts(matrices, triangle[dim], gudhi[dim].transform, hist)
+        return
+    if method == "Ripser++":
+        ranked_endpoint_counts(matrices, triangle[dim], lambda ranked: ripserpp_diagrams(ranked, dim), hist)
         return
     if method == "giotto-ph":
         edges = (ripser(d, metric="precomputed", maxdim=dim, coeff=2, n_threads=1,

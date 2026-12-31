@@ -57,6 +57,14 @@ python -m pytest -q tests/test_npu.py
 python -m benchmarks.bench_npu --cann 8.3.RC1 --output /tmp/ascend-910c.json
 ```
 
+For the independent library comparison, install Ripser and run the matched endpoint-loss benchmark.
+
+```sh
+python -m pip install ripser==0.7.1
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m benchmarks.bench_npu_libraries \
+  --cann 8.3.RC1 --cpu "HiSilicon ARM64 host" --output /tmp/ascend-910c-library.json
+```
+
 The GitHub release attaches the measured JSON as `npu-benchmark.json` with its checksum.
 
 ## ModelMate results
@@ -68,19 +76,39 @@ of the total lifetime of its valid bars.
 
 | Operation | Shape | PyTorch tensor path (ms) | With Triton-Ascend (ms) | Speedup |
 |---|---|---:|---:|---:|
-| Distance ordering | 32 × 32 × 16 | 0.271 | 0.139 | 1.95× |
-| Distance ordering | 128 × 64 × 16 | 0.280 | 0.296 | 0.95× |
-| Distance ordering | 32 × 128 × 16 | 0.280 | 0.189 | 1.48× |
-| Distance ordering | 1 × 512 × 16 | 0.264 | 0.165 | 1.60× |
-| Distance ordering | 1 × 1024 × 64 | 1.158 | 0.286 | 4.05× |
-| H1 forward + backward | 8 × 32 × 3 | 38.934 | 33.218 | 1.17× |
-| H1 forward + backward | 32 × 64 × 3 | 110.285 | 78.761 | 1.40× |
-| H1 forward + backward | 1 × 128 × 3 | 378.209 | 280.918 | 1.35× |
-| H1 forward + backward | 1 × 256 × 3 | 1314.163 | 1239.990 | 1.06× |
+| Distance ordering | 32 × 32 × 16 | 0.312 | 0.144 | 2.17× |
+| Distance ordering | 128 × 64 × 16 | 0.288 | 0.293 | 0.98× |
+| Distance ordering | 32 × 128 × 16 | 0.297 | 0.192 | 1.55× |
+| Distance ordering | 1 × 512 × 16 | 0.247 | 0.154 | 1.61× |
+| Distance ordering | 1 × 1024 × 64 | 1.166 | 0.280 | 4.16× |
+| H1 forward + backward | 8 × 32 × 3 | 39.677 | 28.045 | 1.41× |
+| H1 forward + backward | 32 × 64 × 3 | 107.062 | 74.757 | 1.43× |
+| H1 forward + backward | 1 × 128 × 3 | 278.652 | 264.384 | 1.05× |
+| H1 forward + backward | 1 × 256 × 3 | 1224.049 | 1186.747 | 1.03× |
 
 For 1,024 points in 64 dimensions, the distance kernel reduced peak additional PyTorch allocations
 from 512 MiB to 4 MiB. For H1 on a single 256-point circle, the accelerated path used 461 MiB
-against 293 MiB for the tensor path. These allocation counts exclude memory outside PyTorch's
-allocator.
+against 293 MiB for the tensor path. These allocation counts exclude memory outside PyTorch’s allocator.
+
+## Library comparison
+
+Both paths compute the BF16 H1 endpoint loss and student gradient for paired synthetic clouds.
+The Ripser 0.7.1 baseline computes persistence on the ModelMate HiSilicon ARM64 host with one
+worker. Both paths use the 910C for the shared distance, loss, and gradient calculations. Ripser's
+time includes copying the distances to the host, recovering the endpoints, and copying the
+endpoint counts back. Each row is the median of 12 synchronized samples after four warm-ups,
+with the execution order alternating. Loss and gradient agreed elementwise on all three inputs
+before timing.
+
+| Clouds | Points × coordinates | Ripser CPU pairing (ms) | FlashTDA 910C (ms) | Ripser time / FlashTDA time |
+|---:|---:|---:|---:|---:|
+| 8 | 64 × 16 | 23.63 | 65.96 | 0.36× |
+| 32 | 64 × 16 | 88.58 | 91.98 | 0.96× |
+| 128 | 64 × 16 | 349.89 | 156.94 | 2.23× |
+
+Ripser is faster for the two smaller batches. At 128 clouds, FlashTDA is 2.23× faster. This
+comparison uses synthetic inputs and one CPU worker. The H100 figures use BF16 MNIST features,
+a different CPU baseline, and 12 workers. See the [H100 library benchmark](library-comparison.md#gpu-comparison)
+for that setup.
 
 [Raw benchmark measurements and runtime versions](../benchmarks/results/ascend-910c.json)

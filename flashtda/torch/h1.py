@@ -312,7 +312,10 @@ def rips_h1_pairs(D: torch.Tensor, components: bool = True, threshold: float | N
         for i in range(0, b.shape[0], step):
             while True:
                 new = F.add(L[a[i:i + step]], L[c[i:i + step]])
-                if torch.equal(new, L[rows + i:rows + i + step]):
+                current = L[rows + i:rows + i + step]
+                # The Ascend Equal operator can report premature convergence on packed labels.
+                converged = bool((new == current).all()) if dev.type == "npu" else torch.equal(new, current)
+                if converged:
                     break
                 L[rows + i:rows + i + step] = new
 
