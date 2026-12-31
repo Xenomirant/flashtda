@@ -89,3 +89,5 @@ The [BF16 matrix study](../docs/matrix-study.md) compares matrix pullbacks,
 gradient regularizers and reference caching. Its optional CUDA endpoint
 histogram is built with `bash benchmarks/build_h1_counts.sh`. The report
 includes instructions for the PyTorch, JAX and giotto-ph comparisons.
+
+The [large-batch comparison](../docs/library-comparison.md) measures wall time for giotto-ph, GUDHI, torch-topological and the FlashTDA CUDA wheels at 128, 256 and 512 groups. The [benchmark](bench_library_wall.py) saves raw timings and loss and gradient checks. Run `python scripts/plot_speedups.py --check` to verify the published tables and figures against the saved measurements.

@@ -4,9 +4,9 @@
 
 [**Download v0.1.0**](https://github.com/Xenomirant/flashtda/releases/tag/v0.1.0) · [Quick start](#quick-start) · [Performance](#performance) · [Deployment and inference](docs/deployment.md) · [API guide](docs/api-guide.md) · [Stress testing](docs/assessment.md) · [MIT license](LICENSE)
 
-On shared NVIDIA H100s, the BF16 feature loss and gradient took **0.65–0.89 ms** for 128 groups with PyTorch CUDA Graphs or JAX JIT, down from **29.33–34.09 ms** with 12 giotto-ph workers. That saved **97.1–98.1%** of wall time for this operation. The rest of the training step is excluded.
+For 512 groups of CIFAR-10 features, FlashTDA used **97.3–98.9% less wall time** than GUDHI, the fastest of the three external methods tested. This measures the BF16 loss and student gradient on a shared H100.
 
-[![BF16 loss and gradient speedups over giotto-ph for H1 and H2 on MNIST and CIFAR-10. PyTorch CUDA Graphs reached 34.5–52.4× and JAX JIT reached 36.8–51.5×.](docs/figures/feature-speedups.svg)](docs/timings.md#128-groups)
+[![Wall time for 512 groups of CIFAR-10 features. H1 took 91.41 ms with GUDHI, 2.45 ms with FlashTDA PyTorch and 1.59 ms with FlashTDA JAX. H2 took 105.27, 1.51 and 1.16 ms respectively.](docs/figures/library-wall.svg)](docs/library-comparison.md)
 
 ## What the loss measures
 
@@ -96,29 +96,24 @@ In a training loop, combine `task_loss + weight * geometry_loss` before differen
 
 ## Performance
 
-### How long does a batch take?
-
-For **16 groups of 64 examples** from an MNIST classifier, the H1 loss and student gradient on a shared NVIDIA H100 took **under 0.6 ms** with CUDA Graph replay or JAX JIT. The same objective took **1.79 ms** in eager PyTorch.
+Median **milliseconds per batch** on CIFAR-10 features. Percentages show the change in wall time relative to GUDHI.
 
 <!-- timing-table -->
-| Execution | giotto-ph | FlashTDA | Time saved | Speedup | Throughput gain |
-|:--|--:|--:|--:|--:|--:|
-| PyTorch eager | 6.505 ms | **1.790 ms** | 72.5% | **3.6×** | +263% |
-| PyTorch CUDA Graph | 6.505 ms | **0.593 ms** | 90.9% | **11.0×** | +997% |
-| JAX JIT | 6.505 ms | **0.548 ms** | 91.6% | **11.9×** | +1,086% |
+| Loss | Groups | giotto-ph | GUDHI | torch-topological | FlashTDA PyTorch | FlashTDA JAX |
+|:--|--:|--:|--:|--:|--:|--:|
+| H1 | 128 | 26.63 | 24.70 | 30.95 | **1.13** (-95.4%) | **1.11** (-95.5%) |
+| H1 | 256 | 50.39 | 46.62 | 57.64 | **1.53** (-96.7%) | **1.30** (-97.2%) |
+| H1 | 512 | 96.43 | 91.41 | 108.78 | **2.45** (-97.3%) | **1.59** (-98.3%) |
+| H2 | 128 | 31.53 | 22.30 | 35.71 | **0.72** (-96.8%) | **0.61** (-97.3%) |
+| H2 | 256 | 60.89 | 54.03 | 70.23 | **0.97** (-98.2%) | **0.78** (-98.6%) |
+| H2 | 512 | 116.75 | 105.27 | 136.14 | **1.51** (-98.6%) | **1.16** (-98.9%) |
 <!-- /timing-table -->
 
-Each time is the median of 20 synchronized batches after warmup. Both paths used GPU normalization and a GPU backward pass. The baseline used 12 persistent giotto-ph workers and includes transfers for pairing. Throughput gain measures the increase in batches per second for the loss and gradient. Ratios use unrounded times.
+All methods include GPU normalization and backward computation. External libraries use 12 CPU workers for pairing. FlashTDA uses PyTorch CUDA Graphs or JAX JIT. Timings exclude the model step and compilation.
 
-At 16 groups across both datasets and losses, speedups ranged from **9.8–14.3×** with CUDA Graphs or JAX JIT and **3.6–3.8×** with eager PyTorch.
-
-[8 groups](docs/timings.md#8-groups) · [16 groups](docs/timings.md#16-groups) · [128 groups](docs/timings.md#128-groups) · [Overflow stress test](docs/timings.md#overflow-stress-test)
-
-The baseline comparison predates parallel recovery. A [separate replay](docs/retry-study.md) found no consistent change on ordinary features. GPU contention and repeated retries can affect the timings.
+[MNIST and CIFAR-10 results](docs/library-comparison.md) · [Pairwise comparisons](benchmarks/results/assessment/library-wall.csv) · [Smaller batches and eager mode](docs/timings.md)
 
 **What does this cost in training?** In an [earlier classifier study](docs/promotion.md#training-and-refresh), adding H1 raised mean step time from 0.18–0.33 ms to 0.61–1.09 ms. On CIFAR-10, the fraction of the input's five nearest neighbours retained in the learned representation rose from about 46% to 59%. Classification accuracy showed no consistent gain. H2 training quality remains unmeasured.
-
-[Benchmark methods and timings](docs/endpoint-kernels.md#comparison-with-prior-software) · [CSV](benchmarks/results/assessment/endpoints.csv) · [Raw measurements](benchmarks/results/assessment/endpoints.json)
 
 ## How CUDA is used
 

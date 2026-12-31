@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="308" viewBox="0 0 980 308" font-family="DejaVu Sans,Arial,sans-serif" fill="#222" role="img">
+<title>BF16 loss and gradient on CIFAR-10 features, 512 groups</title>
+<desc>Median wall time in milliseconds. Lower is better. Shared NVIDIA H100.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="490.00" y="30" font-size="22" text-anchor="middle">BF16 loss and gradient · CIFAR-10 features · 512 groups</text>
+<text x="14.00" y="68" font-size="17" text-anchor="start">Wall time (ms)</text>
+<text x="230.00" y="68" font-size="17" text-anchor="start">H1 · 64 points</text>
+<path d="M230 80v190" stroke="#888"/>
+<text x="612.00" y="68" font-size="17" text-anchor="start">H2 · 32 points</text>
+<path d="M612 80v190" stroke="#888"/>
+<text x="14.00" y="106" font-size="17" text-anchor="start">giotto-ph</text>
+<rect x="230" y="89" width="187.705" height="22" fill="#94a0ab"/>
+<text x="425.71" y="106" font-size="16" text-anchor="start">96.43</text>
+<rect x="612" y="89" width="227.264" height="22" fill="#94a0ab"/>
+<text x="847.26" y="106" font-size="16" text-anchor="start">116.75</text>
+<text x="14.00" y="144" font-size="17" text-anchor="start">GUDHI</text>
+<rect x="230" y="127" width="177.944" height="22" fill="#94a0ab"/>
+<text x="415.94" y="144" font-size="16" text-anchor="start">91.41</text>
+<rect x="612" y="127" width="204.918" height="22" fill="#94a0ab"/>
+<text x="824.92" y="144" font-size="16" text-anchor="start">105.27</text>
+<text x="14.00" y="182" font-size="17" text-anchor="start">torch-topological</text>
+<rect x="230" y="165" width="211.751" height="22" fill="#94a0ab"/>
+<text x="449.75" y="182" font-size="16" text-anchor="start">108.78</text>
+<rect x="612" y="165" width="265.000" height="22" fill="#94a0ab"/>
+<text x="885.00" y="182" font-size="16" text-anchor="start">136.14</text>
+<text x="14.00" y="220" font-size="17" text-anchor="start">FlashTDA (PyTorch)</text>
+<rect x="230" y="203" width="4.774" height="22" fill="#245886"/>
+<text x="242.77" y="220" font-size="16" text-anchor="start">2.45  (-97.3%)</text>
+<rect x="612" y="203" width="2.945" height="22" fill="#245886"/>
+<text x="622.94" y="220" font-size="16" text-anchor="start">1.51  (-98.6%)</text>
+<text x="14.00" y="258" font-size="17" text-anchor="start">FlashTDA (JAX)</text>
+<rect x="230" y="241" width="3.090" height="22" fill="#245886"/>
+<text x="241.09" y="258" font-size="16" text-anchor="start">1.59  (-98.3%)</text>
+<rect x="612" y="241" width="2.257" height="22" fill="#245886"/>
+<text x="622.26" y="258" font-size="16" text-anchor="start">1.16  (-98.9%)</text>
+<text x="14.00" y="295" font-size="15" text-anchor="start">Shared H100 · 12 workers per CPU baseline · Median of 20 batches · Percent change vs GUDHI</text>
+</svg>
