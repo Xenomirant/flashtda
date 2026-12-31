@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 · 2027-01-01
+
+- Added an Ascend 910C quick start to the PyPI description, with installation and a smoke test
+  that checks both Triton-Ascend kernel launches.
+
 ## 0.2.0 · 2027-01-01
 
 - Added PyTorch Vietoris–Rips kernels for Ascend with Triton-Ascend. The main wheel includes
