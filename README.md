@@ -56,7 +56,7 @@ Install FlashTDA from [PyPI](https://pypi.org/project/flashtda/) for your framew
 
 For GPU training, start with a CUDA-enabled build of your framework. FlashTDA ships precompiled
 PyTorch kernels. For JAX on Linux x86-64, install the [matching CUDA add-on](docs/deployment.md#jax-cuda)
-from [GitHub Releases](https://github.com/Xenomirant/flashtda/releases/tag/v0.1.0).
+from [GitHub Releases](https://github.com/Xenomirant/flashtda/releases/tag/v0.2.0).
 For PyTorch on Ascend NPUs, see [installation and benchmarks](docs/ascend.md).
 
 ### Compute barcodes

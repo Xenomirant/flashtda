@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 · 2027-01-01
 
 - Added PyTorch Vietoris–Rips kernels for Ascend with Triton-Ascend. The main wheel includes
   the kernel sources for just-in-time compilation. See the [Ascend installation and benchmarks](docs/ascend.md).
