@@ -17,7 +17,7 @@ Compute the topological loss **up to 109× faster in JAX and 64× faster in PyTo
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/h1-benchmark-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="docs/figures/h1-benchmark.svg">
-  <img alt="Speedup and time per batch for 128 to 4,096 point clouds. See the benchmark table for all five methods." src="docs/figures/h1-benchmark.svg">
+  <img alt="Median wall time for 128 to 4,096 point clouds on a log scale. At 4,096 clouds GUDHI took 672.90 ms, FlashTDA PyTorch 14.99 ms and FlashTDA JAX 8.11 ms." src="docs/figures/h1-benchmark.svg">
 </picture>
 </a>
 <!-- /highlight -->

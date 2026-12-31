@@ -4,7 +4,7 @@ We report median wall time in **milliseconds per batch** for the BF16 loss and s
 
 ## Batch scaling
 
-Each cloud contains 64 aligned points. We vary the number of clouds processed together, from 128 to 4,096 (8,192 to 262,144 point positions). The README shows the MNIST run. Both runs use the loop loss (H1). The two datasets were timed separately.
+Each cloud contains 64 aligned points. We vary the number of clouds processed together, from 128 to 4,096 (8,192 to 262,144 point positions). The README shows the MNIST run. Both runs use the loop loss (H1). Each step on the vertical axis represents a tenfold increase in time.
 
 ### MNIST features
 
@@ -14,7 +14,7 @@ Each cloud contains 64 aligned points. We vary the number of clouds processed to
   <img alt="MNIST batch scaling" src="figures/h1-benchmark.svg">
 </picture>
 
-<details><summary>Show table and speedups to one decimal place</summary>
+<details><summary>Show all five methods, wall times and speedups</summary>
 
 | Loss | Clouds | giotto-ph | GUDHI | torch-topological | FlashTDA PyTorch | FlashTDA JAX |
 |:--|--:|--:|--:|--:|--:|--:|
@@ -35,7 +35,7 @@ Each cloud contains 64 aligned points. We vary the number of clouds processed to
   <img alt="CIFAR-10 batch scaling" src="figures/library-wall.svg">
 </picture>
 
-<details><summary>Show table and speedups to one decimal place</summary>
+<details><summary>Show all five methods, wall times and speedups</summary>
 
 | Loss | Clouds | giotto-ph | GUDHI | torch-topological | FlashTDA PyTorch | FlashTDA JAX |
 |:--|--:|--:|--:|--:|--:|--:|

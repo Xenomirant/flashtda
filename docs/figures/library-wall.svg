@@ -1,101 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="486" viewBox="0 0 1020 486" font-family="DejaVu Sans,Arial,sans-serif" role="img">
-<title>Topological loss on CIFAR-10 features</title>
-<desc>Each pair shows GUDHI median batch time divided by FlashTDA median batch time. Higher is better.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="426" viewBox="0 0 1100 426" font-family="Georgia,Times New Roman,DejaVu Serif,serif" fill="#1f2328" role="img">
+<title>Topological loss on CIFAR-10 features · milliseconds per batch</title>
+<desc>Median time per batch. Logarithmic time scale. Lower is better.</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
-<text x="22" y="34.00" font-size="22" fill="#1f2328" font-weight="700" text-anchor="start">Topological loss on CIFAR-10 features</text>
-<rect x="603" y="19" width="16" height="16" fill="#1f2328"/>
-<text x="627" y="33.00" font-size="17" fill="#1f2328" font-weight="700" text-anchor="start">FlashTDA PyTorch</text>
-<rect x="837" y="19" width="16" height="16" fill="#1a7f37"/>
-<text x="861" y="33.00" font-size="17" fill="#1f2328" font-weight="700" text-anchor="start">FlashTDA JAX</text>
-<path d="M202 281.00H1006" stroke="#59636e"/>
-<text x="187" y="287.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="end">0×</text>
-<path d="M202 232.39H1006" stroke="#d1d9e0" stroke-dasharray="5 5"/>
-<text x="187" y="238.39" font-size="16" fill="#1f2328" font-weight="400" text-anchor="end">25×</text>
-<path d="M202 183.79H1006" stroke="#d1d9e0" stroke-dasharray="5 5"/>
-<text x="187" y="189.79" font-size="16" fill="#1f2328" font-weight="400" text-anchor="end">50×</text>
-<path d="M202 135.18H1006" stroke="#d1d9e0" stroke-dasharray="5 5"/>
-<text x="187" y="141.18" font-size="16" fill="#1f2328" font-weight="400" text-anchor="end">75×</text>
-<path d="M202 86.57H1006" stroke="#d1d9e0" stroke-dasharray="5 5"/>
-<text x="187" y="92.57" font-size="16" fill="#1f2328" font-weight="400" text-anchor="end">100×</text>
-<text x="24" y="165.00" font-size="19" fill="#1f2328" font-weight="700" text-anchor="start">Speedup</text>
-<text x="24" y="189.00" font-size="18" fill="#1f2328" font-weight="400" text-anchor="start">vs GUDHI</text>
-<text x="24" y="311.00" font-size="17" fill="#1f2328" font-weight="700" text-anchor="start">Clouds per batch</text>
-<text x="269" y="311.00" font-size="18" fill="#1f2328" font-weight="700" text-anchor="middle">128</text>
-<rect x="217" y="236.32" width="48" height="44.68" fill="#1f2328"/>
-<rect x="215" y="212.32" width="52" height="19" fill="#ffffff"/>
-<text x="241" y="227.32" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">23×</text>
-<rect x="273" y="233.36" width="48" height="47.64" fill="#1a7f37"/>
-<rect x="271" y="209.36" width="52" height="19" fill="#ffffff"/>
-<text x="297" y="224.36" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">25×</text>
-<text x="403" y="311.00" font-size="18" fill="#1f2328" font-weight="700" text-anchor="middle">256</text>
-<rect x="351" y="238.18" width="48" height="42.82" fill="#1f2328"/>
-<rect x="349" y="214.18" width="52" height="19" fill="#ffffff"/>
-<text x="375" y="229.18" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">22×</text>
-<rect x="407" y="235.67" width="48" height="45.33" fill="#1a7f37"/>
-<rect x="405" y="211.67" width="52" height="19" fill="#ffffff"/>
-<text x="431" y="226.67" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">23×</text>
-<text x="537" y="311.00" font-size="18" fill="#1f2328" font-weight="700" text-anchor="middle">512</text>
-<rect x="485" y="247.85" width="48" height="33.15" fill="#1f2328"/>
-<rect x="483" y="223.85" width="52" height="19" fill="#ffffff"/>
-<text x="509" y="238.85" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">17×</text>
-<rect x="541" y="205.24" width="48" height="75.76" fill="#1a7f37"/>
-<rect x="539" y="181.24" width="52" height="19" fill="#ffffff"/>
-<text x="565" y="196.24" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">39×</text>
-<text x="671" y="311.00" font-size="18" fill="#1f2328" font-weight="700" text-anchor="middle">1,024</text>
-<rect x="619" y="242.45" width="48" height="38.55" fill="#1f2328"/>
-<rect x="617" y="218.45" width="52" height="19" fill="#ffffff"/>
-<text x="643" y="233.45" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">20×</text>
-<rect x="675" y="212.72" width="48" height="68.28" fill="#1a7f37"/>
-<rect x="673" y="188.72" width="52" height="19" fill="#ffffff"/>
-<text x="699" y="203.72" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">35×</text>
-<text x="805" y="311.00" font-size="18" fill="#1f2328" font-weight="700" text-anchor="middle">2,048</text>
-<rect x="753" y="231.86" width="48" height="49.14" fill="#1f2328"/>
-<rect x="751" y="207.86" width="52" height="19" fill="#ffffff"/>
-<text x="777" y="222.86" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">25×</text>
-<rect x="809" y="188.74" width="48" height="92.26" fill="#1a7f37"/>
-<rect x="807" y="164.74" width="52" height="19" fill="#ffffff"/>
-<text x="833" y="179.74" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">47×</text>
-<text x="939" y="311.00" font-size="18" fill="#1f2328" font-weight="700" text-anchor="middle">4,096</text>
-<rect x="887" y="236.25" width="48" height="44.75" fill="#1f2328"/>
-<rect x="885" y="212.25" width="52" height="19" fill="#ffffff"/>
-<text x="911" y="227.25" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">23×</text>
-<rect x="943" y="196.35" width="48" height="84.65" fill="#1a7f37"/>
-<rect x="941" y="172.35" width="52" height="19" fill="#ffffff"/>
-<text x="967" y="187.35" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">44×</text>
-<path d="M22 325H1006" stroke="#d1d9e0"/>
-<text x="24" y="353.00" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">torch-topological</text>
-<text x="269" y="353.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">29.18 ms</text>
-<text x="403" y="353.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">49.42 ms</text>
-<text x="537" y="353.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">98.73 ms</text>
-<text x="671" y="353.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">197.80 ms</text>
-<text x="805" y="353.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">439.24 ms</text>
-<text x="939" y="353.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">804.56 ms</text>
-<text x="24" y="381.00" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">giotto-ph</text>
-<text x="269" y="381.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">25.10 ms</text>
-<text x="403" y="381.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">44.01 ms</text>
-<text x="537" y="381.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">81.26 ms</text>
-<text x="671" y="381.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">175.53 ms</text>
-<text x="805" y="381.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">382.82 ms</text>
-<text x="939" y="381.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">692.52 ms</text>
-<text x="24" y="409.00" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">GUDHI</text>
-<text x="269" y="409.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">25.47 ms</text>
-<text x="403" y="409.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">34.71 ms</text>
-<text x="537" y="409.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">68.47 ms</text>
-<text x="671" y="409.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">150.36 ms</text>
-<text x="805" y="409.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">369.59 ms</text>
-<text x="939" y="409.00" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">650.95 ms</text>
-<text x="24" y="437.00" font-size="17" fill="#1f2328" font-weight="700" text-anchor="start">FlashTDA PyTorch</text>
-<text x="269" y="437.00" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">1.11 ms</text>
-<text x="403" y="437.00" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">1.58 ms</text>
-<text x="537" y="437.00" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">4.02 ms</text>
-<text x="671" y="437.00" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">7.58 ms</text>
-<text x="805" y="437.00" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">14.62 ms</text>
-<text x="939" y="437.00" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">28.28 ms</text>
-<text x="24" y="465.00" font-size="17" fill="#1a7f37" font-weight="700" text-anchor="start">FlashTDA JAX</text>
-<text x="269" y="465.00" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">1.04 ms</text>
-<text x="403" y="465.00" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">1.49 ms</text>
-<text x="537" y="465.00" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">1.76 ms</text>
-<text x="671" y="465.00" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">4.28 ms</text>
-<text x="805" y="465.00" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">7.79 ms</text>
-<text x="939" y="465.00" font-size="16" fill="#1a7f37" font-weight="700" text-anchor="middle">14.95 ms</text>
+<text x="16" y="29.00" font-size="22" fill="#1f2328" text-anchor="start">Wall time per batch (ms)</text>
+<text x="16" y="54.00" font-size="16" fill="#59636e" text-anchor="start">Log scale · lower is better</text>
+<text x="66" y="364.00" font-size="17" fill="#59636e" text-anchor="end">0.1</text>
+<path d="M78 358H1088" stroke="#d1d9e0"/>
+<text x="66" y="296.00" font-size="17" fill="#59636e" text-anchor="end">1</text>
+<path d="M78 290H1088" stroke="#d1d9e0" stroke-dasharray="4 6"/>
+<text x="66" y="228.00" font-size="17" fill="#59636e" text-anchor="end">10</text>
+<path d="M78 222H1088" stroke="#d1d9e0" stroke-dasharray="4 6"/>
+<text x="66" y="160.00" font-size="17" fill="#59636e" text-anchor="end">100</text>
+<path d="M78 154H1088" stroke="#d1d9e0" stroke-dasharray="4 6"/>
+<text x="66" y="92.00" font-size="17" fill="#59636e" text-anchor="end">1,000</text>
+<path d="M78 86H1088" stroke="#d1d9e0" stroke-dasharray="4 6"/>
+<rect x="552" y="20.00" width="12" height="12.00" fill="#59636e"/>
+<text x="572" y="32.00" font-size="18" fill="#1f2328" text-anchor="start">GUDHI</text>
+<rect x="101.167" y="194.39" width="22" height="163.61" fill="#59636e"/>
+<rect x="81.1667" y="170.39" width="62" height="18.00" fill="#ffffff"/>
+<text x="112.167" y="185.39" font-size="16" fill="#59636e" text-anchor="middle">25.47</text>
+<rect x="269.5" y="185.24" width="22" height="172.76" fill="#59636e"/>
+<rect x="249.5" y="161.24" width="62" height="18.00" fill="#ffffff"/>
+<text x="280.5" y="176.24" font-size="16" fill="#59636e" text-anchor="middle">34.71</text>
+<rect x="437.833" y="165.19" width="22" height="192.81" fill="#59636e"/>
+<rect x="417.833" y="141.19" width="62" height="18.00" fill="#ffffff"/>
+<text x="448.833" y="156.19" font-size="16" fill="#59636e" text-anchor="middle">68.47</text>
+<rect x="606.167" y="141.95" width="22" height="216.05" fill="#59636e"/>
+<rect x="586.167" y="117.95" width="62" height="18.00" fill="#ffffff"/>
+<text x="617.167" y="132.95" font-size="16" fill="#59636e" text-anchor="middle">150.36</text>
+<rect x="774.5" y="115.39" width="22" height="242.61" fill="#59636e"/>
+<rect x="754.5" y="91.39" width="62" height="18.00" fill="#ffffff"/>
+<text x="785.5" y="106.39" font-size="16" fill="#59636e" text-anchor="middle">369.59</text>
+<rect x="942.833" y="98.68" width="22" height="259.32" fill="#59636e"/>
+<rect x="922.833" y="74.68" width="62" height="18.00" fill="#ffffff"/>
+<text x="953.833" y="89.68" font-size="16" fill="#59636e" text-anchor="middle">650.95</text>
+<rect x="688" y="20.00" width="12" height="12.00" fill="#1f2328"/>
+<text x="708" y="32.00" font-size="18" fill="#1f2328" text-anchor="start">FlashTDA PyTorch</text>
+<rect x="151.167" y="286.96" width="22" height="71.04" fill="#1f2328"/>
+<rect x="131.167" y="262.96" width="62" height="18.00" fill="#ffffff"/>
+<text x="162.167" y="277.96" font-size="16" fill="#1f2328" text-anchor="middle">1.11</text>
+<rect x="319.5" y="276.56" width="22" height="81.44" fill="#1f2328"/>
+<rect x="299.5" y="252.56" width="62" height="18.00" fill="#ffffff"/>
+<text x="330.5" y="267.56" font-size="16" fill="#1f2328" text-anchor="middle">1.58</text>
+<rect x="487.833" y="248.94" width="22" height="109.06" fill="#1f2328"/>
+<rect x="467.833" y="224.94" width="62" height="18.00" fill="#ffffff"/>
+<text x="498.833" y="239.94" font-size="16" fill="#1f2328" text-anchor="middle">4.02</text>
+<rect x="656.167" y="230.17" width="22" height="127.83" fill="#1f2328"/>
+<rect x="636.167" y="206.17" width="62" height="18.00" fill="#ffffff"/>
+<text x="667.167" y="221.17" font-size="16" fill="#1f2328" text-anchor="middle">7.58</text>
+<rect x="824.5" y="210.77" width="22" height="147.23" fill="#1f2328"/>
+<rect x="804.5" y="186.77" width="62" height="18.00" fill="#ffffff"/>
+<text x="835.5" y="201.77" font-size="16" fill="#1f2328" text-anchor="middle">14.62</text>
+<rect x="992.833" y="191.30" width="22" height="166.70" fill="#1f2328"/>
+<rect x="972.833" y="167.30" width="62" height="18.00" fill="#ffffff"/>
+<text x="1003.83" y="182.30" font-size="16" fill="#1f2328" text-anchor="middle">28.28</text>
+<rect x="914" y="20.00" width="12" height="12.00" fill="#1a7f37"/>
+<text x="934" y="32.00" font-size="18" fill="#1f2328" text-anchor="start">FlashTDA JAX</text>
+<rect x="201.167" y="288.86" width="22" height="69.14" fill="#1a7f37"/>
+<rect x="181.167" y="264.86" width="62" height="18.00" fill="#ffffff"/>
+<text x="212.167" y="279.86" font-size="16" fill="#1a7f37" text-anchor="middle">1.04</text>
+<rect x="369.5" y="278.24" width="22" height="79.76" fill="#1a7f37"/>
+<rect x="349.5" y="254.24" width="62" height="18.00" fill="#ffffff"/>
+<text x="380.5" y="269.24" font-size="16" fill="#1a7f37" text-anchor="middle">1.49</text>
+<rect x="537.833" y="273.35" width="22" height="84.65" fill="#1a7f37"/>
+<rect x="517.833" y="249.35" width="62" height="18.00" fill="#ffffff"/>
+<text x="548.833" y="264.35" font-size="16" fill="#1a7f37" text-anchor="middle">1.76</text>
+<rect x="706.167" y="247.05" width="22" height="110.95" fill="#1a7f37"/>
+<rect x="686.167" y="223.05" width="62" height="18.00" fill="#ffffff"/>
+<text x="717.167" y="238.05" font-size="16" fill="#1a7f37" text-anchor="middle">4.28</text>
+<rect x="874.5" y="229.38" width="22" height="128.62" fill="#1a7f37"/>
+<rect x="854.5" y="205.38" width="62" height="18.00" fill="#ffffff"/>
+<text x="885.5" y="220.38" font-size="16" fill="#1a7f37" text-anchor="middle">7.79</text>
+<rect x="1042.83" y="210.12" width="22" height="147.88" fill="#1a7f37"/>
+<rect x="1022.83" y="186.12" width="62" height="18.00" fill="#ffffff"/>
+<text x="1053.83" y="201.12" font-size="16" fill="#1a7f37" text-anchor="middle">14.95</text>
+<text x="162.167" y="384.00" font-size="18" fill="#1f2328" text-anchor="middle">128</text>
+<text x="330.5" y="384.00" font-size="18" fill="#1f2328" text-anchor="middle">256</text>
+<text x="498.833" y="384.00" font-size="18" fill="#1f2328" text-anchor="middle">512</text>
+<text x="667.167" y="384.00" font-size="18" fill="#1f2328" text-anchor="middle">1,024</text>
+<text x="835.5" y="384.00" font-size="18" fill="#1f2328" text-anchor="middle">2,048</text>
+<text x="1003.83" y="384.00" font-size="18" fill="#1f2328" text-anchor="middle">4,096</text>
+<text x="583" y="416.00" font-size="18" fill="#1f2328" text-anchor="middle">Point clouds per batch</text>
 </svg>

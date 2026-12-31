@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" font-family="DejaVu Sans,Arial,sans-serif" fill="#1f2328" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" font-family="Georgia,Times New Roman,DejaVu Serif,serif" fill="#1f2328" role="img">
 <title>BF16 loss and gradient on H100 · 128 groups</title><desc>Speedup over giotto-ph (12 workers) on a shared NVIDIA H100.</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="480" y="30" font-size="22" text-anchor="middle">BF16 loss and gradient on H100 · 128 groups</text>
@@ -22,31 +22,31 @@
 <text x="56" y="94" font-size="16" text-anchor="end">60×</text>
 <rect x="68.00" y="88.00" width="870" height="1.00" fill="#d1d9e0"/>
 <text x="176.75" y="357" font-size="17" text-anchor="middle">H1 · MNIST</text>
-<rect x="110.75" y="118.13" width="64" height="207.87" fill="#1f2328"/>
-<rect x="110.75" y="97.13" width="64" height="20.00" fill="#ffffff"/>
-<text x="142.75" y="111.129" font-size="16" text-anchor="middle">52.4</text>
-<rect x="178.75" y="121.58" width="64" height="204.42" fill="#1a7f37"/>
-<rect x="178.75" y="100.58" width="64" height="20.00" fill="#ffffff"/>
-<text x="210.75" y="114.582" font-size="16" text-anchor="middle">51.5</text>
+<rect x="136.75" y="118.13" width="32" height="207.87" fill="#1f2328"/>
+<rect x="129.75" y="97.13" width="46" height="20.00" fill="#ffffff"/>
+<text x="152.75" y="111.129" font-size="16" text-anchor="middle">52.4</text>
+<rect x="184.75" y="121.58" width="32" height="204.42" fill="#1a7f37"/>
+<rect x="177.75" y="100.58" width="46" height="20.00" fill="#ffffff"/>
+<text x="200.75" y="114.582" font-size="16" text-anchor="middle">51.5</text>
 <text x="394.25" y="357" font-size="17" text-anchor="middle">H1 · CIFAR-10</text>
-<rect x="328.25" y="189.14" width="64" height="136.86" fill="#1f2328"/>
-<rect x="328.25" y="168.14" width="64" height="20.00" fill="#ffffff"/>
-<text x="360.25" y="182.14" font-size="16" text-anchor="middle">34.5</text>
-<rect x="396.25" y="180.09" width="64" height="145.91" fill="#1a7f37"/>
-<rect x="396.25" y="159.09" width="64" height="20.00" fill="#ffffff"/>
-<text x="428.25" y="173.086" font-size="16" text-anchor="middle">36.8</text>
+<rect x="354.25" y="189.14" width="32" height="136.86" fill="#1f2328"/>
+<rect x="347.25" y="168.14" width="46" height="20.00" fill="#ffffff"/>
+<text x="370.25" y="182.14" font-size="16" text-anchor="middle">34.5</text>
+<rect x="402.25" y="180.09" width="32" height="145.91" fill="#1a7f37"/>
+<rect x="395.25" y="159.09" width="46" height="20.00" fill="#ffffff"/>
+<text x="418.25" y="173.086" font-size="16" text-anchor="middle">36.8</text>
 <text x="611.75" y="357" font-size="17" text-anchor="middle">H2 · MNIST</text>
-<rect x="545.75" y="160.25" width="64" height="165.75" fill="#1f2328"/>
-<rect x="545.75" y="139.25" width="64" height="20.00" fill="#ffffff"/>
-<text x="577.75" y="153.252" font-size="16" text-anchor="middle">41.8</text>
-<rect x="613.75" y="161.19" width="64" height="164.81" fill="#1a7f37"/>
-<rect x="613.75" y="140.19" width="64" height="20.00" fill="#ffffff"/>
-<text x="645.75" y="154.192" font-size="16" text-anchor="middle">41.5</text>
+<rect x="571.75" y="160.25" width="32" height="165.75" fill="#1f2328"/>
+<rect x="564.75" y="139.25" width="46" height="20.00" fill="#ffffff"/>
+<text x="587.75" y="153.252" font-size="16" text-anchor="middle">41.8</text>
+<rect x="619.75" y="161.19" width="32" height="164.81" fill="#1a7f37"/>
+<rect x="612.75" y="140.19" width="46" height="20.00" fill="#ffffff"/>
+<text x="635.75" y="154.192" font-size="16" text-anchor="middle">41.5</text>
 <text x="829.25" y="357" font-size="17" text-anchor="middle">H2 · CIFAR-10</text>
-<rect x="763.25" y="184.99" width="64" height="141.01" fill="#1f2328"/>
-<rect x="763.25" y="163.99" width="64" height="20.00" fill="#ffffff"/>
-<text x="795.25" y="177.989" font-size="16" text-anchor="middle">35.5</text>
-<rect x="831.25" y="180.03" width="64" height="145.97" fill="#1a7f37"/>
-<rect x="831.25" y="159.03" width="64" height="20.00" fill="#ffffff"/>
-<text x="863.25" y="173.03" font-size="16" text-anchor="middle">36.8</text>
+<rect x="789.25" y="184.99" width="32" height="141.01" fill="#1f2328"/>
+<rect x="782.25" y="163.99" width="46" height="20.00" fill="#ffffff"/>
+<text x="805.25" y="177.989" font-size="16" text-anchor="middle">35.5</text>
+<rect x="837.25" y="180.03" width="32" height="145.97" fill="#1a7f37"/>
+<rect x="830.25" y="159.03" width="46" height="20.00" fill="#ffffff"/>
+<text x="853.25" y="173.03" font-size="16" text-anchor="middle">36.8</text>
 </svg>
