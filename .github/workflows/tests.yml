@@ -71,8 +71,8 @@ jobs:
         include:
           - {os: windows-latest, python: "3.12", backend: torch}
           - {os: windows-latest, python: "3.12", backend: jax}
-          - {os: macos-latest, python: "3.12", backend: torch}
-          - {os: macos-latest, python: "3.12", backend: jax}
+          # Share one Apple Silicon runner, keeping the two installs independent.
+          - {os: macos-latest, python: "3.12", backend: "torch,jax"}
           - {os: ubuntu-24.04-arm, python: "3.12", backend: torch}
           - {os: ubuntu-24.04-arm, python: "3.12", backend: jax}
     steps:
@@ -95,13 +95,24 @@ jobs:
           if [[ "$PLATFORM" == ubuntu-24.04 && "$BACKENDS" == *torch* ]]; then
             python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
           fi
-          for wheel in dist/flashtda-*.whl; do
-            python -m pip install "${wheel}[${BACKENDS}]"
-          done
-          python -I tests/check_install.py "${{ matrix.backend }}"
-          for backend in $(echo "${{ matrix.backend }}" | tr ',' ' '); do
-            python -I tests/check_inference.py "$backend" --device cpu
-          done
+          check_wheel() {
+            local interpreter="$1" extras="$2" wheel backend
+            for wheel in dist/flashtda-*.whl; do
+              "$interpreter" -m pip install "${wheel}[${extras}]"
+            done
+            "$interpreter" -I tests/check_install.py "$extras"
+            for backend in ${extras//,/ }; do
+              "$interpreter" -I tests/check_inference.py "$backend" --device cpu
+            done
+          }
+          if [[ "$PLATFORM" == macos-* ]]; then
+            for extra in ${BACKENDS//,/ }; do
+              python -m venv "$RUNNER_TEMP/$extra"
+              check_wheel "$RUNNER_TEMP/$extra/bin/python" "$extra"
+            done
+          else
+            check_wheel python "$BACKENDS"
+          fi
       - name: Rebuild from source distribution and verify packaged kernels
         if: matrix.os == 'ubuntu-24.04'
         run: |
