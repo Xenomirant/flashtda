@@ -1,0 +1,202 @@
+{
+ "cloud/compiled/H0/128x64x16": {
+  "bounds s": 0.0,
+  "compile s": 0.59
+ },
+ "cloud/compiled/H0/1x1024x200": {
+  "bounds s": 0.0,
+  "compile s": 1.34
+ },
+ "cloud/compiled/H0/1x1024x3": {
+  "bounds s": 0.0,
+  "compile s": 1.48
+ },
+ "cloud/compiled/H0/1x8192x16": {
+  "bounds s": 0.0,
+  "compile s": 1.08
+ },
+ "cloud/compiled/H0/1x8192x3072": {
+  "bounds s": 0.0,
+  "compile s": 0.77
+ },
+ "cloud/compiled/H1/128x64x16": {
+  "bounds s": 9.49,
+  "compile s": 2.63
+ },
+ "cloud/compiled/H1/1x1024x16": {
+  "bounds s": 7.45,
+  "compile s": 2.67
+ },
+ "cloud/compiled/H1/1x1024x784": {
+  "bounds s": 17.57,
+  "compile s": 2.91
+ },
+ "cloud/compiled/H1/1x256x16": {
+  "bounds s": 16.1,
+  "compile s": 1.85
+ },
+ "cloud/compiled/H1/1x4096x16": {
+  "bounds s": 14.15,
+  "compile s": 7.2
+ },
+ "cloud/compiled/H2/128x64x16": {
+  "bounds s": 3.94,
+  "compile s": 4.32
+ },
+ "cloud/compiled/H2/1x1024x16": {
+  "bounds s": 18.79,
+  "compile s": 5.09
+ },
+ "cloud/compiled/H2/1x256x16": {
+  "bounds s": 2.75,
+  "compile s": 5.3
+ },
+ "cloud/compiled/H2/1x64x16": {
+  "bounds s": 3.8,
+  "compile s": 3.75
+ },
+ "cloud/eager/H0/128x64x16": {
+  "compile s": 1.57,
+  "run s": 0.01
+ },
+ "cloud/eager/H0/1x1024x200": {
+  "compile s": 2.34,
+  "run s": 0.064
+ },
+ "cloud/eager/H0/1x4096x16": {
+  "compile s": 2.69,
+  "run s": 0.01
+ },
+ "cloud/eager/H1/128x64x16": {
+  "compile s": 0.87,
+  "run s": 0.016
+ },
+ "cloud/eager/H1/1x1024x200": {
+  "compile s": 5.76,
+  "run s": 0.029
+ },
+ "cloud/eager/H1/1x4096x16": {
+  "compile s": 1.14,
+  "run s": 0.204
+ },
+ "cloud/eager/H2/128x64x16": {
+  "compile s": 5.53,
+  "run s": 0.056
+ },
+ "cloud/eager/H2/1x256x16": {
+  "compile s": 4.78,
+  "run s": 0.051
+ },
+ "distances/compiled/1x1024x16": {
+  "compile s": 0.39
+ },
+ "distances/compiled/1x1024x200": {
+  "compile s": 3.5
+ },
+ "distances/compiled/1x1024x3": {
+  "compile s": 0.16
+ },
+ "distances/compiled/1x1024x3072": {
+  "compile s": 3.26
+ },
+ "distances/compiled/1x1024x784": {
+  "compile s": 3.48
+ },
+ "distances/compiled/1x256x16": {
+  "compile s": 0.17
+ },
+ "distances/compiled/1x256x200": {
+  "compile s": 1.52
+ },
+ "distances/compiled/1x256x3": {
+  "compile s": 0.41
+ },
+ "distances/compiled/1x256x3072": {
+  "compile s": 3.66
+ },
+ "distances/compiled/1x256x784": {
+  "compile s": 3.73
+ },
+ "distances/compiled/1x4096x16": {
+  "compile s": 0.1
+ },
+ "distances/compiled/1x4096x200": {
+  "compile s": 3.57
+ },
+ "distances/compiled/1x4096x3": {
+  "compile s": 0.66
+ },
+ "distances/compiled/1x4096x3072": {
+  "compile s": 13.99
+ },
+ "distances/compiled/1x4096x784": {
+  "compile s": 4.42
+ },
+ "distances/compiled/1x8192x16": {
+  "compile s": 1.18
+ },
+ "distances/compiled/1x8192x200": {
+  "compile s": 4.69
+ },
+ "distances/compiled/1x8192x3": {
+  "compile s": 0.09
+ },
+ "distances/compiled/1x8192x3072": {
+  "compile s": 6.81
+ },
+ "distances/compiled/1x8192x784": {
+  "compile s": 6.86
+ },
+ "image/compiled/H0/1x1024x1024": {
+  "compile s": 7.0
+ },
+ "image/compiled/H0/1x256x256": {
+  "compile s": 4.7
+ },
+ "image/compiled/H0/64x64x64": {
+  "compile s": 3.56
+ },
+ "image/compiled/H1/1x1024x1024": {
+  "compile s": 6.3
+ },
+ "image/compiled/H1/1x256x256": {
+  "compile s": 5.12
+ },
+ "image/compiled/H1/64x64x64": {
+  "compile s": 4.32
+ },
+ "volume/compiled/H0/1x128x128x128": {
+  "compile s": 17.26
+ },
+ "volume/compiled/H0/1x32x32x32": {
+  "compile s": 6.86
+ },
+ "volume/compiled/H0/1x64x64x64": {
+  "compile s": 10.98
+ },
+ "volume/compiled/H1/1x128x128x128": {
+  "bounds s": 18.9,
+  "compile s": 16.48
+ },
+ "volume/compiled/H1/1x32x32x32": {
+  "bounds s": 4.67,
+  "compile s": 4.92
+ },
+ "volume/compiled/H1/1x64x64x64": {
+  "bounds s": 5.2,
+  "compile s": 3.68
+ },
+ "volume/compiled/H2/1x128x128x128": {
+  "compile s": 7.65
+ },
+ "volume/compiled/H2/1x32x32x32": {
+  "compile s": 5.65
+ },
+ "volume/compiled/H2/1x64x64x64": {
+  "compile s": 6.01
+ },
+ "volume/eager/H1/1x64x64x64": {
+  "compile s": 18.99,
+  "run s": 6.618
+ }
+}

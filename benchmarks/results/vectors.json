@@ -1,0 +1,222 @@
+{
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 0/default": {
+  "equal pairs": true,
+  "ms": 1617.2988060861826,
+  "peak GB": 4.0340471267700195,
+  "representation": "Packed 363"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 0/lists": {
+  "equal pairs": true,
+  "ms": 3757.927145808935,
+  "peak GB": 3.4763779640197754,
+  "representation": "Lists 256"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 0/packed": {
+  "equal pairs": true,
+  "ms": 1610.602354630828,
+  "peak GB": 4.0340471267700195,
+  "representation": "Packed 363"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 15/default": {
+  "equal pairs": true,
+  "ms": 8782.199148088694,
+  "peak GB": 7.897089958190918,
+  "representation": "Packed 1333"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 15/lists": {
+  "equal pairs": true,
+  "ms": 26000.894207507372,
+  "peak GB": 8.78543472290039,
+  "representation": "Lists 1024"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 15/packed": {
+  "equal pairs": true,
+  "ms": 8754.19956818223,
+  "peak GB": 7.898536682128906,
+  "representation": "Packed 1333"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 3/default": {
+  "equal pairs": true,
+  "ms": 8978.885667398572,
+  "peak GB": 5.927154541015625,
+  "representation": "Packed 674"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 3/lists": {
+  "equal pairs": true,
+  "ms": 33313.35333921015,
+  "peak GB": 9.331421375274658,
+  "representation": "Lists 1024"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 3/packed": {
+  "equal pairs": true,
+  "ms": 8985.188703984022,
+  "peak GB": 5.927154541015625,
+  "representation": "Packed 674"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 4/default": {
+  "equal pairs": true,
+  "ms": 58169.15359161794,
+  "peak GB": 11.0964994430542,
+  "representation": "Lists 1024"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 4/lists": {
+  "equal pairs": true,
+  "ms": 58269.152732566,
+  "peak GB": 11.09657907485962,
+  "representation": "Lists 1024"
+ },
+ "attention Qwen2.5-7B 4096 tokens layer 0 head 4/packed": {
+  "equal pairs": true,
+  "ms": 30986.281724646688,
+  "peak GB": 38.756340980529785,
+  "representation": "Packed 3625"
+ },
+ "dense Gaussian 4096 points in 8-D/default": {
+  "equal pairs": true,
+  "ms": 390.59298299252987,
+  "peak GB": 2.6467957496643066,
+  "representation": "Packed 123"
+ },
+ "dense Gaussian 4096 points in 8-D/lists": {
+  "equal pairs": true,
+  "ms": 829.3830417096615,
+  "peak GB": 2.6501951217651367,
+  "representation": "Lists 256"
+ },
+ "dense Gaussian 4096 points in 8-D/packed": {
+  "equal pairs": true,
+  "ms": 326.94434002041817,
+  "peak GB": 2.6473922729492188,
+  "representation": "Packed 123"
+ },
+ "dense Gaussian 8192 points in 4-D/default": {
+  "equal pairs": true,
+  "ms": 2254.532476887107,
+  "peak GB": 5.22036600112915,
+  "representation": "Packed 133"
+ },
+ "dense Gaussian 8192 points in 4-D/lists": {
+  "equal pairs": true,
+  "ms": 2264.698125422001,
+  "peak GB": 5.180084705352783,
+  "representation": "Lists 64"
+ },
+ "dense Gaussian 8192 points in 4-D/packed": {
+  "equal pairs": true,
+  "ms": 2235.3099528700113,
+  "peak GB": 5.22036600112915,
+  "representation": "Packed 133"
+ },
+ "jax attention Qwen2.5-7B 4096 tokens layer 0 head 4/default": {
+  "equal pairs": true,
+  "ms": 149429.93686906993,
+  "peak GB": 19.227657794952393
+ },
+ "jax attention Qwen2.5-7B 4096 tokens layer 0 head 4/lists": {
+  "equal pairs": true,
+  "ms": 149420.82385532558,
+  "peak GB": 19.227657794952393
+ },
+ "jax attention Qwen2.5-7B 4096 tokens layer 0 head 4/packed": {
+  "equal pairs": true,
+  "ms": 24363.375948742032,
+  "peak GB": 31.045745849609375
+ },
+ "jax radius graph Gaussian 4-D 200K/default": {
+  "equal pairs": true,
+  "ms": 7040.905239060521,
+  "peak GB": 21.308670043945312
+ },
+ "jax radius graph Gaussian 4-D 200K/lists": {
+  "equal pairs": true,
+  "ms": 4695.07148489356,
+  "peak GB": 1.8666949272155762
+ },
+ "jax radius graph Gaussian 4-D 200K/packed": {
+  "equal pairs": true,
+  "ms": 7180.470090359449,
+  "peak GB": 21.308670043945312
+ },
+ "jax radius graph uniform 3-D 500K/default": {
+  "equal pairs": true,
+  "ms": 454.5628596097231,
+  "peak GB": 1.5863068103790283
+ },
+ "jax radius graph uniform 3-D 500K/lists": {
+  "equal pairs": true,
+  "ms": 440.4129162430763,
+  "peak GB": 1.5863068103790283
+ },
+ "jax radius graph uniform 3-D 500K/packed": {
+  "status": "JaxRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 140.16GiB with allocator GPU_0_bfc on device 0. [executable_n"
+ },
+ "radius graph Gaussian 4-D 200K/default": {
+  "equal pairs": true,
+  "ms": 615.5660431832075,
+  "peak GB": 19.241859912872314,
+  "representation": "Packed 2140"
+ },
+ "radius graph Gaussian 4-D 200K/lists": {
+  "equal pairs": true,
+  "ms": 1107.3489300906658,
+  "peak GB": 7.185113906860352,
+  "representation": "Lists 256"
+ },
+ "radius graph Gaussian 4-D 200K/packed": {
+  "equal pairs": true,
+  "ms": 629.969647154212,
+  "peak GB": 19.24307155609131,
+  "representation": "Packed 2140"
+ },
+ "radius graph clusters 4-D 500K/default": {
+  "equal pairs": true,
+  "ms": 36.017006263136864,
+  "peak GB": 1.1566901206970215,
+  "representation": "Packed 453"
+ },
+ "radius graph clusters 4-D 500K/lists": {
+  "equal pairs": true,
+  "ms": 32.63767994940281,
+  "peak GB": 0.5689215660095215,
+  "representation": "Lists 64"
+ },
+ "radius graph clusters 4-D 500K/packed": {
+  "equal pairs": true,
+  "ms": 41.66433960199356,
+  "peak GB": 1.1536164283752441,
+  "representation": "Packed 453"
+ },
+ "radius graph uniform 3-D 200K/default": {
+  "equal pairs": true,
+  "ms": 417.79678501188755,
+  "peak GB": 21.303510665893555,
+  "representation": "Packed 2157"
+ },
+ "radius graph uniform 3-D 200K/lists": {
+  "equal pairs": true,
+  "ms": 1434.3533143401146,
+  "peak GB": 10.875743389129639,
+  "representation": "Lists 1024"
+ },
+ "radius graph uniform 3-D 200K/packed": {
+  "equal pairs": true,
+  "ms": 423.2604596763849,
+  "peak GB": 21.3032865524292,
+  "representation": "Packed 2157"
+ },
+ "radius graph uniform 3-D 500K/default": {
+  "equal pairs": true,
+  "ms": 224.7275449335575,
+  "peak GB": 4.738752365112305,
+  "representation": "Lists 64"
+ },
+ "radius graph uniform 3-D 500K/lists": {
+  "equal pairs": true,
+  "ms": 255.39336912333965,
+  "peak GB": 4.739481449127197,
+  "representation": "Lists 64"
+ },
+ "radius graph uniform 3-D 500K/packed": {
+  "status": "out of memory"
+ }
+}

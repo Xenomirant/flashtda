@@ -1,0 +1,202 @@
+{
+ "cloud/compiled/H0/128x64x16": {
+  "bounds s": 0.0,
+  "compile s": 0.74
+ },
+ "cloud/compiled/H0/1x1024x200": {
+  "bounds s": 0.0,
+  "compile s": 1.24
+ },
+ "cloud/compiled/H0/1x1024x3": {
+  "bounds s": 0.0,
+  "compile s": 1.4
+ },
+ "cloud/compiled/H0/1x8192x16": {
+  "bounds s": 0.0,
+  "compile s": 0.7
+ },
+ "cloud/compiled/H0/1x8192x3072": {
+  "bounds s": 0.0,
+  "compile s": 0.53
+ },
+ "cloud/compiled/H1/128x64x16": {
+  "bounds s": 8.16,
+  "compile s": 2.19
+ },
+ "cloud/compiled/H1/1x1024x16": {
+  "bounds s": 8.86,
+  "compile s": 3.02
+ },
+ "cloud/compiled/H1/1x1024x784": {
+  "bounds s": 15.16,
+  "compile s": 3.37
+ },
+ "cloud/compiled/H1/1x256x16": {
+  "bounds s": 17.2,
+  "compile s": 2.03
+ },
+ "cloud/compiled/H1/1x4096x16": {
+  "bounds s": 15.23,
+  "compile s": 3.43
+ },
+ "cloud/compiled/H2/128x64x16": {
+  "bounds s": 4.6,
+  "compile s": 4.5
+ },
+ "cloud/compiled/H2/1x1024x16": {
+  "bounds s": 19.35,
+  "compile s": 5.25
+ },
+ "cloud/compiled/H2/1x256x16": {
+  "bounds s": 3.6,
+  "compile s": 4.28
+ },
+ "cloud/compiled/H2/1x64x16": {
+  "bounds s": 3.83,
+  "compile s": 3.75
+ },
+ "cloud/eager/H0/128x64x16": {
+  "compile s": 1.74,
+  "run s": 0.013
+ },
+ "cloud/eager/H0/1x1024x200": {
+  "compile s": 2.93,
+  "run s": 0.01
+ },
+ "cloud/eager/H0/1x4096x16": {
+  "compile s": 2.03,
+  "run s": 0.014
+ },
+ "cloud/eager/H1/128x64x16": {
+  "compile s": 1.06,
+  "run s": 0.015
+ },
+ "cloud/eager/H1/1x1024x200": {
+  "compile s": 5.82,
+  "run s": 0.031
+ },
+ "cloud/eager/H1/1x4096x16": {
+  "compile s": 1.38,
+  "run s": 0.235
+ },
+ "cloud/eager/H2/128x64x16": {
+  "compile s": 6.23,
+  "run s": 0.059
+ },
+ "cloud/eager/H2/1x256x16": {
+  "compile s": 5.55,
+  "run s": 0.059
+ },
+ "distances/compiled/1x1024x16": {
+  "compile s": 0.32
+ },
+ "distances/compiled/1x1024x200": {
+  "compile s": 0.33
+ },
+ "distances/compiled/1x1024x3": {
+  "compile s": 0.32
+ },
+ "distances/compiled/1x1024x3072": {
+  "compile s": 0.29
+ },
+ "distances/compiled/1x1024x784": {
+  "compile s": 0.3
+ },
+ "distances/compiled/1x256x16": {
+  "compile s": 0.31
+ },
+ "distances/compiled/1x256x200": {
+  "compile s": 0.29
+ },
+ "distances/compiled/1x256x3": {
+  "compile s": 0.57
+ },
+ "distances/compiled/1x256x3072": {
+  "compile s": 0.3
+ },
+ "distances/compiled/1x256x784": {
+  "compile s": 0.29
+ },
+ "distances/compiled/1x4096x16": {
+  "compile s": 0.3
+ },
+ "distances/compiled/1x4096x200": {
+  "compile s": 0.3
+ },
+ "distances/compiled/1x4096x3": {
+  "compile s": 0.3
+ },
+ "distances/compiled/1x4096x3072": {
+  "compile s": 0.29
+ },
+ "distances/compiled/1x4096x784": {
+  "compile s": 0.29
+ },
+ "distances/compiled/1x8192x16": {
+  "compile s": 0.29
+ },
+ "distances/compiled/1x8192x200": {
+  "compile s": 0.29
+ },
+ "distances/compiled/1x8192x3": {
+  "compile s": 0.3
+ },
+ "distances/compiled/1x8192x3072": {
+  "compile s": 0.3
+ },
+ "distances/compiled/1x8192x784": {
+  "compile s": 0.28
+ },
+ "image/compiled/H0/1x1024x1024": {
+  "compile s": 8.28
+ },
+ "image/compiled/H0/1x256x256": {
+  "compile s": 5.5
+ },
+ "image/compiled/H0/64x64x64": {
+  "compile s": 3.93
+ },
+ "image/compiled/H1/1x1024x1024": {
+  "compile s": 7.51
+ },
+ "image/compiled/H1/1x256x256": {
+  "compile s": 6.28
+ },
+ "image/compiled/H1/64x64x64": {
+  "compile s": 4.84
+ },
+ "volume/compiled/H0/1x128x128x128": {
+  "compile s": 7.85
+ },
+ "volume/compiled/H0/1x32x32x32": {
+  "compile s": 5.96
+ },
+ "volume/compiled/H0/1x64x64x64": {
+  "compile s": 6.94
+ },
+ "volume/compiled/H1/1x128x128x128": {
+  "bounds s": 21.71,
+  "compile s": 19.56
+ },
+ "volume/compiled/H1/1x32x32x32": {
+  "bounds s": 4.62,
+  "compile s": 3.95
+ },
+ "volume/compiled/H1/1x64x64x64": {
+  "bounds s": 5.49,
+  "compile s": 4.06
+ },
+ "volume/compiled/H2/1x128x128x128": {
+  "compile s": 9.83
+ },
+ "volume/compiled/H2/1x32x32x32": {
+  "compile s": 7.01
+ },
+ "volume/compiled/H2/1x64x64x64": {
+  "compile s": 7.47
+ },
+ "volume/eager/H1/1x64x64x64": {
+  "compile s": 17.57,
+  "run s": 6.648
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "radius graph Gaussian 10-D 100K": {
+  "degree 0.5": 0.0,
+  "degree 0.99": 14.0,
+  "degree max": 46.0,
+  "degree mean": 1.6543999910354614,
+  "edges": 82720,
+  "lines": [
+   {
+    "code": "forest, _ = msf_edges(edges, values, n)",
+    "line": 194,
+    "share": 0.43172758227738134
+   },
+   {
+    "code": "pb, pk, dr = (_deaths_alive if alive else _deaths)(a, c, cb, cr, ck, gens)",
+    "line": 214,
+    "share": 0.33915379623178876
+   },
+   {
+    "code": "values = torch.where(_simple(edges, values, n), values, float(\"inf\"))",
+    "line": 110,
+    "share": 0.04730680720664862
+   },
+   {
+    "code": "key, key_rank, degree, start = _keys(edges, rank, n)",
+    "line": 118,
+    "share": 0.016139159110768922
+   },
+   {
+    "code": "r_wo = _rank_of(flat, key_rank, b, o[:, None].expand_as(w), w, n)",
+    "line": 151,
+    "share": 0.01056223374083796
+   },
+   {
+    "code": "joined = _rank_of(flat, key_rank, b[ce][seg], lw[cs][seg], lw[x], n) < r[ce][seg]",
+    "line": 186,
+    "share": 0.007830697924775452
+   },
+   {
+    "code": "near = _rank_of(flat, key_rank, b[le], w[le, first[le]], lw, n) < r[le]",
+    "line": 173,
+    "share": 0.0072155061841112375
+   },
+   {
+    "code": "pieces = torch.bincount((torch.cumsum(size[le[cand]], 0) - 1) // _tuning.CHUNK).tolist()  ",
+    "line": 178,
+    "share": 0.006987730573407896
+   },
+   {
+    "code": "drop[seg[joined & (near[x] | (lw[x] < lw[cs][seg]))]] = True",
+    "line": 188,
+    "share": 0.005555530951216978
+   },
+   {
+    "code": "by_degree = torch.argsort(torch.minimum(du, dv), stable=True)",
+    "line": 131,
+    "share": 0.005100252270176078
+   }
+  ],
+  "ms": 24.708926677703857,
+  "pairs": 2803
+ },
+ "radius graph Gaussian 4-D 200K": {
+  "degree 0.5": 13.0,
+  "degree 0.99": 63.0,
+  "degree max": 90.0,
+  "degree mean": 17.351200103759766,
+  "edges": 1735120,
+  "lines": [
+   {
+    "code": "pb, pk, dr = (_deaths_alive if alive else _deaths)(a, c, cb, cr, ck, gens)",
+    "line": 214,
+    "share": 0.9492977134508869
+   },
+   {
+    "code": "forest, _ = msf_edges(edges, values, n)",
+    "line": 194,
+    "share": 0.013256225060637852
+   },
+   {
+    "code": "r_wo = _rank_of(flat, key_rank, b, o[:, None].expand_as(w), w, n)",
+    "line": 151,
+    "share": 0.005839977200926166
+   },
+   {
+    "code": "w = torch.where(real, key[b[:, None], at] % (n + 1), n)    # the neighbours of the smaller",
+    "line": 149,
+    "share": 0.002207154866014289
+   },
+   {
+    "code": "joined = _rank_of(flat, key_rank, b[ce][seg], lw[cs][seg], lw[x], n) < r[ce][seg]",
+    "line": 186,
+    "share": 0.0019905392678783544
+   },
+   {
+    "code": "first = torch.where(lune, torch.maximum(r_uw, r_wv), BIG).argmin(dim=1)     # w0: the firs",
+    "line": 162,
+    "share": 0.0018993444887227765
+   },
+   {
+    "code": "near = _rank_of(flat, key_rank, b[le], w[le, first[le]], lw, n) < r[le]",
+    "line": 173,
+    "share": 0.0017988407091557575
+   },
+   {
+    "code": "r_sw = torch.where(real, key_rank[b[:, None], at], BIG)",
+    "line": 150,
+    "share": 0.0016812040959608703
+   },
+   {
+    "code": "pieces = torch.bincount((torch.cumsum(size[le[cand]], 0) - 1) // _tuning.CHUNK).tolist()  ",
+    "line": 178,
+    "share": 0.001680919812217045
+   },
+   {
+    "code": "r_uw, r_wv = torch.where(swap[:, None], r_wo, r_sw), torch.where(swap[:, None], r_sw, r_wo",
+    "line": 156,
+    "share": 0.0013389557582355455
+   }
+  ],
+  "ms": 1066.8889675289392,
+  "pairs": 106948
+ },
+ "radius graph Gaussian 50-D 200K": {
+  "degree 0.5": 0.0,
+  "degree 0.99": 26.0,
+  "degree max": 337.0,
+  "degree mean": 1.7143099308013916,
+  "edges": 171431,
+  "lines": [
+   {
+    "code": "pb, pk, dr = (_deaths_alive if alive else _deaths)(a, c, cb, cr, ck, gens)",
+    "line": 214,
+    "share": 0.4069092517255497
+   },
+   {
+    "code": "forest, _ = msf_edges(edges, values, n)",
+    "line": 194,
+    "share": 0.2139314608835144
+   },
+   {
+    "code": "r_wo = _rank_of(flat, key_rank, b, o[:, None].expand_as(w), w, n)",
+    "line": 151,
+    "share": 0.061360162031677275
+   },
+   {
+    "code": "w = torch.where(real, key[b[:, None], at] % (n + 1), n)    # the neighbours of the smaller",
+    "line": 149,
+    "share": 0.024580097769311804
+   },
+   {
+    "code": "near = _rank_of(flat, key_rank, b[le], w[le, first[le]], lw, n) < r[le]",
+    "line": 173,
+    "share": 0.018912659241596637
+   },
+   {
+    "code": "r_sw = torch.where(real, key_rank[b[:, None], at], BIG)",
+    "line": 150,
+    "share": 0.018780472072081833
+   },
+   {
+    "code": "joined = _rank_of(flat, key_rank, b[ce][seg], lw[cs][seg], lw[x], n) < r[ce][seg]",
+    "line": 186,
+    "share": 0.01848121999775478
+   },
+   {
+    "code": "first = torch.where(lune, torch.maximum(r_uw, r_wv), BIG).argmin(dim=1)     # w0: the firs",
+    "line": 162,
+    "share": 0.017241042902875568
+   },
+   {
+    "code": "pieces = torch.bincount((torch.cumsum(size[le[cand]], 0) - 1) // _tuning.CHUNK).tolist()  ",
+    "line": 178,
+    "share": 0.015576777972703723
+   },
+   {
+    "code": "r_uw, r_wv = torch.where(swap[:, None], r_wo, r_sw), torch.where(swap[:, None], r_sw, r_wo",
+    "line": 156,
+    "share": 0.015251906515951368
+   }
+  ],
+  "ms": 58.87393653392792,
+  "pairs": 7991
+ },
+ "radius graph uniform 3-D 500K": {
+  "degree 0.5": 16.0,
+  "degree 0.99": 27.0,
+  "degree max": 39.0,
+  "degree mean": 16.37208366394043,
+  "edges": 4093021,
+  "lines": [
+   {
+    "code": "pb, pk, dr = (_deaths_alive if alive else _deaths)(a, c, cb, cr, ck, gens)",
+    "line": 214,
+    "share": 0.6916687141836968
+   },
+   {
+    "code": "forest, _ = msf_edges(edges, values, n)",
+    "line": 194,
+    "share": 0.11210042647289799
+   },
+   {
+    "code": "r_wo = _rank_of(flat, key_rank, b, o[:, None].expand_as(w), w, n)",
+    "line": 151,
+    "share": 0.02987306569334233
+   },
+   {
+    "code": "w = torch.where(real, key[b[:, None], at] % (n + 1), n)    # the neighbours of the smaller",
+    "line": 149,
+    "share": 0.01066631774209722
+   },
+   {
+    "code": "near = _rank_of(flat, key_rank, b[le], w[le, first[le]], lw, n) < r[le]",
+    "line": 173,
+    "share": 0.010262106896526547
+   },
+   {
+    "code": "first = torch.where(lune, torch.maximum(r_uw, r_wv), BIG).argmin(dim=1)     # w0: the firs",
+    "line": 162,
+    "share": 0.009734756713191305
+   },
+   {
+    "code": "joined = _rank_of(flat, key_rank, b[ce][seg], lw[cs][seg], lw[x], n) < r[ce][seg]",
+    "line": 186,
+    "share": 0.008914493764006114
+   },
+   {
+    "code": "r_sw = torch.where(real, key_rank[b[:, None], at], BIG)",
+    "line": 150,
+    "share": 0.008192891722033956
+   },
+   {
+    "code": "key, key_rank, degree, start = _keys(edges, rank, n)",
+    "line": 118,
+    "share": 0.008059356766782337
+   },
+   {
+    "code": "pieces = torch.bincount((torch.cumsum(size[le[cand]], 0) - 1) // _tuning.CHUNK).tolist()  ",
+    "line": 178,
+    "share": 0.007901351502555344
+   }
+  ],
+  "ms": 220.35714611411095,
+  "pairs": 254306
+ },
+ "top-16 graph of an attention head (Qwen2.5-7B, 4096 tokens)": {
+  "degree 0.5": 16.0,
+  "degree 0.99": 274.050048828125,
+  "degree max": 753.0,
+  "degree mean": 28.412109375,
+  "edges": 58188,
+  "lines": [
+   {
+    "code": "pb, pk, dr = (_deaths_alive if alive else _deaths)(a, c, cb, cr, ck, gens)",
+    "line": 214,
+    "share": 0.4077076345747052
+   },
+   {
+    "code": "forest, _ = msf_edges(edges, values, n)",
+    "line": 194,
+    "share": 0.3608273498228692
+   },
+   {
+    "code": "key, key_rank, degree, start = _keys(edges, rank, n)",
+    "line": 118,
+    "share": 0.01735937445665723
+   },
+   {
+    "code": "values = torch.where(_simple(edges, values, n), values, float(\"inf\"))",
+    "line": 110,
+    "share": 0.01673603865339398
+   },
+   {
+    "code": "r_wo = _rank_of(flat, key_rank, b, o[:, None].expand_as(w), w, n)",
+    "line": 151,
+    "share": 0.01498644248953019
+   },
+   {
+    "code": "joined = _rank_of(flat, key_rank, b[ce][seg], lw[cs][seg], lw[x], n) < r[ce][seg]",
+    "line": 186,
+    "share": 0.00930730489701811
+   },
+   {
+    "code": "pieces = torch.bincount((torch.cumsum(size[le[cand]], 0) - 1) // _tuning.CHUNK).tolist()  ",
+    "line": 178,
+    "share": 0.00809869431650269
+   },
+   {
+    "code": "near = _rank_of(flat, key_rank, b[le], w[le, first[le]], lw, n) < r[le]",
+    "line": 173,
+    "share": 0.00794264410985727
+   },
+   {
+    "code": "w = torch.where(real, key[b[:, None], at] % (n + 1), n)    # the neighbours of the smaller",
+    "line": 149,
+    "share": 0.006397712463134869
+   },
+   {
+    "code": "drop[seg[joined & (near[x] | (lw[x] < lw[cs][seg]))]] = True",
+    "line": 188,
+    "share": 0.0063306731559562655
+   }
+  ],
+  "ms": 19.816862419247627,
+  "pairs": 1559
+ },
+ "top-64 graph of an attention head (Qwen2.5-7B, 4096 tokens)": {
+  "degree 0.5": 65.0,
+  "degree 0.99": 1068.10009765625,
+  "degree max": 1738.0,
+  "degree mean": 112.06884765625,
+  "edges": 229517,
+  "lines": [
+   {
+    "code": "pb, pk, dr = (_deaths_alive if alive else _deaths)(a, c, cb, cr, ck, gens)",
+    "line": 214,
+    "share": 0.8059612516907007
+   },
+   {
+    "code": "forest, _ = msf_edges(edges, values, n)",
+    "line": 194,
+    "share": 0.04111900119981291
+   },
+   {
+    "code": "r_wo = _rank_of(flat, key_rank, b, o[:, None].expand_as(w), w, n)",
+    "line": 151,
+    "share": 0.02336175835844726
+   },
+   {
+    "code": "joined = _rank_of(flat, key_rank, b[ce][seg], lw[cs][seg], lw[x], n) < r[ce][seg]",
+    "line": 186,
+    "share": 0.009566367545064658
+   },
+   {
+    "code": "w = torch.where(real, key[b[:, None], at] % (n + 1), n)    # the neighbours of the smaller",
+    "line": 149,
+    "share": 0.009164964444664123
+   },
+   {
+    "code": "near = _rank_of(flat, key_rank, b[le], w[le, first[le]], lw, n) < r[le]",
+    "line": 173,
+    "share": 0.007112849230978438
+   },
+   {
+    "code": "pieces = torch.bincount((torch.cumsum(size[le[cand]], 0) - 1) // _tuning.CHUNK).tolist()  ",
+    "line": 178,
+    "share": 0.006970940824243349
+   },
+   {
+    "code": "r_sw = torch.where(real, key_rank[b[:, None], at], BIG)",
+    "line": 150,
+    "share": 0.006934144316100765
+   },
+   {
+    "code": "first = torch.where(lune, torch.maximum(r_uw, r_wv), BIG).argmin(dim=1)     # w0: the firs",
+    "line": 162,
+    "share": 0.0066326831951071885
+   },
+   {
+    "code": "drop[seg[joined & (near[x] | (lw[x] < lw[cs][seg]))]] = True",
+    "line": 188,
+    "share": 0.005938807583206128
+   }
+  ],
+  "ms": 183.28245170414448,
+  "pairs": 41868
+ }
+}

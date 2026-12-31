@@ -1,0 +1,58 @@
+name: Release
+on:
+  workflow_dispatch:
+    inputs:
+      destination:
+        description: Prepare a GitHub draft or publish the main distribution to PyPI
+        type: choice
+        options: [github-draft, pypi]
+        default: github-draft
+        required: true
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/tests.yml
+  draft:
+    if: inputs.destination == 'github-draft'
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist
+      - name: Draft a release from the verified files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          sha256sum -c SHA256SUMS
+          version=$(python3 -c 'import glob; (file,) = glob.glob("flashtda-*.whl"); print(file.split("-")[1])')
+          gh release create "v$version" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --draft --title "FlashTDA $version" --generate-notes *.whl *.tar.gz SHA256SUMS
+  pypi:
+    if: inputs.destination == 'pypi'
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist
+      - name: Select only the main distribution
+        run: |
+          (cd dist && sha256sum -c SHA256SUMS)
+          mkdir main-dist
+          cp dist/flashtda-*.whl dist/flashtda-*.tar.gz main-dist/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # release/v1
+        with:
+          packages-dir: main-dist/

@@ -1,0 +1,202 @@
+{
+ "cloud/compiled/H0/128x64x16": {
+  "bounds s": 0.0,
+  "compile s": 0.62
+ },
+ "cloud/compiled/H0/1x1024x200": {
+  "bounds s": 0.0,
+  "compile s": 1.36
+ },
+ "cloud/compiled/H0/1x1024x3": {
+  "bounds s": 0.0,
+  "compile s": 1.56
+ },
+ "cloud/compiled/H0/1x8192x16": {
+  "bounds s": 0.0,
+  "compile s": 1.06
+ },
+ "cloud/compiled/H0/1x8192x3072": {
+  "bounds s": 0.0,
+  "compile s": 0.72
+ },
+ "cloud/compiled/H1/128x64x16": {
+  "bounds s": 8.04,
+  "compile s": 1.81
+ },
+ "cloud/compiled/H1/1x1024x16": {
+  "bounds s": 8.33,
+  "compile s": 3.14
+ },
+ "cloud/compiled/H1/1x1024x784": {
+  "bounds s": 18.8,
+  "compile s": 3.12
+ },
+ "cloud/compiled/H1/1x256x16": {
+  "bounds s": 15.88,
+  "compile s": 2.01
+ },
+ "cloud/compiled/H1/1x4096x16": {
+  "bounds s": 13.88,
+  "compile s": 3.35
+ },
+ "cloud/compiled/H2/128x64x16": {
+  "bounds s": 4.16,
+  "compile s": 4.28
+ },
+ "cloud/compiled/H2/1x1024x16": {
+  "bounds s": 18.05,
+  "compile s": 4.98
+ },
+ "cloud/compiled/H2/1x256x16": {
+  "bounds s": 2.81,
+  "compile s": 4.46
+ },
+ "cloud/compiled/H2/1x64x16": {
+  "bounds s": 3.65,
+  "compile s": 3.6
+ },
+ "cloud/eager/H0/128x64x16": {
+  "compile s": 1.36,
+  "run s": 0.009
+ },
+ "cloud/eager/H0/1x1024x200": {
+  "compile s": 2.41,
+  "run s": 0.011
+ },
+ "cloud/eager/H0/1x4096x16": {
+  "compile s": 1.58,
+  "run s": 0.01
+ },
+ "cloud/eager/H1/128x64x16": {
+  "compile s": 0.89,
+  "run s": 0.015
+ },
+ "cloud/eager/H1/1x1024x200": {
+  "compile s": 5.6,
+  "run s": 0.03
+ },
+ "cloud/eager/H1/1x4096x16": {
+  "compile s": 1.16,
+  "run s": 0.193
+ },
+ "cloud/eager/H2/128x64x16": {
+  "compile s": 5.84,
+  "run s": 0.054
+ },
+ "cloud/eager/H2/1x256x16": {
+  "compile s": 4.97,
+  "run s": 0.05
+ },
+ "distances/compiled/1x1024x16": {
+  "compile s": 0.39
+ },
+ "distances/compiled/1x1024x200": {
+  "compile s": 3.74
+ },
+ "distances/compiled/1x1024x3": {
+  "compile s": 0.19
+ },
+ "distances/compiled/1x1024x3072": {
+  "compile s": 3.73
+ },
+ "distances/compiled/1x1024x784": {
+  "compile s": 3.84
+ },
+ "distances/compiled/1x256x16": {
+  "compile s": 0.18
+ },
+ "distances/compiled/1x256x200": {
+  "compile s": 1.58
+ },
+ "distances/compiled/1x256x3": {
+  "compile s": 0.47
+ },
+ "distances/compiled/1x256x3072": {
+  "compile s": 3.93
+ },
+ "distances/compiled/1x256x784": {
+  "compile s": 3.25
+ },
+ "distances/compiled/1x4096x16": {
+  "compile s": 0.09
+ },
+ "distances/compiled/1x4096x200": {
+  "compile s": 3.89
+ },
+ "distances/compiled/1x4096x3": {
+  "compile s": 0.55
+ },
+ "distances/compiled/1x4096x3072": {
+  "compile s": 5.79
+ },
+ "distances/compiled/1x4096x784": {
+  "compile s": 3.94
+ },
+ "distances/compiled/1x8192x16": {
+  "compile s": 1.25
+ },
+ "distances/compiled/1x8192x200": {
+  "compile s": 4.02
+ },
+ "distances/compiled/1x8192x3": {
+  "compile s": 0.09
+ },
+ "distances/compiled/1x8192x3072": {
+  "compile s": 5.94
+ },
+ "distances/compiled/1x8192x784": {
+  "compile s": 4.05
+ },
+ "image/compiled/H0/1x1024x1024": {
+  "compile s": 8.09
+ },
+ "image/compiled/H0/1x256x256": {
+  "compile s": 4.76
+ },
+ "image/compiled/H0/64x64x64": {
+  "compile s": 3.5
+ },
+ "image/compiled/H1/1x1024x1024": {
+  "compile s": 27.62
+ },
+ "image/compiled/H1/1x256x256": {
+  "compile s": 35.1
+ },
+ "image/compiled/H1/64x64x64": {
+  "compile s": 16.72
+ },
+ "volume/compiled/H0/1x128x128x128": {
+  "compile s": 8.33
+ },
+ "volume/compiled/H0/1x32x32x32": {
+  "compile s": 5.86
+ },
+ "volume/compiled/H0/1x64x64x64": {
+  "compile s": 6.74
+ },
+ "volume/compiled/H1/1x128x128x128": {
+  "bounds s": 19.03,
+  "compile s": 16.99
+ },
+ "volume/compiled/H1/1x32x32x32": {
+  "bounds s": 4.94,
+  "compile s": 4.06
+ },
+ "volume/compiled/H1/1x64x64x64": {
+  "bounds s": 5.42,
+  "compile s": 3.82
+ },
+ "volume/compiled/H2/1x128x128x128": {
+  "compile s": 8.61
+ },
+ "volume/compiled/H2/1x32x32x32": {
+  "compile s": 5.99
+ },
+ "volume/compiled/H2/1x64x64x64": {
+  "compile s": 6.37
+ },
+ "volume/eager/H1/1x64x64x64": {
+  "compile s": 15.66,
+  "run s": 6.627
+ }
+}

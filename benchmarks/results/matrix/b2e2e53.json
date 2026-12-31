@@ -1,0 +1,72 @@
+{
+ "environment": {
+  "commit": "b2e2e53",
+  "cpu affinity": 16,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu index": "0",
+  "limit s": 600.0,
+  "time": "2026-11-26 09:59",
+  "torch": "2.15.0+cu132",
+  "torch threads": 8
+ },
+ "image/smooth/H0/torch": {
+  "at": [
+   1795687198,
+   1795687210
+  ],
+  "bars": 6126,
+  "cpu wait": 0.0,
+  "first s": 0.68,
+  "ms": 112.67,
+  "peak GB": 2.535,
+  "total": 4661.324712705333
+ },
+ "image/smooth/H1/torch": {
+  "at": [
+   1795687210,
+   1795687211
+  ],
+  "bars": 7656,
+  "cpu wait": 0.0,
+  "first s": 0.09,
+  "ms": 75.239,
+  "peak GB": 1.942,
+  "total": 4301.220346745453
+ },
+ "volume/smooth/H0/torch": {
+  "at": [
+   1795687212,
+   1795687223
+  ],
+  "bars": 347,
+  "cpu wait": 0.0,
+  "first s": 0.63,
+  "ms": 76.075,
+  "peak GB": 1.554,
+  "total": 232.7303309328854
+ },
+ "volume/smooth/H1/torch": {
+  "at": [
+   1795687223,
+   1795687225
+  ],
+  "bars": 798,
+  "cpu wait": 0.0,
+  "first s": 0.5,
+  "ms": 285.636,
+  "peak GB": 1.869,
+  "total": 210.22968619060703
+ },
+ "volume/smooth/H2/torch": {
+  "at": [
+   1795687225,
+   1795687225
+  ],
+  "bars": 324,
+  "cpu wait": 0.0,
+  "first s": 0.04,
+  "ms": 33.203,
+  "peak GB": 0.571,
+  "total": 60.26577026210725
+ }
+}

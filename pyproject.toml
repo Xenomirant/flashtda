@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flashtda"
+version = "0.1.0"
+description = "Differentiable persistent homology on the GPU, for PyTorch and JAX"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sergei Kudriashov" }]
+keywords = [
+    "persistent homology", "topological data analysis", "TDA", "GPU", "CUDA", "PyTorch", "JAX",
+    "differentiable", "topological loss", "Vietoris-Rips", "cubical complex", "persistence diagram",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Environment :: GPU :: NVIDIA CUDA",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Xenomirant/flashtda"
+Repository = "https://github.com/Xenomirant/flashtda"
+Issues = "https://github.com/Xenomirant/flashtda/issues"
+Changelog = "https://github.com/Xenomirant/flashtda/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+# Each backend can run on its own. JAX bridges also need the torch extra.
+torch = ["torch>=2.5", "numpy>=2.0"]
+jax = ["jax>=0.5", "numpy>=2.0"]
+test = ["pytest", "numpy>=2.0", "gudhi>=3.10; python_version < '3.15'", "ripser"]
+# attention-map probes in benchmarks/ (not needed by the package)
+probe = ["transformers>=4.45", "diffusers>=0.30", "accelerate"]
+
+[tool.setuptools]
+packages = ["flashtda", "flashtda.torch", "flashtda.jax"]
+
+[tool.setuptools.package-data]
+flashtda = ["py.typed", "lower_stars.npz", "cuda/*.cu", "cuda/*.cc"]
+# the compiled kernels, built by scripts/build_kernels.py (in CI for a release; not in the repository)
+"flashtda.torch" = ["kernels/*.fatbin", "kernels/manifest.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

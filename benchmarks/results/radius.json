@@ -1,0 +1,145 @@
+{
+ "3-D latent in 4096-D/100000": {
+  "blocks ms": 565.5012615025043,
+  "default equals blocks": true,
+  "default ms": 563.7936275452375,
+  "edges": 2667341,
+  "equal to the float64 reference": true,
+  "principal equals blocks": true,
+  "principal grid ms": 1159.7085427492857
+ },
+ "Cauchy 4-D/100000": {
+  "blocks ms": 15.77029749751091,
+  "default equals blocks": true,
+  "default ms": 16.1783155053854,
+  "edges": 101,
+  "equal to the float64 reference": true
+ },
+ "Cauchy 4-D/1000000": {
+  "blocks ms": 1378.3306181430817,
+  "default equals blocks": true,
+  "default ms": 1353.7595625966787,
+  "edges": 9739
+ },
+ "Gaussian 10-D/100000": {
+  "blocks ms": 31.887708231806755,
+  "default equals blocks": true,
+  "default ms": 32.02422335743904,
+  "edges": 80809,
+  "equal to the float64 reference": true,
+  "principal equals blocks": true,
+  "principal grid ms": 33.73279422521591
+ },
+ "Gaussian 10-D/1000000": {
+  "blocks ms": 2844.244511798024,
+  "default equals blocks": true,
+  "default ms": 2858.2203835248947,
+  "edges": 906168,
+  "principal equals blocks": true,
+  "principal grid ms": 21166.769037023187
+ },
+ "Gaussian 2-D/100000": {
+  "blocks ms": 16.69972389936447,
+  "default equals blocks": true,
+  "default ms": 4.098592326045036,
+  "edges": 124406,
+  "equal to the float64 reference": true
+ },
+ "Gaussian 2-D/1000000": {
+  "blocks ms": 1545.4801954329014,
+  "default equals blocks": true,
+  "default ms": 4.953619092702866,
+  "edges": 1248224
+ },
+ "Gaussian 4-D/100000": {
+  "blocks ms": 20.1992429792881,
+  "default equals blocks": true,
+  "default ms": 26.909325271844864,
+  "edges": 227631,
+  "equal to the float64 reference": true
+ },
+ "Gaussian 4-D/1000000": {
+  "blocks ms": 1538.0793679505587,
+  "default equals blocks": true,
+  "default ms": 34.17647257447243,
+  "edges": 2285716
+ },
+ "Gaussian 4096-D/100000": {
+  "blocks ms": 354.90276105701923,
+  "default equals blocks": true,
+  "default ms": 353.3526789397001,
+  "edges": 13804,
+  "equal to the float64 reference": true,
+  "principal equals blocks": true,
+  "principal grid ms": 365.12269265949726
+ },
+ "clusters 4-D/100000": {
+  "blocks ms": 41.51193052530289,
+  "default equals blocks": true,
+  "default ms": 26.846108958125114,
+  "edges": 193671,
+  "equal to the float64 reference": true
+ },
+ "clusters 4-D/1000000": {
+  "blocks ms": 1717.8071271628141,
+  "default equals blocks": true,
+  "default ms": 32.948220148682594,
+  "edges": 1986815
+ },
+ "integer grid 3-D, r = 1/100000": {
+  "blocks ms": 19.432930275797844,
+  "default equals blocks": true,
+  "default ms": 9.53449122607708,
+  "edges": 534246,
+  "equal to the float64 reference": true
+ },
+ "integer grid 3-D, r = 1/1000000": {
+  "blocks ms": 1548.362910747528,
+  "default equals blocks": true,
+  "default ms": 14.067796990275383,
+  "edges": 5447955
+ },
+ "line in 4-D, extent 1e4/100000": {
+  "blocks ms": 34.201186150312424,
+  "default equals blocks": true,
+  "default ms": 25.286998599767685,
+  "edges": 43141,
+  "equal to the float64 reference": true
+ },
+ "line in 4-D, extent 1e4/1000000": {
+  "blocks ms": 1555.1676731556654,
+  "default equals blocks": true,
+  "default ms": 29.305575415492058,
+  "edges": 4307745
+ },
+ "plane in 10-D/100000": {
+  "blocks ms": 17.141135409474373,
+  "default equals blocks": true,
+  "default ms": 17.21738465130329,
+  "edges": 124395,
+  "equal to the float64 reference": true,
+  "principal equals blocks": true,
+  "principal grid ms": 5.3773485124111176
+ },
+ "plane in 10-D/1000000": {
+  "blocks ms": 1566.9525358825922,
+  "default equals blocks": true,
+  "default ms": 1553.2657336443663,
+  "edges": 1248703,
+  "principal equals blocks": true,
+  "principal grid ms": 7.010677829384804
+ },
+ "sphere surface 3-D/100000": {
+  "blocks ms": 16.804277896881104,
+  "default equals blocks": true,
+  "default ms": 9.758507832884789,
+  "edges": 124420,
+  "equal to the float64 reference": true
+ },
+ "sphere surface 3-D/1000000": {
+  "blocks ms": 1544.4767195731401,
+  "default equals blocks": true,
+  "default ms": 10.779866948723793,
+  "edges": 1249646
+ }
+}

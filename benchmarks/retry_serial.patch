@@ -1,0 +1,257 @@
+--- h1_counts.cu
++++ h1_counts.cu
+@@ -189,19 +189,13 @@
+     *status=2; // finite complete graph must kill every class
+ }
+ 
+-// Candidate birth edges have no earlier common neighbour. They are
+-// triangle-free (consider the last edge of any triangle), so there are
+-// at most 64^2/4 = 1024 by Mantel's bound, before subtracting the forest.
+-constexpr int MaxBirths=1024, Width=MaxBirths/64;
+-constexpr int WorkerWords=(2016+MaxBirths)*Width;
+-constexpr int MaxWorkers=16;
+-
+-// Half a warp owns the label. Only the pivot's lane tests its used bit.
++// One warp owns one 2048-bit vector. Lanes hold successive 64-bit
++// words. Only the lane containing the leading bit checks its pivot.
+ __device__ void wide64(float* hist, int* status, Word* mask, Word* rho) {
+-    __shared__ unsigned short rank[4096], edge[2016], birth[MaxBirths];
++    __shared__ unsigned short rank[4096], edge[2016], birth[2016];
+     __shared__ int parent[64], live, cut;
+     __shared__ Word events[32];
+-    Word* pivot=rho+2016*Width;
++    Word* pivot=rho+2016*32;
+     int t=threadIdx.x;
+     if (!t) cut=int(hist[2016]);
+     if (t<32) events[t]=0;
+@@ -213,7 +207,7 @@
+     if (t<64) { rank[65*t]=2016; parent[t]=t; }
+     __syncthreads();
+     for (int i=t;i<4096;i+=128) hist[i]=0.f;
+-    for (int i=t;i<cut*Width;i+=128) rho[i]=0;
++    for (int i=t;i<cut*32;i+=128) rho[i]=0;
+     for (int r=t;r<cut;r+=128)
+         if (!mask[r]) atomicOr(events+r/64,1ULL<<(r%64));
+     __syncthreads();
+@@ -227,7 +221,7 @@
+                 if (u!=v) parent[u]=v;
+                 else {
+                     birth[k]=e;
+-                    rho[r*Width+k/64]=1ULL<<(k%64);
++                    rho[r*32+k/64]=1ULL<<(k%64);
+                     ++k;
+                 }
+             }
+@@ -246,10 +240,10 @@
+         int b=active ? rank[64*(e%64)+j] : 0;
+         Word old=0;
+         for (;;) {
+-            Word next=active ? rho[Width*a+col]^rho[Width*b+col] : 0;
++            Word next=active ? rho[32*a+col]^rho[32*b+col] : 0;
+             __syncthreads();
+             bool changed=old!=next;
+-            if (changed) rho[Width*r+col]=old=next;
++            if (changed) rho[32*r+col]=old=next;
+             if (!__syncthreads_or(changed)) break;
+         }
+     }
+@@ -258,8 +252,8 @@
+         if (rest&(rest-1)) atomicOr(events+r/64,1ULL<<(r%64));
+     }
+     __syncthreads();
+-    if (t>=Width) return;
+-    constexpr unsigned all=(1u<<Width)-1;
++    if (t>=32) return;
++    constexpr unsigned all=0xffffffffu;
+     int remaining=live;
+     Word used=0;
+     for (int h=0;h<32;++h) {
+@@ -267,7 +261,7 @@
+             int r=h*64+__ffsll(bits)-1, e=edge[r];
+             for (Word rest=mask[r]&(mask[r]-1);rest;rest&=rest-1) {
+                 int j=__ffsll(rest)-1, a=rank[64*(e/64)+j], b=rank[64*(e%64)+j];
+-                Word g=rho[Width*r+t]^rho[Width*a+t]^rho[Width*b+t];
++                Word g=rho[32*r+t]^rho[32*a+t]^rho[32*b+t];
+                 unsigned lanes;
+                 while ((lanes=__ballot_sync(all,g!=0))) {
+                     int lane=31-__clz(lanes);
+@@ -275,9 +269,9 @@
+                     int k=64*lane+bit;
+                     Word flag=1ULL<<bit;
+                     if (__shfl_sync(all,int((used&flag)!=0),lane)) {
+-                        g^=pivot[Width*k+t];
++                        g^=pivot[32*k+t];
+                     } else {
+-                        pivot[Width*k+t]=g;
++                        pivot[32*k+t]=g;
+                         if (t==lane) used|=flag;
+                         if (!t) { ++hist[birth[k]]; ++hist[e]; }
+                         if (!--remaining) {
+@@ -294,14 +288,8 @@
+ }
+ 
+ extern "C" __global__ void retry64(float* out, int* status, Word* mask, int batch) {
+-    Word* rho=mask+2016LL*batch+WorkerWords*blockIdx.x;
+-    // Rotate ownership on each tile so corresponding reference and
+-    // student indices need not queue behind each other.
+-    unsigned offset=blockIdx.x;
+-    for (long long tile=0;tile<batch;tile+=gridDim.x) {
+-        long long b=tile+offset;
+-        if (++offset==gridDim.x) offset=0;
+-        if (b>=batch) continue;
++    Word* rho=mask+2016LL*batch;
++    for (int b=0;b<batch;++b) {
+         if (!__syncthreads_or(threadIdx.x==0 && status[b]==1)) continue;
+         wide64(out+4096LL*b,status+b,mask+2016LL*b,rho);
+         __syncthreads();
+@@ -317,15 +305,12 @@
+ }
+ 
+ #ifndef FLASHTDA_FATBIN
+-extern "C" int h1_counts_v2(cudaStream_t stream, const float* d, float* out,
+-                             int* status, Word* mask, int batch, long long capacity, int components) {
+-    if (batch<=0) return int(cudaErrorInvalidValue);
+-    int workers=batch<MaxWorkers ? batch : MaxWorkers;
+-    if (capacity!=2016LL*batch+WorkerWords*workers) return int(cudaErrorInvalidValue);
++extern "C" int run_histogram(cudaStream_t stream, const float* d, float* out,
++                             int* status, Word* mask, int batch, int components) {
+     if (components) components64<<<batch,128,0,stream>>>(d,out,status,mask);
+     else direct64<<<batch,128,0,stream>>>(d,out,status,mask);
+     if (auto err=cudaGetLastError()) return int(err);
+-    retry64<<<workers,128,0,stream>>>(out,status,mask,batch);
++    retry64<<<1,128,0,stream>>>(out,status,mask,batch);
+     return int(cudaGetLastError());
+ }
+ #endif
+--- h1_counts_ffi.cc
++++ h1_counts_ffi.cc
+@@ -1,7 +1,7 @@
+ #include <cuda_runtime_api.h>
+ #include <xla/ffi/api/ffi.h>
+ namespace ffi = xla::ffi;
+-extern "C" int h1_counts_v2(cudaStream_t, const float*, float*, int*, unsigned long long*, int, long long, int);
++extern "C" int run_histogram(cudaStream_t, const float*, float*, int*, unsigned long long*, int, int);
+ 
+ static ffi::Error Counts(cudaStream_t stream, ffi::BufferR3<ffi::F32> d,
+                          ffi::ResultBufferR3<ffi::F32> out, ffi::ResultBufferR1<ffi::S32> status,
+@@ -9,11 +9,10 @@
+     const auto shape = d.dimensions();
+     if (shape[0] <= 0 || shape[0] > INT32_MAX || shape[1] != 64 || shape[2] != 64 ||
+         out->element_count() != d.element_count() || status->element_count() != shape[0] ||
+-        scratch->dimensions()[1] != 2)
++        scratch->element_count() != (shape[0]+64)*4032)
+         return ffi::Error::InvalidArgument("expected (B,64,64) distances and matching outputs");
+-    int err = h1_counts_v2(stream, d.typed_data(), out->typed_data(), status->typed_data(),
+-                            reinterpret_cast<unsigned long long*>(scratch->typed_data()),
+-                            shape[0], scratch->dimensions()[0], components);
++    int err = run_histogram(stream, d.typed_data(), out->typed_data(), status->typed_data(),
++                            reinterpret_cast<unsigned long long*>(scratch->typed_data()), shape[0], components);
+     if (err) return ffi::Error::Internal(cudaGetErrorString(cudaError_t(err)));
+     return ffi::Error::Success();
+ }
+--- h2_counts.cu
++++ h2_counts.cu
+@@ -7,11 +7,6 @@
+ using Sort = cub::BlockRadixSort<float,128,4,int>;
+ constexpr int T=4960; // C(32,3). Even counting every triangle gives a safe bound.
+ constexpr int W=(T+63)/64;
+-constexpr int MaxWorkers=16, RetryWords=20;
+-// Each worker holds T labels and at most 64 pivots per word of width.
+-// A full serial solve can reuse the same allocation after all workers finish.
+-constexpr int WorkerWords=(T+64*RetryWords)*RetryWords;
+-constexpr int SpillWords=2*T*W;
+ 
+ template<bool Wide>
+ struct Work {
+@@ -73,7 +68,7 @@
+     return -1;
+ }
+ 
+-template<bool Wide, int Limit=W>
++template<bool Wide>
+ __device__ void solve(const float* d, float* out, int* status, Word* program, Word* extra) {
+     __shared__ union { Sort::TempStorage sorting; Work<Wide> w; } block;
+     int t=threadIdx.x;
+@@ -184,11 +179,8 @@
+     if (w.last<0 || !count) { if (!t) *status=0; return; }
+     if (!Wide && count>64) { if (!t) *status=1; return; }
+     int words=Wide ? (count+63)/64 : 1;
+-    // Leave oversized inputs flagged. The spill kernel rebuilds the
+-    // program from the original distances after this launch completes.
+-    if (Wide && words>Limit) { if (!t) *status=1; return; }
+     Word* rho=Wide ? extra : w.local;
+-    Word* piv=Wide ? extra+T*Limit : w.pivots;
++    Word* piv=Wide ? extra+T*W : w.pivots;
+     for (int i=t;i<T*words;i+=128) rho[i]=0;
+     if (!Wide && t<count) piv[t]=0;
+     __syncthreads();
+@@ -297,21 +289,6 @@
+ }
+ 
+ extern "C" __global__ void retry32(const float* d,float* out,int* status,Word* scratch,int batch) {
+-    Word* extra=scratch+1LL*T*batch+WorkerWords*blockIdx.x;
+-    // Rotate ownership on each tile so corresponding reference and
+-    // student indices need not queue behind each other.
+-    unsigned offset=blockIdx.x;
+-    for (long long tile=0;tile<batch;tile+=gridDim.x) {
+-        long long b=tile+offset;
+-        if (++offset==gridDim.x) offset=0;
+-        if (b>=batch) continue;
+-        if (!__syncthreads_or(threadIdx.x==0 && status[b]==1)) continue;
+-        solve<true,RetryWords>(d+1024LL*b,out+1024LL*b,status+b,scratch+1LL*T*b,extra);
+-        __syncthreads();
+-    }
+-}
+-
+-extern "C" __global__ void spill32(const float* d,float* out,int* status,Word* scratch,int batch) {
+     for (int b=0;b<batch;++b) {
+         if (!__syncthreads_or(threadIdx.x==0 && status[b]==1)) continue;
+         solve<true>(d+1024LL*b,out+1024LL*b,status+b,scratch+1LL*T*b,scratch+1LL*T*batch);
+@@ -320,18 +297,11 @@
+ }
+ 
+ #ifndef FLASHTDA_FATBIN
+-extern "C" int h2_counts_v3(cudaStream_t stream, const float* d, float* out, int* status,
+-                            Word* scratch, int batch, long long capacity) {
+-    if (batch<=0) return int(cudaErrorInvalidValue);
+-    int workers=batch<MaxWorkers ? batch : MaxWorkers;
+-    int extra=WorkerWords*workers;
+-    if (capacity!=1LL*T*batch+(extra<SpillWords ? SpillWords : extra))
+-        return int(cudaErrorInvalidValue);
++extern "C" int h2_counts_v2(cudaStream_t stream, const float* d, float* out, int* status,
++                            Word* scratch, int batch) {
+     histogram32<<<batch,128,0,stream>>>(d,out,status,scratch);
+     if (auto err=cudaGetLastError()) return int(err);
+-    retry32<<<workers,128,0,stream>>>(d,out,status,scratch,batch);
+-    if (auto err=cudaGetLastError()) return int(err);
+-    spill32<<<1,128,0,stream>>>(d,out,status,scratch,batch);
++    retry32<<<1,128,0,stream>>>(d,out,status,scratch,batch);
+     return int(cudaGetLastError());
+ }
+ #endif
+--- h2_counts_ffi.cc
++++ h2_counts_ffi.cc
+@@ -1,7 +1,7 @@
+ #include <cuda_runtime_api.h>
+ #include <xla/ffi/api/ffi.h>
+ namespace ffi = xla::ffi;
+-extern "C" int h2_counts_v3(cudaStream_t, const float*, float*, int*, unsigned long long*, int, long long);
++extern "C" int h2_counts_v2(cudaStream_t, const float*, float*, int*, unsigned long long*, int);
+ 
+ static ffi::Error Counts(cudaStream_t stream, ffi::BufferR3<ffi::F32> d,
+                          ffi::ResultBufferR3<ffi::F32> out, ffi::ResultBufferR1<ffi::S32> status,
+@@ -9,11 +9,10 @@
+     const auto shape = d.dimensions();
+     if (shape[0] <= 0 || shape[0] > INT32_MAX || shape[1] != 32 || shape[2] != 32 ||
+         out->element_count() != d.element_count() || status->element_count() != shape[0] ||
+-        scratch->dimensions()[1] != 2)
++        scratch->element_count() != (shape[0]+156)*9920)
+         return ffi::Error::InvalidArgument("expected (B,32,32) distances and matching outputs");
+-    int err = h2_counts_v3(stream, d.typed_data(), out->typed_data(), status->typed_data(),
+-                           reinterpret_cast<unsigned long long*>(scratch->typed_data()),
+-                            shape[0], scratch->dimensions()[0]);
++    int err = h2_counts_v2(stream, d.typed_data(), out->typed_data(), status->typed_data(),
++                           reinterpret_cast<unsigned long long*>(scratch->typed_data()), shape[0]);
+     if (err) return ffi::Error::Internal(cudaGetErrorString(cudaError_t(err)));
+     return ffi::Error::Success();
+ }

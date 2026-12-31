@@ -1,0 +1,722 @@
+{
+ "3.12.3": {
+  "device": "cpu",
+  "seed": 17,
+  "runs": 5,
+  "steps": 1,
+  "large": false,
+  "versions": {
+   "torch": "2.16.0",
+   "jax": "0.12.2"
+  },
+  "cells": {
+   "embedding/torch": {
+    "route": "torch",
+    "shape": [
+     24,
+     8
+    ],
+    "first_ms": 31.553818000247702,
+    "median_ms": 1.113195001380518,
+    "p95_ms": 1.2813976012694184,
+    "value": 10.834297180175781,
+    "last_value": 10.823070526123047,
+    "live_bytes": []
+   },
+   "embedding/jax": {
+    "route": "jax-jit",
+    "shape": [
+     24,
+     8
+    ],
+    "first_ms": 418.92364299928886,
+    "median_ms": 0.14905900025041774,
+    "p95_ms": 0.18998160085175186,
+    "value": 10.834293365478516,
+    "last_value": 10.823070526123047,
+    "live_bytes": []
+   },
+   "geometry/torch": {
+    "route": "torch",
+    "shape": [
+     24,
+     2
+    ],
+    "first_ms": 7.546239998191595,
+    "median_ms": 5.692754999472527,
+    "p95_ms": 5.763678198854905,
+    "value": 1.5374587774276733,
+    "last_value": 1.5334587097167969,
+    "live_bytes": []
+   },
+   "geometry/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     24,
+     2
+    ],
+    "first_ms": 115.06152600122732,
+    "median_ms": 5.798521000542678,
+    "p95_ms": 6.044334601028822,
+    "value": 1.5374587774276733,
+    "last_value": 1.5334587097167969,
+    "live_bytes": []
+   },
+   "attention/torch": {
+    "route": "torch",
+    "shape": [
+     32,
+     32
+    ],
+    "first_ms": 4.0329350013053045,
+    "median_ms": 3.045360997930402,
+    "p95_ms": 3.053287000511773,
+    "value": [
+     0.9396601319313049,
+     15.0
+    ]
+   },
+   "attention/jax": {
+    "route": "jax",
+    "shape": [
+     32,
+     32
+    ],
+    "first_ms": 7794.142540002213,
+    "median_ms": 12.679011000727769,
+    "p95_ms": 15.833120001479983,
+    "value": [
+     0.9396601319313049,
+     15.0
+    ]
+   },
+   "image/torch": {
+    "route": "torch",
+    "shape": [
+     2,
+     12,
+     12
+    ],
+    "first_ms": 14.856071000394877,
+    "median_ms": 12.707451001915615,
+    "p95_ms": 13.848928600782529,
+    "value": 3.5915300846099854,
+    "last_value": 3.5751407146453857,
+    "live_bytes": []
+   },
+   "image/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     2,
+     12,
+     12
+    ],
+    "first_ms": 253.04980300279567,
+    "median_ms": 12.638674998015631,
+    "p95_ms": 15.36500300062471,
+    "value": 3.5915300846099854,
+    "last_value": 3.5751404762268066,
+    "live_bytes": []
+   },
+   "volume/torch": {
+    "route": "torch",
+    "shape": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "first_ms": 32.26070800155867,
+    "median_ms": 27.99658200092381,
+    "p95_ms": 30.1633483999467,
+    "value": 2.7971222400665283,
+    "last_value": 2.770186424255371,
+    "live_bytes": []
+   },
+   "volume/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "first_ms": 248.24243200055207,
+    "median_ms": 28.02884599805111,
+    "p95_ms": 30.708283400599612,
+    "value": 2.7971222400665283,
+    "last_value": 2.7701869010925293,
+    "live_bytes": []
+   },
+   "field/torch": {
+    "route": "torch",
+    "shape": [
+     10,
+     10,
+     10
+    ],
+    "first_ms": 9.00140199883026,
+    "median_ms": 5.302018998918356,
+    "p95_ms": 5.3496282002015505,
+    "value": 0.22476798295974731,
+    "last_value": 0.22441688179969788,
+    "live_bytes": []
+   },
+   "field/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     10,
+     10,
+     10
+    ],
+    "first_ms": 101.91608700188226,
+    "median_ms": 5.814539999846602,
+    "p95_ms": 6.1834490014007315,
+    "value": 0.22476798295974731,
+    "last_value": 0.22441688179969788,
+    "live_bytes": []
+   }
+  },
+  "complete": true
+ },
+ "3.13.15": {
+  "device": "cpu",
+  "seed": 17,
+  "runs": 5,
+  "steps": 1,
+  "large": false,
+  "versions": {
+   "torch": "2.16.0",
+   "jax": "0.12.2"
+  },
+  "cells": {
+   "embedding/torch": {
+    "route": "torch",
+    "shape": [
+     24,
+     8
+    ],
+    "first_ms": 101.40523799782386,
+    "median_ms": 1.1146350007038563,
+    "p95_ms": 1.400626800750615,
+    "value": 10.834297180175781,
+    "last_value": 10.823070526123047,
+    "live_bytes": []
+   },
+   "embedding/jax": {
+    "route": "jax-jit",
+    "shape": [
+     24,
+     8
+    ],
+    "first_ms": 375.38994300120976,
+    "median_ms": 0.1383339986205101,
+    "p95_ms": 0.19548299969756044,
+    "value": 10.834293365478516,
+    "last_value": 10.823070526123047,
+    "live_bytes": []
+   },
+   "geometry/torch": {
+    "route": "torch",
+    "shape": [
+     24,
+     2
+    ],
+    "first_ms": 7.638055001734756,
+    "median_ms": 5.532080998818856,
+    "p95_ms": 5.642891399475047,
+    "value": 1.5374587774276733,
+    "last_value": 1.5334587097167969,
+    "live_bytes": []
+   },
+   "geometry/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     24,
+     2
+    ],
+    "first_ms": 104.86222300096415,
+    "median_ms": 5.647906000376679,
+    "p95_ms": 6.048864201147808,
+    "value": 1.5374587774276733,
+    "last_value": 1.5334587097167969,
+    "live_bytes": []
+   },
+   "attention/torch": {
+    "route": "torch",
+    "shape": [
+     32,
+     32
+    ],
+    "first_ms": 3.5046129996771924,
+    "median_ms": 2.917461002652999,
+    "p95_ms": 2.9373876001045574,
+    "value": [
+     0.9396601319313049,
+     15.0
+    ]
+   },
+   "attention/jax": {
+    "route": "jax",
+    "shape": [
+     32,
+     32
+    ],
+    "first_ms": 7228.06662399671,
+    "median_ms": 12.287588000617689,
+    "p95_ms": 14.84896820038557,
+    "value": [
+     0.9396601319313049,
+     15.0
+    ]
+   },
+   "image/torch": {
+    "route": "torch",
+    "shape": [
+     2,
+     12,
+     12
+    ],
+    "first_ms": 13.909106000937754,
+    "median_ms": 12.069232001522323,
+    "p95_ms": 12.106084599508904,
+    "value": 3.5915300846099854,
+    "last_value": 3.5751407146453857,
+    "live_bytes": []
+   },
+   "image/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     2,
+     12,
+     12
+    ],
+    "first_ms": 226.08453299835674,
+    "median_ms": 12.182767000922468,
+    "p95_ms": 12.920429201039951,
+    "value": 3.5915300846099854,
+    "last_value": 3.5751404762268066,
+    "live_bytes": []
+   },
+   "volume/torch": {
+    "route": "torch",
+    "shape": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "first_ms": 29.539511000621133,
+    "median_ms": 26.79806699961773,
+    "p95_ms": 26.836539999203524,
+    "value": 2.7971222400665283,
+    "last_value": 2.770186424255371,
+    "live_bytes": []
+   },
+   "volume/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "first_ms": 210.89580400075647,
+    "median_ms": 26.687919002142735,
+    "p95_ms": 27.796739799669012,
+    "value": 2.7971222400665283,
+    "last_value": 2.7701869010925293,
+    "live_bytes": []
+   },
+   "field/torch": {
+    "route": "torch",
+    "shape": [
+     10,
+     10,
+     10
+    ],
+    "first_ms": 18.287548002263065,
+    "median_ms": 5.1153250024071895,
+    "p95_ms": 5.1333164010429755,
+    "value": 0.22476798295974731,
+    "last_value": 0.22441688179969788,
+    "live_bytes": []
+   },
+   "field/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     10,
+     10,
+     10
+    ],
+    "first_ms": 96.36303600200335,
+    "median_ms": 5.5863810011942405,
+    "p95_ms": 5.954870999266859,
+    "value": 0.22476798295974731,
+    "last_value": 0.22441688179969788,
+    "live_bytes": []
+   }
+  },
+  "complete": true
+ },
+ "3.14.7": {
+  "device": "cpu",
+  "seed": 17,
+  "runs": 5,
+  "steps": 1,
+  "large": false,
+  "versions": {
+   "torch": "2.16.0",
+   "jax": "0.12.2"
+  },
+  "cells": {
+   "embedding/torch": {
+    "route": "torch",
+    "shape": [
+     24,
+     8
+    ],
+    "first_ms": 105.50334000072326,
+    "median_ms": 1.13303000034648,
+    "p95_ms": 1.306894801382441,
+    "value": 10.834297180175781,
+    "last_value": 10.823070526123047,
+    "live_bytes": []
+   },
+   "embedding/jax": {
+    "route": "jax-jit",
+    "shape": [
+     24,
+     8
+    ],
+    "first_ms": 384.2777659992862,
+    "median_ms": 0.15103300029295497,
+    "p95_ms": 0.20631079969462007,
+    "value": 10.834293365478516,
+    "last_value": 10.823070526123047,
+    "live_bytes": []
+   },
+   "geometry/torch": {
+    "route": "torch",
+    "shape": [
+     24,
+     2
+    ],
+    "first_ms": 7.685051998123527,
+    "median_ms": 5.656629000441171,
+    "p95_ms": 5.730817799485521,
+    "value": 1.5374587774276733,
+    "last_value": 1.5334587097167969,
+    "live_bytes": []
+   },
+   "geometry/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     24,
+     2
+    ],
+    "first_ms": 111.41593499996816,
+    "median_ms": 5.80400900071254,
+    "p95_ms": 6.727441799012013,
+    "value": 1.5374587774276733,
+    "last_value": 1.5334587097167969,
+    "live_bytes": []
+   },
+   "attention/torch": {
+    "route": "torch",
+    "shape": [
+     32,
+     32
+    ],
+    "first_ms": 3.5548269988794345,
+    "median_ms": 3.0169669989845715,
+    "p95_ms": 3.0402131997107062,
+    "value": [
+     0.9396601319313049,
+     15.0
+    ]
+   },
+   "attention/jax": {
+    "route": "jax",
+    "shape": [
+     32,
+     32
+    ],
+    "first_ms": 7222.303640999598,
+    "median_ms": 12.176808999356581,
+    "p95_ms": 14.49590639967937,
+    "value": [
+     0.9396601319313049,
+     15.0
+    ]
+   },
+   "image/torch": {
+    "route": "torch",
+    "shape": [
+     2,
+     12,
+     12
+    ],
+    "first_ms": 14.39138599744183,
+    "median_ms": 12.551081999845337,
+    "p95_ms": 12.595060800231295,
+    "value": 3.5915300846099854,
+    "last_value": 3.5751407146453857,
+    "live_bytes": []
+   },
+   "image/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     2,
+     12,
+     12
+    ],
+    "first_ms": 209.50778399856063,
+    "median_ms": 12.566094999783672,
+    "p95_ms": 13.317431998439133,
+    "value": 3.5915300846099854,
+    "last_value": 3.5751404762268066,
+    "live_bytes": []
+   },
+   "volume/torch": {
+    "route": "torch",
+    "shape": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "first_ms": 30.114176999632036,
+    "median_ms": 27.780233998782933,
+    "p95_ms": 27.878106801654212,
+    "value": 2.7971222400665283,
+    "last_value": 2.770186424255371,
+    "live_bytes": []
+   },
+   "volume/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "first_ms": 212.87154700257815,
+    "median_ms": 27.595331997872563,
+    "p95_ms": 28.01050120178843,
+    "value": 2.7971222400665283,
+    "last_value": 2.7701869010925293,
+    "live_bytes": []
+   },
+   "field/torch": {
+    "route": "torch",
+    "shape": [
+     10,
+     10,
+     10
+    ],
+    "first_ms": 8.747138999751769,
+    "median_ms": 5.2682280002045445,
+    "p95_ms": 5.311887798598036,
+    "value": 0.22476798295974731,
+    "last_value": 0.22441688179969788,
+    "live_bytes": []
+   },
+   "field/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     10,
+     10,
+     10
+    ],
+    "first_ms": 91.15178099818877,
+    "median_ms": 5.715794999559876,
+    "p95_ms": 5.793323602119926,
+    "value": 0.22476798295974731,
+    "last_value": 0.22441688179969788,
+    "live_bytes": []
+   }
+  },
+  "complete": true
+ },
+ "3.15.3": {
+  "device": "cpu",
+  "seed": 17,
+  "runs": 5,
+  "steps": 1,
+  "large": false,
+  "versions": {
+   "torch": "2.16.0",
+   "jax": "0.12.2"
+  },
+  "cells": {
+   "embedding/torch": {
+    "route": "torch",
+    "shape": [
+     24,
+     8
+    ],
+    "first_ms": 103.816155999084,
+    "median_ms": 1.1526550006237812,
+    "p95_ms": 1.2674411977059208,
+    "value": 10.834297180175781,
+    "last_value": 10.823070526123047,
+    "live_bytes": []
+   },
+   "embedding/jax": {
+    "route": "jax-jit",
+    "shape": [
+     24,
+     8
+    ],
+    "first_ms": 345.73043099953793,
+    "median_ms": 0.14628800272475928,
+    "p95_ms": 0.1875366004242096,
+    "value": 10.834293365478516,
+    "last_value": 10.823070526123047,
+    "live_bytes": []
+   },
+   "geometry/torch": {
+    "route": "torch",
+    "shape": [
+     24,
+     2
+    ],
+    "first_ms": 7.439561999490252,
+    "median_ms": 5.4029150014685,
+    "p95_ms": 5.493847200705204,
+    "value": 1.5374587774276733,
+    "last_value": 1.5334587097167969,
+    "live_bytes": []
+   },
+   "geometry/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     24,
+     2
+    ],
+    "first_ms": 103.64799099988886,
+    "median_ms": 5.521548002434429,
+    "p95_ms": 6.314019199635368,
+    "value": 1.5374587774276733,
+    "last_value": 1.5334587097167969,
+    "live_bytes": []
+   },
+   "attention/torch": {
+    "route": "torch",
+    "shape": [
+     32,
+     32
+    ],
+    "first_ms": 3.309783998702187,
+    "median_ms": 2.908269001636654,
+    "p95_ms": 2.9247497986943927,
+    "value": [
+     0.9396601319313049,
+     15.0
+    ]
+   },
+   "attention/jax": {
+    "route": "jax",
+    "shape": [
+     32,
+     32
+    ],
+    "first_ms": 6771.5620630006015,
+    "median_ms": 11.891523001395399,
+    "p95_ms": 13.192229200649308,
+    "value": [
+     0.9396601319313049,
+     15.0
+    ]
+   },
+   "image/torch": {
+    "route": "torch",
+    "shape": [
+     2,
+     12,
+     12
+    ],
+    "first_ms": 13.457034001476131,
+    "median_ms": 11.839758000860456,
+    "p95_ms": 15.670184599002823,
+    "value": 3.5915300846099854,
+    "last_value": 3.5751407146453857,
+    "live_bytes": []
+   },
+   "image/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     2,
+     12,
+     12
+    ],
+    "first_ms": 221.9406699987303,
+    "median_ms": 11.968004000664223,
+    "p95_ms": 15.477265998197254,
+    "value": 3.5915300846099854,
+    "last_value": 3.5751404762268066,
+    "live_bytes": []
+   },
+   "volume/torch": {
+    "route": "torch",
+    "shape": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "first_ms": 29.071238001051825,
+    "median_ms": 26.498178998735966,
+    "p95_ms": 29.663873800745932,
+    "value": 2.7971222400665283,
+    "last_value": 2.770186424255371,
+    "live_bytes": []
+   },
+   "volume/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     1,
+     4,
+     7,
+     8
+    ],
+    "first_ms": 251.12837299820967,
+    "median_ms": 26.26195899938466,
+    "p95_ms": 27.352475198131287,
+    "value": 2.7971222400665283,
+    "last_value": 2.7701869010925293,
+    "live_bytes": []
+   },
+   "field/torch": {
+    "route": "torch",
+    "shape": [
+     10,
+     10,
+     10
+    ],
+    "first_ms": 8.473373000015272,
+    "median_ms": 5.005653001717292,
+    "p95_ms": 5.0581733987201005,
+    "value": 0.22476798295974731,
+    "last_value": 0.22441688179969788,
+    "live_bytes": []
+   },
+   "field/jax": {
+    "route": "torch pairs + jax-jit",
+    "shape": [
+     10,
+     10,
+     10
+    ],
+    "first_ms": 97.60105999885127,
+    "median_ms": 5.4926590019022115,
+    "p95_ms": 5.693837400031043,
+    "value": 0.22476798295974731,
+    "last_value": 0.22441688179969788,
+    "live_bytes": []
+   }
+  },
+  "complete": true
+ }
+}

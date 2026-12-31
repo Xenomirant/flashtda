@@ -1,0 +1,202 @@
+{
+ "cloud/compiled/H0/128x64x16": {
+  "bounds s": 0.0,
+  "compile s": 0.68
+ },
+ "cloud/compiled/H0/1x1024x200": {
+  "bounds s": 0.0,
+  "compile s": 1.51
+ },
+ "cloud/compiled/H0/1x1024x3": {
+  "bounds s": 0.0,
+  "compile s": 1.82
+ },
+ "cloud/compiled/H0/1x8192x16": {
+  "bounds s": 0.0,
+  "compile s": 1.3
+ },
+ "cloud/compiled/H0/1x8192x3072": {
+  "bounds s": 0.0,
+  "compile s": 0.83
+ },
+ "cloud/compiled/H1/128x64x16": {
+  "bounds s": 9.44,
+  "compile s": 2.24
+ },
+ "cloud/compiled/H1/1x1024x16": {
+  "bounds s": 8.9,
+  "compile s": 3.25
+ },
+ "cloud/compiled/H1/1x1024x784": {
+  "bounds s": 22.63,
+  "compile s": 3.77
+ },
+ "cloud/compiled/H1/1x256x16": {
+  "bounds s": 17.1,
+  "compile s": 2.31
+ },
+ "cloud/compiled/H1/1x4096x16": {
+  "bounds s": 16.29,
+  "compile s": 3.88
+ },
+ "cloud/compiled/H2/128x64x16": {
+  "bounds s": 4.85,
+  "compile s": 5.25
+ },
+ "cloud/compiled/H2/1x1024x16": {
+  "bounds s": 18.8,
+  "compile s": 5.36
+ },
+ "cloud/compiled/H2/1x256x16": {
+  "bounds s": 3.15,
+  "compile s": 4.68
+ },
+ "cloud/compiled/H2/1x64x16": {
+  "bounds s": 4.2,
+  "compile s": 4.11
+ },
+ "cloud/eager/H0/128x64x16": {
+  "compile s": 1.68,
+  "run s": 0.01
+ },
+ "cloud/eager/H0/1x1024x200": {
+  "compile s": 2.86,
+  "run s": 0.012
+ },
+ "cloud/eager/H0/1x4096x16": {
+  "compile s": 1.88,
+  "run s": 0.01
+ },
+ "cloud/eager/H1/128x64x16": {
+  "compile s": 1.11,
+  "run s": 0.021
+ },
+ "cloud/eager/H1/1x1024x200": {
+  "compile s": 6.24,
+  "run s": 0.039
+ },
+ "cloud/eager/H1/1x4096x16": {
+  "compile s": 1.53,
+  "run s": 0.258
+ },
+ "cloud/eager/H2/128x64x16": {
+  "compile s": 6.84,
+  "run s": 0.059
+ },
+ "cloud/eager/H2/1x256x16": {
+  "compile s": 6.2,
+  "run s": 0.059
+ },
+ "distances/compiled/1x1024x16": {
+  "compile s": 0.33
+ },
+ "distances/compiled/1x1024x200": {
+  "compile s": 4.78
+ },
+ "distances/compiled/1x1024x3": {
+  "compile s": 0.21
+ },
+ "distances/compiled/1x1024x3072": {
+  "compile s": 4.69
+ },
+ "distances/compiled/1x1024x784": {
+  "compile s": 4.82
+ },
+ "distances/compiled/1x256x16": {
+  "compile s": 0.22
+ },
+ "distances/compiled/1x256x200": {
+  "compile s": 1.83
+ },
+ "distances/compiled/1x256x3": {
+  "compile s": 0.55
+ },
+ "distances/compiled/1x256x3072": {
+  "compile s": 4.73
+ },
+ "distances/compiled/1x256x784": {
+  "compile s": 3.85
+ },
+ "distances/compiled/1x4096x16": {
+  "compile s": 0.1
+ },
+ "distances/compiled/1x4096x200": {
+  "compile s": 4.82
+ },
+ "distances/compiled/1x4096x3": {
+  "compile s": 0.88
+ },
+ "distances/compiled/1x4096x3072": {
+  "compile s": 7.09
+ },
+ "distances/compiled/1x4096x784": {
+  "compile s": 4.66
+ },
+ "distances/compiled/1x8192x16": {
+  "compile s": 1.35
+ },
+ "distances/compiled/1x8192x200": {
+  "compile s": 4.73
+ },
+ "distances/compiled/1x8192x3": {
+  "compile s": 0.11
+ },
+ "distances/compiled/1x8192x3072": {
+  "compile s": 7.45
+ },
+ "distances/compiled/1x8192x784": {
+  "compile s": 5.59
+ },
+ "image/compiled/H0/1x1024x1024": {
+  "compile s": 9.07
+ },
+ "image/compiled/H0/1x256x256": {
+  "compile s": 5.37
+ },
+ "image/compiled/H0/64x64x64": {
+  "compile s": 3.95
+ },
+ "image/compiled/H1/1x1024x1024": {
+  "compile s": 7.97
+ },
+ "image/compiled/H1/1x256x256": {
+  "compile s": 6.51
+ },
+ "image/compiled/H1/64x64x64": {
+  "compile s": 5.2
+ },
+ "volume/compiled/H0/1x128x128x128": {
+  "compile s": 9.57
+ },
+ "volume/compiled/H0/1x32x32x32": {
+  "compile s": 6.71
+ },
+ "volume/compiled/H0/1x64x64x64": {
+  "compile s": 8.1
+ },
+ "volume/compiled/H1/1x128x128x128": {
+  "bounds s": 22.2,
+  "compile s": 18.72
+ },
+ "volume/compiled/H1/1x32x32x32": {
+  "bounds s": 6.57,
+  "compile s": 4.56
+ },
+ "volume/compiled/H1/1x64x64x64": {
+  "bounds s": 6.24,
+  "compile s": 4.39
+ },
+ "volume/compiled/H2/1x128x128x128": {
+  "compile s": 10.49
+ },
+ "volume/compiled/H2/1x32x32x32": {
+  "compile s": 7.58
+ },
+ "volume/compiled/H2/1x64x64x64": {
+  "compile s": 7.6
+ },
+ "volume/eager/H1/1x64x64x64": {
+  "compile s": 17.84,
+  "run s": 6.64
+ }
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.egg-info/
+build/
+.pytest_cache/
+.claude/
+# the run state of the GPU queue (logs, markers, sightings, locks): local, not evidence
+benchmarks/results/queue/
+benchmarks/results/.lock
+# experiment run logs and locks (the results are the .jsonl / .json / .npz files)
+experiments/results/*.log
+experiments/results/.*.lock
+# the compiled kernels: built by scripts/build_kernels.py (CI builds them for a release)
+flashtda/torch/kernels/
+
+.venv/
+dist/
+*.py[cod]

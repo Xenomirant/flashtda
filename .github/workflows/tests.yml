@@ -1,0 +1,106 @@
+name: CI
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+env:
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+  JAX_PLATFORMS: cpu
+jobs:
+  public:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify public files, links, release metadata and benchmark plots
+        run: |
+          python3 scripts/check_public.py
+          python3 scripts/plot_speedups.py --check
+          python3 -m compileall -q flashtda tests benchmarks scripts
+      - name: Lint workflow files
+        run: |
+          curl -fsSL https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz -o /tmp/actionlint.tar.gz
+          echo '8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  /tmp/actionlint.tar.gz' | sha256sum -c -
+          tar -xzf /tmp/actionlint.tar.gz -C /tmp actionlint
+          /tmp/actionlint
+  kernels:
+    uses: ./.github/workflows/kernels.yml
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13", "3.14", "3.15"]
+        backend: [torch, jax, "torch,jax"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install CPU PyTorch
+        if: contains(matrix.backend, 'torch')
+        run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Test source with selected backends and reference libraries
+        run: |
+          python -m pip install -e ".[${{ matrix.backend }},test]" ml-dtypes
+          python -m pytest -q tests
+  distributions:
+    needs: kernels
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04]
+        python: ["3.12", "3.13", "3.14", "3.15"]
+        backend: [torch, jax, "torch,jax"]
+        include:
+          - {os: windows-latest, python: "3.12", backend: torch}
+          - {os: windows-latest, python: "3.12", backend: jax}
+          - {os: macos-latest, python: "3.12", backend: torch}
+          - {os: macos-latest, python: "3.12", backend: jax}
+          - {os: ubuntu-24.04-arm, python: "3.12", backend: torch}
+          - {os: ubuntu-24.04-arm, python: "3.12", backend: jax}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist
+      - name: Exercise installed wheel and inference
+        shell: bash
+        run: |
+          if [[ "${{ matrix.os }}" == ubuntu-24.04 && "${{ matrix.backend }}" == *torch* ]]; then
+            python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          fi
+          for wheel in dist/flashtda-*.whl; do
+            python -m pip install "$wheel[${{ matrix.backend }}]"
+          done
+          python -I tests/check_install.py "${{ matrix.backend }}"
+          for backend in $(echo "${{ matrix.backend }}" | tr ',' ' '); do
+            python -I tests/check_inference.py "$backend" --device cpu
+          done
+      - name: Rebuild from source distribution and verify packaged kernels
+        if: matrix.os == 'ubuntu-24.04'
+        run: |
+          python -m pip install --force-reinstall --no-deps dist/*.tar.gz
+          python -I tests/check_install.py "${{ matrix.backend }}"

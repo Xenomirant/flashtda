@@ -1,0 +1,24 @@
+name: Performance or stress test
+description: Share a workload, benchmark or regression.
+body:
+  - type: textarea
+    id: workload
+    attributes:
+      label: Workload and method
+      description: Include dataset type, dimensions, group sizes, dtype, baseline, and a synthetic example if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include version or wheel hash, OS, hardware, contention, framework, driver, and eager, graph or JIT mode.
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Measurements
+      description: Include warmup, compilation, synchronization, forward and gradient timings, peak memory and correctness checks.
+    validations:
+      required: true

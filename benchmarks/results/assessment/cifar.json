@@ -1,0 +1,151 @@
+{
+ "cloud/cifar-pixels@bf16/batch 128 x 64/H0/jax": {
+  "at": [
+   1798453889,
+   1798453902
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 6.45,
+  "median ms": 11.786,
+  "ms": 11.655,
+  "p95 ms": 13.086,
+  "runs": 20,
+  "total": 99004.62873840332
+ },
+ "cloud/cifar-pixels@bf16/batch 128 x 64/H0/jax-jit": {
+  "at": [
+   1798453956,
+   1798453968
+  ],
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 5.7,
+  "median ms": 2.964,
+  "ms": 2.942,
+  "overflow": false,
+  "p95 ms": 3.147,
+  "runs": 20,
+  "total": 99004.62873840332
+ },
+ "cloud/cifar-pixels@bf16/batch 128 x 64/H0/torch": {
+  "at": [
+   1798453856,
+   1798453865
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 0.76,
+  "median ms": 4.459,
+  "ms": 4.43,
+  "p95 ms": 5.396,
+  "peak GB": 0.723,
+  "reserved GB": 0.805,
+  "runs": 20,
+  "total": 99004.62884283066
+ },
+ "cloud/cifar-pixels@bf16/batch 128 x 64/H1/jax": {
+  "at": [
+   1798453904,
+   1798453927
+  ],
+  "bars": 1266,
+  "cpu wait": 0.0,
+  "first s": 14.88,
+  "median ms": 15.728,
+  "ms": 15.326,
+  "p95 ms": 19.06,
+  "runs": 20,
+  "total": 532.0373096466064
+ },
+ "cloud/cifar-pixels@bf16/batch 128 x 64/H1/jax-jit": {
+  "at": [
+   1798453970,
+   1798453996
+  ],
+  "bars": 1266,
+  "calibrate s": 9.45,
+  "cpu wait": 0.0,
+  "first s": 9.23,
+  "median ms": 5.072,
+  "ms": 4.97,
+  "overflow": false,
+  "p95 ms": 6.651,
+  "runs": 20,
+  "total": 532.0373096466064
+ },
+ "cloud/cifar-pixels@bf16/batch 128 x 64/H1/torch": {
+  "at": [
+   1798453867,
+   1798453876
+  ],
+  "bars": 1266,
+  "cpu wait": 0.0,
+  "first s": 0.48,
+  "median ms": 8.454,
+  "ms": 8.399,
+  "p95 ms": 8.808,
+  "peak GB": 0.479,
+  "reserved GB": 0.559,
+  "runs": 20,
+  "total": 532.0371894836426
+ },
+ "cloud/cifar-pixels@bf16/batch 128 x 64/H2/jax": {
+  "at": [
+   1798453929,
+   1798453953
+  ],
+  "bars": 126,
+  "cpu wait": 0.0,
+  "first s": 16.58,
+  "median ms": 43.339,
+  "ms": 42.858,
+  "p95 ms": 52.063,
+  "runs": 20,
+  "total": 23.39970588684082
+ },
+ "cloud/cifar-pixels@bf16/batch 128 x 64/H2/jax-jit": {
+  "at": [
+   1798453998,
+   1798454027
+  ],
+  "bars": 126,
+  "calibrate s": 6.67,
+  "cpu wait": 0.0,
+  "first s": 15.63,
+  "median ms": 18.352,
+  "ms": 18.289,
+  "overflow": false,
+  "p95 ms": 18.531,
+  "runs": 20,
+  "total": 23.39970588684082
+ },
+ "cloud/cifar-pixels@bf16/batch 128 x 64/H2/torch": {
+  "at": [
+   1798453877,
+   1798453886
+  ],
+  "bars": 126,
+  "cpu wait": 0.0,
+  "first s": 0.86,
+  "median ms": 20.327,
+  "ms": 20.19,
+  "p95 ms": 21.446,
+  "peak GB": 0.531,
+  "reserved GB": 0.656,
+  "runs": 20,
+  "total": 23.399648666381836
+ },
+ "environment": {
+  "commit": "1eedd2f + local JAX distance changes",
+  "cpu affinity": 3,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu index": "2",
+  "jax": "0.12.0.1",
+  "limit s": 600.0,
+  "time": "2026-12-28 10:30",
+  "torch": "2.15.0+cu132",
+  "torch threads": 1
+ }
+}

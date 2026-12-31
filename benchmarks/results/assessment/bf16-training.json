@@ -1,0 +1,449 @@
+{
+  "status": "Diagnostic only. Shared GPU and CPU, no speedup conclusion.",
+  "hardware": "NVIDIA H100 80GB HBM3",
+  "python": "3.12.3",
+  "features": "cloud_mnist-activations_batch_128_x_64.npy",
+  "loss": "H1 total persistence over BF16 inputs, forward and backward, F2",
+  "protocol": "1 warmup, synchronized steps. Initial placement, compilation and JIT calibration excluded. One thread per giotto-ph call.",
+  "baseline": "direct uses batched direct torch.cdist. Default cdist may use matrix products under TORCH_ALLOW_TF32_CUBLAS_OVERRIDE=1.",
+  "before": "Working tree based on 1eedd2f with the earlier BF16 changes, before the missing-edge and MST fixes.",
+  "reference": {
+    "gudhi": "3.13.0",
+    "features_sha256": "70470bd38defbdbf7f2f6da4039f8d880617d0d7198b6561bb649a09022c7f3b",
+    "shape": [
+      128,
+      64,
+      200
+    ],
+    "total": 894.1903759201548,
+    "pairs": 1721,
+    "clouds_with_ties": 0,
+    "errors": {
+      "train-before-jax-jit": {
+        "max_cloud_loss_error": 4.571076830828247e-06,
+        "max_grad_error": 0.0009765625,
+        "relative_grad_l2": 2.546970972616691e-05
+      },
+      "train-before-jax": {
+        "max_cloud_loss_error": 4.571076830828247e-06,
+        "max_grad_error": 0.0009765625,
+        "relative_grad_l2": 2.5409297450096346e-05
+      },
+      "train-before-torch": {
+        "max_cloud_loss_error": 3.606190819738231e-06,
+        "max_grad_error": 0.0009765625,
+        "relative_grad_l2": 1.8441922293277457e-05
+      },
+      "train-direct-giotto-ph": {
+        "max_cloud_loss_error": 3.800093953287842e-06,
+        "max_grad_error": 0.00048828125,
+        "relative_grad_l2": 1.08119338619872e-05
+      },
+      "train-direct-torch-topological": {
+        "max_cloud_loss_error": 2.8458592034041885e-06,
+        "max_grad_error": 0.00048828125,
+        "relative_grad_l2": 1.08119338619872e-05
+      },
+      "train-giotto-ph": {
+        "max_cloud_loss_error": 0.03337161993741944,
+        "max_grad_error": 0.494140625,
+        "relative_grad_l2": 0.14616721868515015
+      },
+      "train-jax-jit": {
+        "max_cloud_loss_error": 4.571076830828247e-06,
+        "max_grad_error": 0.0009765625,
+        "relative_grad_l2": 2.5409297450096346e-05
+      },
+      "train-jax": {
+        "max_cloud_loss_error": 4.571076830828247e-06,
+        "max_grad_error": 0.0009765625,
+        "relative_grad_l2": 2.546970972616691e-05
+      },
+      "train-torch-topological": {
+        "max_cloud_loss_error": 0.03336112951993897,
+        "max_grad_error": 0.494140625,
+        "relative_grad_l2": 0.14616739749908447
+      },
+      "train-torch": {
+        "max_cloud_loss_error": 3.606190819738231e-06,
+        "max_grad_error": 0.0009765625,
+        "relative_grad_l2": 1.8441922293277457e-05
+      }
+    }
+  },
+  "timings": {
+    "train-before-jax-jit": {
+      "jax": "0.12.2",
+      "device": "cuda:0",
+      "temporary_bytes": 50877824,
+      "direct": false,
+      "route": "jax-jit",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1903686523438,
+      "gradient_norm": 69.62646484375,
+      "median_ms": 2.1847914904356003,
+      "samples_ms": [
+        2.334853634238243,
+        2.258220687508583,
+        2.1847914904356003,
+        2.169748768210411,
+        2.1207667887210846
+      ]
+    },
+    "train-before-jax": {
+      "jax": "0.12.2",
+      "device": "cuda:0",
+      "direct": false,
+      "route": "jax",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1903686523438,
+      "gradient_norm": 69.62646484375,
+      "median_ms": 72.49110750854015,
+      "samples_ms": [
+        77.90784537792206,
+        25.543367490172386,
+        72.49110750854015,
+        24.555880576372147,
+        75.9645514190197
+      ]
+    },
+    "train-before-torch": {
+      "torch": "2.16.0+cu132",
+      "device": "cuda:0",
+      "direct": false,
+      "route": "torch",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1903686523438,
+      "gradient_norm": 69.62646484375,
+      "median_ms": 27.008412405848503,
+      "samples_ms": [
+        27.008412405848503,
+        78.74742895364761,
+        25.610173121094704,
+        83.20221677422523,
+        24.221602827310562
+      ]
+    },
+    "train-direct-giotto-ph": {
+      "torch": "2.16.0+cu132",
+      "device": "cuda:0",
+      "gph": "0.2.4",
+      "direct": true,
+      "route": "giotto-ph",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1904296875,
+      "gradient_norm": 69.62645721435547,
+      "median_ms": 233.01374353468418,
+      "samples_ms": [
+        233.01374353468418,
+        214.30398151278496,
+        273.0864714831114,
+        214.86799977719784,
+        269.9533849954605
+      ]
+    },
+    "train-direct-torch-topological": {
+      "torch": "2.16.0+cu132",
+      "device": "cuda:0",
+      "baseline": "0.1.9",
+      "gph": "0.2.4",
+      "direct": true,
+      "route": "torch-topological",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1904296875,
+      "gradient_norm": 69.62645721435547,
+      "median_ms": 1334.2540096491575,
+      "samples_ms": [
+        902.4223368614912,
+        990.7576907426119,
+        1396.0598092526197,
+        1334.2540096491575,
+        1449.594272300601
+      ]
+    },
+    "train-giotto-ph": {
+      "torch": "2.16.0+cu132",
+      "device": "cuda:0",
+      "gph": "0.2.4",
+      "route": "giotto-ph",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1878662109375,
+      "gradient_norm": 69.65316009521484,
+      "median_ms": 214.5347874611616,
+      "samples_ms": [
+        264.6615710109472,
+        208.6559720337391,
+        214.5347874611616,
+        219.28695403039455,
+        204.79177311062813
+      ],
+      "direct": false
+    },
+    "train-jax-jit": {
+      "jax": "0.12.2",
+      "device": "cuda:0",
+      "temporary_bytes": 50878080,
+      "route": "jax-jit",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1903686523438,
+      "gradient_norm": 69.62646484375,
+      "median_ms": 31.630948185920715,
+      "samples_ms": [
+        2.315761521458626,
+        61.23031675815582,
+        31.630948185920715,
+        5.062015727162361,
+        57.03115463256836
+      ],
+      "direct": false
+    },
+    "train-jax": {
+      "jax": "0.12.2",
+      "device": "cuda:0",
+      "route": "jax",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1903686523438,
+      "gradient_norm": 69.62646484375,
+      "median_ms": 94.93142738938332,
+      "samples_ms": [
+        95.42219899594784,
+        84.0234998613596,
+        94.93142738938332,
+        96.45107761025429,
+        38.42545486986637
+      ],
+      "direct": false
+    },
+    "train-torch-topological": {
+      "torch": "2.16.0+cu132",
+      "device": "cuda:0",
+      "baseline": "0.1.9",
+      "gph": "0.2.4",
+      "route": "torch-topological",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1876831054688,
+      "gradient_norm": 69.65312194824219,
+      "median_ms": 1902.7263969182968,
+      "samples_ms": [
+        1902.7263969182968,
+        1921.809246763587,
+        1589.6744765341282,
+        1986.1947130411863,
+        1413.4986568242311
+      ],
+      "direct": false
+    },
+    "train-torch": {
+      "torch": "2.16.0+cu132",
+      "device": "cuda:0",
+      "route": "torch",
+      "shape": [
+        128,
+        64,
+        200
+      ],
+      "dim": 1,
+      "runs": 5,
+      "threads": 1,
+      "total": 894.1903686523438,
+      "gradient_norm": 69.62646484375,
+      "median_ms": 99.14538636803627,
+      "samples_ms": [
+        99.14538636803627,
+        88.63496780395508,
+        91.5338359773159,
+        99.93572533130646,
+        106.83423466980457
+      ],
+      "direct": false
+    }
+  },
+  "interleaved_jax_jit": {
+    "protocol": "Alternate order across 40 pairs after 4 warmup pairs. Separate compiled functions on identical data and calibrated bounds. One gradient repeat per build after timing.",
+    "before": {
+      "median_ms": 12.50393409281969,
+      "samples_ms": [
+        12.69926130771637,
+        12.63694278895855,
+        12.484867125749588,
+        48.24177734553814,
+        12.419713661074638,
+        11.203423142433167,
+        3.69308702647686,
+        9.749548509716988,
+        12.654878199100494,
+        3.914766013622284,
+        2.1671559661626816,
+        12.573514133691788,
+        12.606192380189896,
+        55.417729541659355,
+        4.1879769414663315,
+        12.740770354866982,
+        4.254430532455444,
+        4.251463338732719,
+        9.870942682027817,
+        12.5725157558918,
+        8.579034358263016,
+        61.527252197265625,
+        12.465963140130043,
+        12.572932988405228,
+        64.56329300999641,
+        5.219804123044014,
+        11.814305558800697,
+        13.194341212511063,
+        10.64615324139595,
+        54.012831300497055,
+        12.542078271508217,
+        7.94486328959465,
+        58.846475556492805,
+        9.611928835511208,
+        8.600529283285141,
+        12.601109221577644,
+        12.631908059120178,
+        12.523001059889793,
+        12.68121600151062,
+        2.742104232311249
+      ],
+      "temporary_bytes": 50877824
+    },
+    "after": {
+      "median_ms": 12.518592178821564,
+      "samples_ms": [
+        58.54787118732929,
+        12.533651664853096,
+        8.92128050327301,
+        2.952907234430313,
+        12.60812021791935,
+        12.494750320911407,
+        45.0023990124464,
+        2.0954515784978867,
+        12.668723240494728,
+        12.572696432471275,
+        47.072652727365494,
+        3.77466157078743,
+        12.691110372543335,
+        4.826683551073074,
+        10.531555861234665,
+        13.277627527713776,
+        50.69012567400932,
+        12.482959777116776,
+        12.654181569814682,
+        59.72286872565746,
+        4.860116168856621,
+        12.452946975827217,
+        8.136168122291565,
+        2.6032794266939163,
+        14.675678685307503,
+        9.386876598000526,
+        10.72029024362564,
+        54.899852722883224,
+        3.2353010028600693,
+        12.503104284405708,
+        12.558439746499062,
+        7.4586160480976105,
+        12.503532692790031,
+        12.66155019402504,
+        56.57867714762688,
+        12.587003409862518,
+        3.7333685904741287,
+        60.35260856151581,
+        12.567754834890366,
+        6.631495431065559
+      ],
+      "temporary_bytes": 50878080
+    },
+    "across_versions": {
+      "values": {
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "grad": {
+        "max_abs": 0.0001220703125,
+        "changed": 1
+      }
+    },
+    "repeat_before": {
+      "values": {
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "grad": {
+        "max_abs": 0.0001220703125,
+        "changed": 1
+      }
+    },
+    "repeat_after": {
+      "values": {
+        "max_abs": 0.0,
+        "changed": 0
+      },
+      "grad": {
+        "max_abs": 0.0,
+        "changed": 0
+      }
+    }
+  }
+}

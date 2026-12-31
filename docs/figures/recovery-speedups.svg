@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="602" viewBox="0 0 1080 602" font-family="DejaVu Sans,Arial,sans-serif" role="img">
+<title>Parallel overflow recovery</title><desc>Speedup over serial GPU recovery as more groups exceed the fast solver’s capacity</desc>
+<rect x="0" y="0" width="1080" height="602" rx="16" fill="#0d192d"/>
+<text x="30" y="43" fill="#f1f5ff" font-size="28" font-weight="700" text-anchor="start">Parallel overflow recovery</text>
+<text x="30" y="76" fill="#b2c3dd" font-size="18" font-weight="400" text-anchor="start">Speedup over serial GPU recovery as more groups exceed the fast solver’s capacity</text>
+<rect x="718" y="29" width="14" height="14" rx="3" fill="#59e1c1"/>
+<text x="740" y="42" fill="#f1f5ff" font-size="16" font-weight="400" text-anchor="start">PyTorch · CUDA Graph</text>
+<rect x="943" y="29" width="14" height="14" rx="3" fill="#aaa3ff"/>
+<text x="965" y="42" fill="#f1f5ff" font-size="16" font-weight="400" text-anchor="start">JAX · JIT</text>
+<text x="30" y="160" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H1   1 of 16</text>
+<text x="30" y="230" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H1   4 of 16</text>
+<text x="30" y="300" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H1   16 of 16</text>
+<text x="30" y="370" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H2   1 of 16</text>
+<rect x="26" y="329" width="1020" height="1" rx="0" fill="#304360"/>
+<text x="30" y="440" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H2   4 of 16</text>
+<text x="30" y="510" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H2   16 of 16</text>
+<text x="186" y="111" fill="#f1f5ff" font-size="17" font-weight="700" text-anchor="start">Stress groups per batch</text>
+<rect x="186" y="122" width="1" height="414" rx="0" fill="#304360"/>
+<text x="186" y="560" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">0×</text>
+<rect x="381.5" y="122" width="1" height="414" rx="0" fill="#304360"/>
+<text x="381.5" y="560" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">5×</text>
+<rect x="577" y="122" width="1" height="414" rx="0" fill="#304360"/>
+<text x="577" y="560" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">10×</text>
+<rect x="772.5" y="122" width="1" height="414" rx="0" fill="#304360"/>
+<text x="772.5" y="560" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">15×</text>
+<rect x="968" y="122" width="1" height="414" rx="0" fill="#304360"/>
+<text x="968" y="560" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">20×</text>
+<rect x="186" y="134" width="66.5415" height="16" rx="3" fill="#59e1c1"/>
+<text x="260.542" y="148" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">1.7×</text>
+<rect x="186" y="157" width="45.6956" height="16" rx="3" fill="#aaa3ff"/>
+<text x="239.696" y="171" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">1.2×</text>
+<rect x="186" y="204" width="137.122" height="16" rx="3" fill="#59e1c1"/>
+<text x="331.122" y="218" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">3.5×</text>
+<rect x="186" y="227" width="140.749" height="16" rx="3" fill="#aaa3ff"/>
+<text x="334.749" y="241" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">3.6×</text>
+<rect x="186" y="274" width="533.076" height="16" rx="3" fill="#59e1c1"/>
+<text x="727.076" y="288" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">13.6×</text>
+<rect x="186" y="297" width="721.78" height="16" rx="3" fill="#aaa3ff"/>
+<text x="915.78" y="311" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">18.5×</text>
+<rect x="186" y="344" width="60.5345" height="16" rx="3" fill="#59e1c1"/>
+<text x="254.535" y="358" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">1.5×</text>
+<rect x="186" y="367" width="60.9242" height="16" rx="3" fill="#aaa3ff"/>
+<text x="254.924" y="381" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">1.6×</text>
+<rect x="186" y="414" width="135.025" height="16" rx="3" fill="#59e1c1"/>
+<text x="329.025" y="428" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">3.5×</text>
+<rect x="186" y="437" width="137.641" height="16" rx="3" fill="#aaa3ff"/>
+<text x="331.641" y="451" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">3.5×</text>
+<rect x="186" y="484" width="492.594" height="16" rx="3" fill="#59e1c1"/>
+<text x="686.594" y="498" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">12.6×</text>
+<rect x="186" y="507" width="502.185" height="16" rx="3" fill="#aaa3ff"/>
+<text x="696.185" y="521" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">12.8×</text>
+<text x="30" y="589" fill="#b2c3dd" font-size="15" font-weight="400" text-anchor="start">Shared NVIDIA H100   /   20 batches per case   /   BF16 loss and gradient   /   Two retries per stressed group</text>
+</svg>

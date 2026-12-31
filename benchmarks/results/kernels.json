@@ -1,0 +1,9274 @@
+{
+ "batch/gauss16/H0/256x128/flash-ph": {
+  "at": [
+   1795542777,
+   1795542794
+  ],
+  "bars": 32512,
+  "ms": 921.8725226819515,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/gph": {
+  "at": [
+   1795545487,
+   1795545494
+  ],
+  "bars": 32512,
+  "ms": 402.03772112727165,
+  "others cpus": 0.51,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/gph-step": {
+  "bars": 32512,
+  "ms": 298.00013825297356,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/jax": {
+  "at": [
+   1795537354,
+   1795537373
+  ],
+  "bars": 32512,
+  "ms": 1.008249819278717,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/jax-jit-step": {
+  "at": [
+   1795538333,
+   1795538335
+  ],
+  "bars": 32512,
+  "ms": 1.2092292308807373,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/jax-step": {
+  "at": [
+   1795537924,
+   1795537926
+  ],
+  "bars": 32512,
+  "ms": 14.842577278614044,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/ripser": {
+  "bars": 32512,
+  "ms": 643.9764462411404,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/ripser-pool": {
+  "bars": 32512,
+  "ms": 85.01205965876579,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 32512,
+  "ms": 4.889391362667084,
+  "peak_mb": 514.0,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/torch-step": {
+  "at": [
+   1795537274,
+   1795537275
+  ],
+  "bars": 32512,
+  "ms": 5.788315087556839,
+  "peak_mb": 516.0,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x128/tt-step": {
+  "bars": 32512,
+  "ms": 466.6414372622967,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/flash-ph": {
+  "at": [
+   1795542793,
+   1795542811
+  ],
+  "bars": 65280,
+  "ms": 979.7171652317047,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/gph": {
+  "at": [
+   1795545493,
+   1795545501
+  ],
+  "bars": 65280,
+  "ms": 776.3729989528656,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/gph-step": {
+  "bars": 65280,
+  "ms": 616.7635805904865,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/jax": {
+  "at": [
+   1795537372,
+   1795537376
+  ],
+  "bars": 65280,
+  "ms": 1.7378181219100952,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/jax-jit-step": {
+  "at": [
+   1795538334,
+   1795538336
+  ],
+  "bars": 65280,
+  "ms": 2.041693776845932,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/jax-step": {
+  "at": [
+   1795537925,
+   1795537927
+  ],
+  "bars": 65280,
+  "ms": 11.43857091665268,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/ripser": {
+  "bars": 65280,
+  "ms": 2633.3141326904297,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/ripser-pool": {
+  "bars": 65280,
+  "ms": 353.6517359316349,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 65280,
+  "ms": 8.620340377092361,
+  "peak_mb": 1060.0,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/torch-step": {
+  "at": [
+   1795537274,
+   1795537275
+  ],
+  "bars": 65280,
+  "ms": 9.562719613313675,
+  "peak_mb": 1064.0,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x256/tt-step": {
+  "bars": 65280,
+  "ms": 757.4800737202168,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/flash-ph": {
+  "at": [
+   1795542746,
+   1795542763
+  ],
+  "bars": 7936,
+  "ms": 710.2620787918568,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/gph": {
+  "at": [
+   1795545477,
+   1795545483
+  ],
+  "bars": 7936,
+  "ms": 242.55415797233582,
+  "others cpus": 0.44,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/gph-step": {
+  "bars": 7936,
+  "ms": 166.79299995303154,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/jax": {
+  "at": [
+   1795537346,
+   1795537353
+  ],
+  "bars": 7936,
+  "ms": 0.7481798529624939,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/jax-jit-step": {
+  "at": [
+   1795538331,
+   1795538333
+  ],
+  "bars": 7936,
+  "ms": 0.6816424429416656,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/jax-step": {
+  "at": [
+   1795537921,
+   1795537924
+  ],
+  "bars": 7936,
+  "ms": 8.045345544815063,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/ripser": {
+  "bars": 7936,
+  "ms": 93.343585729599,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/ripser++": {
+  "at": [
+   1795544731,
+   1795544733
+  ],
+  "others cpus": 0.04,
+  "status": "unsupported: ripserplusplus crashes with --dim 0 (core dump, 200 points)"
+ },
+ "batch/gauss16/H0/256x32/ripser-pool": {
+  "bars": 7936,
+  "ms": 13.845108449459076,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/torch": {
+  "at": [
+   1795537187,
+   1795537189
+  ],
+  "bars": 7936,
+  "ms": 1.3610310852527618,
+  "peak_mb": 39.2109375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/torch-step": {
+  "at": [
+   1795537273,
+   1795537274
+  ],
+  "bars": 7936,
+  "ms": 2.308230847120285,
+  "peak_mb": 39.7109375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x32/tt-step": {
+  "bars": 7936,
+  "ms": 310.87400391697884,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/flash-ph": {
+  "at": [
+   1795542762,
+   1795542778
+  ],
+  "bars": 16128,
+  "ms": 777.9599875211716,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/gph": {
+  "at": [
+   1795545482,
+   1795545488
+  ],
+  "bars": 16128,
+  "ms": 296.8473695218563,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/gph-step": {
+  "bars": 16128,
+  "ms": 211.2209051847458,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/jax": {
+  "at": [
+   1795537352,
+   1795537355
+  ],
+  "bars": 16128,
+  "ms": 0.8624754846096039,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/jax-jit-step": {
+  "at": [
+   1795538332,
+   1795538334
+  ],
+  "bars": 16128,
+  "ms": 0.8696913719177246,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/jax-step": {
+  "at": [
+   1795537923,
+   1795537925
+  ],
+  "bars": 16128,
+  "ms": 13.108931481838226,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/ripser": {
+  "bars": 16128,
+  "ms": 191.20461121201515,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/ripser-pool": {
+  "bars": 16128,
+  "ms": 27.143262326717377,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 16128,
+  "ms": 2.907034009695053,
+  "peak_mb": 284.06201171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/torch-step": {
+  "at": [
+   1795537274,
+   1795537275
+  ],
+  "bars": 16128,
+  "ms": 3.840181976556778,
+  "peak_mb": 285.06201171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H0/256x64/tt-step": {
+  "bars": 16128,
+  "ms": 353.34480181336403,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/flash-ph": {
+  "at": [
+   1795543001,
+   1795543026
+  ],
+  "bars": 30328,
+  "ms": 2211.394529789686,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/gph": {
+  "at": [
+   1795545562,
+   1795545571
+  ],
+  "bars": 30328,
+  "ms": 1267.8071074187756,
+  "others cpus": 0.39,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/gph-collapse": {
+  "bars": 30328,
+  "ms": 12562.821973115206,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/gph-step": {
+  "bars": 30339,
+  "ms": 1255.6187361478806,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/jax": {
+  "at": [
+   1795537394,
+   1795537402
+  ],
+  "bars": 30328,
+  "ms": 53.34233492612839,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/jax-jit-step": {
+  "at": [
+   1795538365,
+   1795538371
+  ],
+  "bars": 30328,
+  "ms": 52.575644105672836,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/jax-step": {
+  "at": [
+   1795537939,
+   1795537943
+  ],
+  "bars": 30328,
+  "ms": 61.60393729805946,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/ripser": {
+  "bars": 30328,
+  "ms": 2401.9901119172573,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/ripser++": {
+  "at": [
+   1795544750,
+   1795544762
+  ],
+  "bars": 30328,
+  "ms": 2338.357426226139,
+  "others cpus": 0.31,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/ripser-pool": {
+  "bars": 30328,
+  "ms": 329.5435905456543,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/torch": {
+  "at": [
+   1795537190,
+   1795537192
+  ],
+  "bars": 30328,
+  "ms": 32.891228795051575,
+  "peak_mb": 1747.74658203125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/torch-step": {
+  "at": [
+   1795537276,
+   1795537277
+  ],
+  "bars": 30328,
+  "ms": 33.7815023958683,
+  "peak_mb": 1749.8349609375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x128/tt-step": {
+  "bars": 30339,
+  "ms": 1418.0585630238056,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/flash-ph": {
+  "at": [
+   1795542941,
+   1795542961
+  ],
+  "bars": 1156,
+  "ms": 1142.0528180897236,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/gph": {
+  "at": [
+   1795545546,
+   1795545552
+  ],
+  "bars": 1156,
+  "ms": 250.05405768752098,
+  "others cpus": 0.46,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/gph-collapse": {
+  "bars": 1156,
+  "ms": 196.2534561753273,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/gph-step": {
+  "bars": 1156,
+  "ms": 211.2680934369564,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/jax": {
+  "at": [
+   1795537380,
+   1795537385
+  ],
+  "bars": 1156,
+  "ms": 2.491455525159836,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/jax-jit-step": {
+  "at": [
+   1795538350,
+   1795538355
+  ],
+  "bars": 1156,
+  "ms": 1.7265267670154572,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/jax-step": {
+  "at": [
+   1795537929,
+   1795537933
+  ],
+  "bars": 1156,
+  "ms": 10.617297142744064,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/ripser": {
+  "bars": 1156,
+  "ms": 108.59768837690353,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/ripser++": {
+  "at": [
+   1795544733,
+   1795544739
+  ],
+  "bars": 1156,
+  "ms": 718.0174328386784,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/ripser-pool": {
+  "bars": 1156,
+  "ms": 15.057984739542007,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/torch": {
+  "at": [
+   1795537190,
+   1795537191
+  ],
+  "bars": 1156,
+  "ms": 8.739352226257324,
+  "peak_mb": 39.08154296875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/torch-step": {
+  "at": [
+   1795537275,
+   1795537276
+  ],
+  "bars": 1156,
+  "ms": 9.67734307050705,
+  "peak_mb": 39.33154296875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x16/tt-step": {
+  "bars": 1156,
+  "ms": 326.39502361416817,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/flash-ph": {
+  "at": [
+   1795542960,
+   1795542981
+  ],
+  "bars": 3961,
+  "ms": 1324.6359378099442,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/gph": {
+  "at": [
+   1795545551,
+   1795545557
+  ],
+  "bars": 3961,
+  "ms": 370.33867090940475,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/gph-collapse": {
+  "bars": 3961,
+  "ms": 309.92424488067627,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/gph-step": {
+  "bars": 3961,
+  "ms": 258.1527829170227,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/jax": {
+  "at": [
+   1795537384,
+   1795537389
+  ],
+  "bars": 3961,
+  "ms": 3.0625201761722565,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/jax-jit-step": {
+  "at": [
+   1795538354,
+   1795538359
+  ],
+  "bars": 3961,
+  "ms": 2.176821231842041,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/jax-step": {
+  "at": [
+   1795537932,
+   1795537935
+  ],
+  "bars": 3961,
+  "ms": 11.237353086471558,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/ripser": {
+  "bars": 3961,
+  "ms": 159.6762016415596,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/ripser++": {
+  "at": [
+   1795544738,
+   1795544744
+  ],
+  "bars": 3961,
+  "ms": 858.7122373282909,
+  "others cpus": 0.36,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/ripser-pool": {
+  "bars": 3961,
+  "ms": 23.39167147874832,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/torch": {
+  "at": [
+   1795537190,
+   1795537191
+  ],
+  "bars": 3961,
+  "ms": 10.376416146755219,
+  "peak_mb": 60.99072265625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/torch-step": {
+  "at": [
+   1795537275,
+   1795537276
+  ],
+  "bars": 3961,
+  "ms": 11.303458362817764,
+  "peak_mb": 61.49072265625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x32/tt-step": {
+  "bars": 3963,
+  "ms": 442.9153800010681,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/flash-ph": {
+  "at": [
+   1795542981,
+   1795543002
+  ],
+  "bars": 11352,
+  "ms": 1485.5972342193127,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/gph": {
+  "at": [
+   1795545557,
+   1795545563
+  ],
+  "bars": 11352,
+  "ms": 482.2504036128521,
+  "others cpus": 0.53,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/gph-collapse": {
+  "bars": 11352,
+  "ms": 1256.9113820791245,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/gph-step": {
+  "bars": 11352,
+  "ms": 439.44303318858147,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/jax": {
+  "at": [
+   1795537388,
+   1795537395
+  ],
+  "bars": 11352,
+  "ms": 6.805870682001114,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/jax-jit-step": {
+  "at": [
+   1795538359,
+   1795538366
+  ],
+  "bars": 11352,
+  "ms": 6.078630685806274,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/jax-step": {
+  "at": [
+   1795537934,
+   1795537940
+  ],
+  "bars": 11352,
+  "ms": 14.98575508594513,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/ripser": {
+  "bars": 11352,
+  "ms": 526.4291279017925,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/ripser++": {
+  "at": [
+   1795544744,
+   1795544751
+  ],
+  "bars": 11352,
+  "ms": 1286.9965955615044,
+  "others cpus": 0.35,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/ripser-pool": {
+  "bars": 11352,
+  "ms": 69.60996985435486,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/torch": {
+  "at": [
+   1795537190,
+   1795537191
+  ],
+  "bars": 11352,
+  "ms": 13.847846537828445,
+  "peak_mb": 401.40966796875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/torch-step": {
+  "at": [
+   1795537275,
+   1795537276
+  ],
+  "bars": 11352,
+  "ms": 14.703996479511261,
+  "peak_mb": 402.40966796875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H1/256x64/tt-step": {
+  "bars": 11355,
+  "ms": 620.9017410874367,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/flash-ph": {
+  "at": [
+   1795543196,
+   1795543222
+  ],
+  "bars": 146,
+  "ms": 2534.92746129632,
+  "others cpus": 0.3,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/gph": {
+  "at": [
+   1795545622,
+   1795545628
+  ],
+  "bars": 146,
+  "ms": 293.8585951924324,
+  "others cpus": 0.53,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/gph-collapse": {
+  "bars": 146,
+  "ms": 211.68313547968864,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/gph-step": {
+  "bars": 146,
+  "ms": 232.49071091413498,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/jax": {
+  "at": [
+   1795537436,
+   1795537442
+  ],
+  "bars": 146,
+  "ms": 5.665570497512817,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/jax-jit-step": {
+  "at": [
+   1795538418,
+   1795538421
+  ],
+  "bars": 146,
+  "ms": 2.8504952788352966,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/jax-step": {
+  "at": [
+   1795537973,
+   1795537974
+  ],
+  "bars": 146,
+  "ms": 15.432029962539673,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/ripser": {
+  "bars": 146,
+  "ms": 142.02893897891045,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/ripser++": {
+  "at": [
+   1795544811,
+   1795544817
+  ],
+  "bars": 146,
+  "ms": 841.4420783519745,
+  "others cpus": 0.41,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/ripser-pool": {
+  "bars": 146,
+  "ms": 19.947029650211334,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/torch": {
+  "at": [
+   1795537197,
+   1795537198
+  ],
+  "bars": 146,
+  "ms": 9.906236082315445,
+  "peak_mb": 45.763671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/torch-step": {
+  "at": [
+   1795537277,
+   1795537278
+  ],
+  "bars": 146,
+  "ms": 10.91548427939415,
+  "peak_mb": 46.013671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x16/tt-step": {
+  "bars": 146,
+  "ms": 371.82560935616493,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/flash-ph": {
+  "at": [
+   1795543221,
+   1795543249
+  ],
+  "bars": 1041,
+  "ms": 2707.102246582508,
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/gph": {
+  "at": [
+   1795545627,
+   1795545634
+  ],
+  "bars": 1041,
+  "ms": 492.90863052010536,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/gph-collapse": {
+  "bars": 1041,
+  "ms": 403.2695069909096,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/gph-step": {
+  "bars": 1041,
+  "ms": 347.7345034480095,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/jax": {
+  "at": [
+   1795537441,
+   1795537447
+  ],
+  "bars": 1041,
+  "ms": 9.301897138357162,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/jax-jit-step": {
+  "at": [
+   1795538420,
+   1795538426
+  ],
+  "bars": 1041,
+  "ms": 5.955226719379425,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/jax-step": {
+  "at": [
+   1795537974,
+   1795537978
+  ],
+  "bars": 1041,
+  "ms": 18.908720463514328,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/ripser": {
+  "bars": 1041,
+  "ms": 538.5360047221184,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/ripser++": {
+  "at": [
+   1795544816,
+   1795544823
+  ],
+  "bars": 1041,
+  "ms": 993.2314828038216,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/ripser-pool": {
+  "bars": 1041,
+  "ms": 70.98683342337608,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/torch": {
+  "at": [
+   1795537197,
+   1795537198
+  ],
+  "bars": 1041,
+  "ms": 13.38208094239235,
+  "peak_mb": 253.54248046875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/torch-step": {
+  "at": [
+   1795537277,
+   1795537278
+  ],
+  "bars": 1041,
+  "ms": 14.397896826267242,
+  "peak_mb": 254.04248046875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x32/tt-step": {
+  "bars": 1040,
+  "ms": 560.9690546989441,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/flash-ph": {
+  "at": [
+   1795543248,
+   1795543279
+  ],
+  "bars": 2518,
+  "ms": 3215.342842042446,
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/gph": {
+  "at": [
+   1795545633,
+   1795545642
+  ],
+  "bars": 2518,
+  "ms": 1222.8605672717094,
+  "others cpus": 0.39,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/gph-collapse": {
+  "bars": 2518,
+  "ms": 781.4346365630627,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/gph-step": {
+  "bars": 2522,
+  "ms": 575.6822861731052,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/jax": {
+  "at": [
+   1795537446,
+   1795537459
+  ],
+  "bars": 2518,
+  "ms": 37.09671273827553,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/jax-jit-step": {
+  "at": [
+   1795538425,
+   1795538436
+  ],
+  "bars": 2518,
+  "ms": 33.02955999970436,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/jax-step": {
+  "at": [
+   1795537977,
+   1795537983
+  ],
+  "bars": 2518,
+  "ms": 47.365833073854446,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/ripser": {
+  "bars": 2518,
+  "ms": 1846.5699180960655,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/ripser++": {
+  "at": [
+   1795544822,
+   1795544830
+  ],
+  "bars": 2518,
+  "ms": 1369.1188022494316,
+  "others cpus": 0.38,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/ripser-pool": {
+  "bars": 2518,
+  "ms": 245.41367962956429,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/torch": {
+  "at": [
+   1795537197,
+   1795537198
+  ],
+  "bars": 2518,
+  "ms": 33.12336653470993,
+  "peak_mb": 1247.078125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/torch-step": {
+  "at": [
+   1795537277,
+   1795537279
+  ],
+  "bars": 2518,
+  "ms": 33.96949544548988,
+  "peak_mb": 1247.828125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x48/tt-step": {
+  "bars": 2522,
+  "ms": 762.5812664628029,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/flash-ph": {
+  "at": [
+   1795543278,
+   1795543312
+  ],
+  "bars": 4421,
+  "ms": 4291.895262897015,
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/gph": {
+  "at": [
+   1795545641,
+   1795545649
+  ],
+  "bars": 4421,
+  "ms": 902.8090946376324,
+  "others cpus": 0.43,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/gph-collapse": {
+  "bars": 4421,
+  "ms": 1497.9419521987438,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/gph-step": {
+  "bars": 4420,
+  "ms": 839.7871293127537,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/jax": {
+  "at": [
+   1795537458,
+   1795537467
+  ],
+  "bars": 4421,
+  "ms": 77.66536995768547,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/jax-jit-step": {
+  "at": [
+   1795538435,
+   1795538442
+  ],
+  "bars": 4421,
+  "ms": 73.10711592435837,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/jax-step": {
+  "at": [
+   1795537982,
+   1795537987
+  ],
+  "bars": 4421,
+  "ms": 89.00456130504608,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/ripser": {
+  "bars": 4421,
+  "ms": 4865.220125764608,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/ripser++": {
+  "at": [
+   1795544829,
+   1795544839
+  ],
+  "bars": 4421,
+  "ms": 1782.5121469795704,
+  "others cpus": 0.32,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/ripser-pool": {
+  "bars": 4421,
+  "ms": 649.1030268371105,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/torch": {
+  "at": [
+   1795537197,
+   1795537199
+  ],
+  "bars": 4421,
+  "ms": 46.005237847566605,
+  "peak_mb": 1264.7392578125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/torch-step": {
+  "at": [
+   1795537278,
+   1795537279
+  ],
+  "bars": 4421,
+  "ms": 46.9089038670063,
+  "peak_mb": 1265.7392578125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/gauss16/H2/256x64/tt-step": {
+  "bars": 4421,
+  "ms": 1019.8106504976749,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/flash-ph": {
+  "at": [
+   1795542842,
+   1795542860
+  ],
+  "bars": 32512,
+  "ms": 1066.3214921951294,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/gph": {
+  "at": [
+   1795545511,
+   1795545518
+  ],
+  "bars": 32512,
+  "ms": 400.8472077548504,
+  "others cpus": 0.49,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/gph-step": {
+  "bars": 32512,
+  "ms": 304.8742897808552,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/jax": {
+  "at": [
+   1795537376,
+   1795537378
+  ],
+  "bars": 32512,
+  "ms": 0.9837411344051361,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/jax-jit-step": {
+  "at": [
+   1795538337,
+   1795538338
+  ],
+  "bars": 32512,
+  "ms": 1.092512160539627,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/jax-step": {
+  "at": [
+   1795537927,
+   1795537928
+  ],
+  "bars": 32512,
+  "ms": 8.049637079238892,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/ripser": {
+  "bars": 32512,
+  "ms": 683.1233203411102,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/ripser-pool": {
+  "bars": 32512,
+  "ms": 88.4023867547512,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 32512,
+  "ms": 5.131416022777557,
+  "peak_mb": 96.375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/torch-step": {
+  "at": [
+   1795537274,
+   1795537275
+  ],
+  "bars": 32512,
+  "ms": 6.105292588472366,
+  "peak_mb": 96.75,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x128/tt-step": {
+  "bars": 32471,
+  "ms": 450.02831518650055,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/flash-ph": {
+  "at": [
+   1795542859,
+   1795542878
+  ],
+  "bars": 65280,
+  "ms": 1190.9449063241482,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/gph": {
+  "at": [
+   1795545517,
+   1795545524
+  ],
+  "bars": 65280,
+  "ms": 770.6116735935211,
+  "others cpus": 0.17,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/gph-step": {
+  "bars": 65280,
+  "ms": 652.7365744113922,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/jax": {
+  "at": [
+   1795537377,
+   1795537379
+  ],
+  "bars": 65280,
+  "ms": 1.6799159348011017,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/jax-jit-step": {
+  "at": [
+   1795538338,
+   1795538348
+  ],
+  "bars": 65280,
+  "ms": 1.8208399415016174,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/jax-step": {
+  "at": [
+   1795537928,
+   1795537929
+  ],
+  "bars": 65280,
+  "ms": 8.313335478305817,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/ripser": {
+  "bars": 65280,
+  "ms": 3043.0037640035152,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/ripser-pool": {
+  "bars": 65280,
+  "ms": 389.73092287778854,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 65280,
+  "ms": 6.805937737226486,
+  "peak_mb": 384.75,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/torch-step": {
+  "at": [
+   1795537274,
+   1795537275
+  ],
+  "bars": 65280,
+  "ms": 7.751487195491791,
+  "peak_mb": 385.5,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x256/tt-step": {
+  "bars": 65084,
+  "ms": 737.29208111763,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/flash-ph": {
+  "at": [
+   1795542810,
+   1795542826
+  ],
+  "bars": 7936,
+  "ms": 776.6628004610538,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/gph": {
+  "at": [
+   1795545500,
+   1795545506
+  ],
+  "bars": 7936,
+  "ms": 239.86699059605598,
+  "others cpus": 0.49,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/gph-step": {
+  "bars": 7936,
+  "ms": 169.83382403850555,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/jax": {
+  "at": [
+   1795537375,
+   1795537377
+  ],
+  "bars": 7936,
+  "ms": 0.7466301321983337,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/jax-jit-step": {
+  "at": [
+   1795538335,
+   1795538337
+  ],
+  "bars": 7936,
+  "ms": 0.6708055734634399,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/jax-step": {
+  "at": [
+   1795537926,
+   1795537928
+  ],
+  "bars": 7936,
+  "ms": 21.455414593219757,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/ripser": {
+  "bars": 7936,
+  "ms": 97.89807721972466,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/ripser++": {
+  "at": [
+   1795544732,
+   1795544733
+  ],
+  "others cpus": 0.01,
+  "status": "unsupported: ripserplusplus crashes with --dim 0 (core dump, 200 points)"
+ },
+ "batch/sphere/H0/256x32/ripser-pool": {
+  "bars": 7936,
+  "ms": 13.635754585266113,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 7936,
+  "ms": 1.3113096356391907,
+  "peak_mb": 38.8046875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/torch-step": {
+  "at": [
+   1795537274,
+   1795537275
+  ],
+  "bars": 7936,
+  "ms": 2.238847315311432,
+  "peak_mb": 38.8984375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x32/tt-step": {
+  "bars": 7936,
+  "ms": 326.10272243618965,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/flash-ph": {
+  "at": [
+   1795542826,
+   1795542843
+  ],
+  "bars": 16128,
+  "ms": 910.9422601759434,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/gph": {
+  "at": [
+   1795545505,
+   1795545511
+  ],
+  "bars": 16128,
+  "ms": 298.781082034111,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/gph-step": {
+  "bars": 16128,
+  "ms": 218.98706257343292,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/jax": {
+  "at": [
+   1795537376,
+   1795537377
+  ],
+  "bars": 16128,
+  "ms": 0.8513778448104858,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/jax-jit-step": {
+  "at": [
+   1795538336,
+   1795538338
+  ],
+  "bars": 16128,
+  "ms": 0.8624531328678131,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/jax-step": {
+  "at": [
+   1795537927,
+   1795537928
+  ],
+  "bars": 16128,
+  "ms": 10.23603230714798,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/ripser": {
+  "bars": 16128,
+  "ms": 204.60207760334015,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/ripser-pool": {
+  "bars": 16128,
+  "ms": 27.64342352747917,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 16128,
+  "ms": 2.8620660305023193,
+  "peak_mb": 283.18701171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/torch-step": {
+  "at": [
+   1795537274,
+   1795537275
+  ],
+  "bars": 16128,
+  "ms": 3.8312003016471863,
+  "peak_mb": 283.37451171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H0/256x64/tt-step": {
+  "bars": 16116,
+  "ms": 366.7341209948063,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/flash-ph": {
+  "at": [
+   1795543087,
+   1795543113
+  ],
+  "bars": 8827,
+  "ms": 2616.124413907528,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/gph": {
+  "at": [
+   1795545591,
+   1795545600
+  ],
+  "bars": 8827,
+  "ms": 1160.112302750349,
+  "others cpus": 0.39,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/gph-collapse": {
+  "bars": 8827,
+  "ms": 64320.59946656227,
+  "runs": 1,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/gph-step": {
+  "bars": 8827,
+  "ms": 1118.2697527110577,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/jax": {
+  "at": [
+   1795537415,
+   1795537421
+  ],
+  "bars": 8827,
+  "ms": 6.646890193223953,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/jax-jit-step": {
+  "at": [
+   1795538390,
+   1795538395
+  ],
+  "bars": 8827,
+  "ms": 5.782954394817352,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/jax-step": {
+  "at": [
+   1795537955,
+   1795537960
+  ],
+  "bars": 8827,
+  "ms": 15.012957155704498,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/ripser": {
+  "bars": 8827,
+  "ms": 2369.3359047174454,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/ripser++": {
+  "at": [
+   1795544778,
+   1795544788
+  ],
+  "bars": 8827,
+  "ms": 1894.396148622036,
+  "others cpus": 0.3,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/ripser-pool": {
+  "bars": 8827,
+  "ms": 301.023505628109,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/torch": {
+  "at": [
+   1795537196,
+   1795537197
+  ],
+  "bars": 8827,
+  "ms": 25.14532580971718,
+  "peak_mb": 764.9921875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/torch-step": {
+  "at": [
+   1795537276,
+   1795537277
+  ],
+  "bars": 8827,
+  "ms": 25.96874162554741,
+  "peak_mb": 765.3671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x128/tt-step": {
+  "bars": 8829,
+  "ms": 1284.6063189208508,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/flash-ph": {
+  "at": [
+   1795543025,
+   1795543046
+  ],
+  "bars": 812,
+  "ms": 1192.1946853399277,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/gph": {
+  "at": [
+   1795545571,
+   1795545577
+  ],
+  "bars": 812,
+  "ms": 248.72402846813202,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/gph-collapse": {
+  "bars": 812,
+  "ms": 245.90440839529037,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/gph-step": {
+  "bars": 812,
+  "ms": 217.98650547862053,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/jax": {
+  "at": [
+   1795537401,
+   1795537405
+  ],
+  "bars": 812,
+  "ms": 2.6720501482486725,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/jax-jit-step": {
+  "at": [
+   1795538370,
+   1795538376
+  ],
+  "bars": 812,
+  "ms": 1.7607733607292175,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/jax-step": {
+  "at": [
+   1795537942,
+   1795537946
+  ],
+  "bars": 812,
+  "ms": 10.88324561715126,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/ripser": {
+  "bars": 812,
+  "ms": 85.80119162797928,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/ripser++": {
+  "at": [
+   1795544761,
+   1795544767
+  ],
+  "bars": 812,
+  "ms": 713.6185057461262,
+  "others cpus": 0.14,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/ripser-pool": {
+  "bars": 812,
+  "ms": 14.19445127248764,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/torch": {
+  "at": [
+   1795537195,
+   1795537197
+  ],
+  "bars": 812,
+  "ms": 8.761756122112274,
+  "peak_mb": 38.4453125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/torch-step": {
+  "at": [
+   1795537276,
+   1795537277
+  ],
+  "bars": 812,
+  "ms": 9.67320054769516,
+  "peak_mb": 38.4921875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x16/tt-step": {
+  "bars": 812,
+  "ms": 342.0136235654354,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/flash-ph": {
+  "at": [
+   1795543045,
+   1795543066
+  ],
+  "bars": 1892,
+  "ms": 1356.4799167215824,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/gph": {
+  "at": [
+   1795545576,
+   1795545582
+  ],
+  "bars": 1892,
+  "ms": 287.719190120697,
+  "others cpus": 0.54,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/gph-collapse": {
+  "bars": 1892,
+  "ms": 588.0470350384712,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/gph-step": {
+  "bars": 1892,
+  "ms": 263.6624500155449,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/jax": {
+  "at": [
+   1795537404,
+   1795537408
+  ],
+  "bars": 1892,
+  "ms": 2.886097878217697,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/jax-jit-step": {
+  "at": [
+   1795538375,
+   1795538381
+  ],
+  "bars": 1892,
+  "ms": 1.9865408539772034,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/jax-step": {
+  "at": [
+   1795537945,
+   1795537949
+  ],
+  "bars": 1892,
+  "ms": 11.340823024511337,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/ripser": {
+  "bars": 1892,
+  "ms": 169.41338032484055,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/ripser++": {
+  "at": [
+   1795544766,
+   1795544772
+  ],
+  "bars": 1892,
+  "ms": 868.0113293230534,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/ripser-pool": {
+  "bars": 1892,
+  "ms": 27.9490165412426,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/torch": {
+  "at": [
+   1795537196,
+   1795537197
+  ],
+  "bars": 1892,
+  "ms": 9.02070477604866,
+  "peak_mb": 62.72607421875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/torch-step": {
+  "at": [
+   1795537276,
+   1795537277
+  ],
+  "bars": 1892,
+  "ms": 10.021153837442398,
+  "peak_mb": 62.81982421875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x32/tt-step": {
+  "bars": 1889,
+  "ms": 451.7392888665199,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/flash-ph": {
+  "at": [
+   1795543065,
+   1795543087
+  ],
+  "bars": 4201,
+  "ms": 1559.559814631939,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/gph": {
+  "at": [
+   1795545581,
+   1795545588
+  ],
+  "bars": 4201,
+  "ms": 472.13757038116455,
+  "others cpus": 0.18,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/gph-collapse": {
+  "bars": 4201,
+  "ms": 5248.800616711378,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/gph-step": {
+  "bars": 4201,
+  "ms": 426.2242615222931,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/jax": {
+  "at": [
+   1795537407,
+   1795537416
+  ],
+  "bars": 4201,
+  "ms": 3.425382077693939,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/jax-jit-step": {
+  "at": [
+   1795538380,
+   1795538390
+  ],
+  "bars": 4201,
+  "ms": 2.5343187153339386,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/jax-step": {
+  "at": [
+   1795537948,
+   1795537956
+  ],
+  "bars": 4201,
+  "ms": 11.822160333395004,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/ripser": {
+  "bars": 4201,
+  "ms": 553.8472570478916,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/ripser++": {
+  "at": [
+   1795544771,
+   1795544779
+  ],
+  "bars": 4201,
+  "ms": 1155.0934426486492,
+  "others cpus": 0.3,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/ripser-pool": {
+  "bars": 4201,
+  "ms": 73.63865152001381,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/torch": {
+  "at": [
+   1795537196,
+   1795537197
+  ],
+  "bars": 4201,
+  "ms": 13.252068310976028,
+  "peak_mb": 436.49365234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/torch-step": {
+  "at": [
+   1795537276,
+   1795537277
+  ],
+  "bars": 4201,
+  "ms": 14.173582196235657,
+  "peak_mb": 436.68115234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H1/256x64/tt-step": {
+  "bars": 4200,
+  "ms": 606.5441370010376,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/flash-ph": {
+  "at": [
+   1795543311,
+   1795543342
+  ],
+  "bars": 181,
+  "ms": 3458.846915513277,
+  "others cpus": 0.31,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/gph": {
+  "at": [
+   1795545649,
+   1795545655
+  ],
+  "bars": 181,
+  "ms": 301.4429360628128,
+  "others cpus": 0.19,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/gph-collapse": {
+  "bars": 181,
+  "ms": 247.29857221245766,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/gph-step": {
+  "bars": 181,
+  "ms": 262.79591396450996,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/jax": {
+  "at": [
+   1795537466,
+   1795537469
+  ],
+  "bars": 181,
+  "ms": 5.796633660793304,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/jax-jit-step": {
+  "at": [
+   1795538441,
+   1795538446
+  ],
+  "bars": 181,
+  "ms": 2.8427131474018097,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/jax-step": {
+  "at": [
+   1795537986,
+   1795537990
+  ],
+  "bars": 181,
+  "ms": 15.558641403913498,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/ripser": {
+  "bars": 181,
+  "ms": 133.63568112254143,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/ripser++": {
+  "at": [
+   1795544838,
+   1795544844
+  ],
+  "bars": 181,
+  "ms": 786.4306271076202,
+  "others cpus": 0.17,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/ripser-pool": {
+  "bars": 181,
+  "ms": 19.874416291713715,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/torch": {
+  "at": [
+   1795537198,
+   1795537199
+  ],
+  "bars": 181,
+  "ms": 9.383995085954666,
+  "peak_mb": 47.50341796875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/torch-step": {
+  "at": [
+   1795537278,
+   1795537279
+  ],
+  "bars": 181,
+  "ms": 10.282013565301895,
+  "peak_mb": 47.55029296875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x16/tt-step": {
+  "bars": 181,
+  "ms": 383.4770992398262,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/flash-ph": {
+  "at": [
+   1795543341,
+   1795543375
+  ],
+  "bars": 286,
+  "ms": 3180.2388355135918,
+  "others cpus": 0.37,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/gph": {
+  "at": [
+   1795545654,
+   1795545662
+  ],
+  "bars": 286,
+  "ms": 556.0178719460964,
+  "others cpus": 0.46,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/gph-collapse": {
+  "bars": 286,
+  "ms": 774.5195738971233,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/gph-step": {
+  "bars": 286,
+  "ms": 402.320995926857,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/jax": {
+  "at": [
+   1795537468,
+   1795537473
+  ],
+  "bars": 286,
+  "ms": 9.114466607570648,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/jax-jit-step": {
+  "at": [
+   1795538445,
+   1795538450
+  ],
+  "bars": 286,
+  "ms": 5.825605243444443,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/jax-step": {
+  "at": [
+   1795537989,
+   1795537992
+  ],
+  "bars": 286,
+  "ms": 18.936648964881897,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/ripser": {
+  "bars": 286,
+  "ms": 739.8835979402065,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/ripser++": {
+  "at": [
+   1795544843,
+   1795544850
+  ],
+  "bars": 286,
+  "ms": 1003.5021081566811,
+  "others cpus": 0.35,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/ripser-pool": {
+  "bars": 286,
+  "ms": 99.13850203156471,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/torch": {
+  "at": [
+   1795537198,
+   1795537199
+  ],
+  "bars": 286,
+  "ms": 13.149913400411606,
+  "peak_mb": 397.98828125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/torch-step": {
+  "at": [
+   1795537278,
+   1795537279
+  ],
+  "bars": 286,
+  "ms": 14.03246819972992,
+  "peak_mb": 398.08203125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x32/tt-step": {
+  "bars": 286,
+  "ms": 566.7080283164978,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/flash-ph": {
+  "at": [
+   1795543375,
+   1795543412
+  ],
+  "bars": 297,
+  "ms": 5028.339445590973,
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/gph": {
+  "at": [
+   1795545661,
+   1795545670
+  ],
+  "bars": 297,
+  "ms": 1208.6893394589424,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/gph-collapse": {
+  "bars": 297,
+  "ms": 2251.1334121227264,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/gph-step": {
+  "bars": 297,
+  "ms": 735.9393164515495,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/jax": {
+  "at": [
+   1795537472,
+   1795537480
+  ],
+  "bars": 297,
+  "ms": 32.245587557554245,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/jax-jit-step": {
+  "at": [
+   1795538449,
+   1795538458
+  ],
+  "bars": 297,
+  "ms": 25.428406894207,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/jax-step": {
+  "at": [
+   1795537991,
+   1795537998
+  ],
+  "bars": 297,
+  "ms": 42.28084906935692,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/ripser": {
+  "bars": 297,
+  "ms": 2722.573034465313,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/ripser++": {
+  "at": [
+   1795544849,
+   1795544858
+  ],
+  "bars": 297,
+  "ms": 1427.4005554616451,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/ripser-pool": {
+  "bars": 297,
+  "ms": 356.44229128956795,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/torch": {
+  "at": [
+   1795537198,
+   1795537199
+  ],
+  "bars": 297,
+  "ms": 31.116630882024765,
+  "peak_mb": 1565.87451171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/torch-step": {
+  "at": [
+   1795537278,
+   1795537279
+  ],
+  "bars": 297,
+  "ms": 31.96556866168976,
+  "peak_mb": 1566.01513671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x48/tt-step": {
+  "bars": 297,
+  "ms": 951.4616094529629,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/flash-ph": {
+  "at": [
+   1795543411,
+   1795543465
+  ],
+  "bars": 304,
+  "ms": 9264.107208698988,
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/gph": {
+  "at": [
+   1795545671,
+   1795545681
+  ],
+  "bars": 304,
+  "ms": 1451.536599546671,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/gph-collapse": {
+  "bars": 304,
+  "ms": 5658.549420535564,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/gph-step": {
+  "bars": 304,
+  "ms": 1435.3163950145245,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/jax": {
+  "at": [
+   1795537479,
+   1795537484
+  ],
+  "bars": 304,
+  "ms": 64.08055126667023,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/jax-jit-step": {
+  "at": [
+   1795538457,
+   1795538463
+  ],
+  "bars": 304,
+  "ms": 50.96142366528511,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/jax-step": {
+  "at": [
+   1795537997,
+   1795538000
+  ],
+  "bars": 304,
+  "ms": 73.6386626958847,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/ripser": {
+  "bars": 304,
+  "ms": 7367.28048324585,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/ripser++": {
+  "at": [
+   1795544857,
+   1795544868
+  ],
+  "bars": 304,
+  "ms": 2151.085466146469,
+  "others cpus": 0.29,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/ripser-pool": {
+  "bars": 304,
+  "ms": 976.3827286660671,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/torch": {
+  "at": [
+   1795537198,
+   1795537199
+  ],
+  "bars": 304,
+  "ms": 60.88895723223686,
+  "peak_mb": 1683.5556640625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/torch-step": {
+  "at": [
+   1795537278,
+   1795537280
+  ],
+  "bars": 304,
+  "ms": 61.84827536344528,
+  "peak_mb": 1683.7431640625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/sphere/H2/256x64/tt-step": {
+  "bars": 305,
+  "ms": 1611.7611266672611,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/flash-ph": {
+  "at": [
+   1795542908,
+   1795542925
+  ],
+  "bars": 32512,
+  "ms": 1030.0376899540424,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/gph": {
+  "at": [
+   1795545534,
+   1795545540
+  ],
+  "bars": 32512,
+  "ms": 390.71521908044815,
+  "others cpus": 0.48,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/gph-step": {
+  "bars": 30531,
+  "ms": 320.2812075614929,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/jax": {
+  "at": [
+   1795537378,
+   1795537380
+  ],
+  "bars": 32512,
+  "ms": 0.9201355278491974,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/jax-jit-step": {
+  "at": [
+   1795538349,
+   1795538350
+  ],
+  "bars": 32512,
+  "ms": 1.2123137712478638,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/jax-step": {
+  "at": [
+   1795537928,
+   1795537930
+  ],
+  "bars": 32512,
+  "ms": 8.10091570019722,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/ripser": {
+  "bars": 32512,
+  "ms": 589.3350318074226,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/ripser-pool": {
+  "bars": 32512,
+  "ms": 75.03864169120789,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 32512,
+  "ms": 5.104944109916687,
+  "peak_mb": 90.84912109375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/torch-step": {
+  "at": [
+   1795537275,
+   1795537276
+  ],
+  "bars": 32512,
+  "ms": 6.0922205448150635,
+  "peak_mb": 91.09912109375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x128/tt-step": {
+  "bars": 30531,
+  "ms": 481.1395928263664,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/flash-ph": {
+  "at": [
+   1795542924,
+   1795542942
+  ],
+  "bars": 65280,
+  "ms": 1124.793864786625,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/gph": {
+  "at": [
+   1795545539,
+   1795545547
+  ],
+  "bars": 65280,
+  "ms": 747.4911659955978,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/gph-step": {
+  "bars": 57438,
+  "ms": 625.384159386158,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/jax": {
+  "at": [
+   1795537379,
+   1795537380
+  ],
+  "bars": 65280,
+  "ms": 1.683749258518219,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/jax-jit-step": {
+  "at": [
+   1795538349,
+   1795538351
+  ],
+  "bars": 65280,
+  "ms": 1.9100569188594818,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/jax-step": {
+  "at": [
+   1795537929,
+   1795537930
+  ],
+  "bars": 65280,
+  "ms": 8.190657943487167,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/ripser": {
+  "bars": 65280,
+  "ms": 2593.806978315115,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/ripser-pool": {
+  "bars": 65280,
+  "ms": 326.4615274965763,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/torch": {
+  "at": [
+   1795537190,
+   1795537191
+  ],
+  "bars": 65280,
+  "ms": 6.726421415805817,
+  "peak_mb": 357.69384765625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/torch-step": {
+  "at": [
+   1795537275,
+   1795537276
+  ],
+  "bars": 65280,
+  "ms": 7.614515721797943,
+  "peak_mb": 358.19384765625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x256/tt-step": {
+  "bars": 57438,
+  "ms": 759.7236596047878,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/flash-ph": {
+  "at": [
+   1795542877,
+   1795542893
+  ],
+  "bars": 7936,
+  "ms": 776.9395373761654,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/gph": {
+  "at": [
+   1795545523,
+   1795545529
+  ],
+  "bars": 7936,
+  "ms": 241.1988340318203,
+  "others cpus": 0.56,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/gph-step": {
+  "bars": 7936,
+  "ms": 206.43988251686096,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/jax": {
+  "at": [
+   1795537378,
+   1795537379
+  ],
+  "bars": 7936,
+  "ms": 0.7586590945720673,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/jax-jit-step": {
+  "at": [
+   1795538347,
+   1795538349
+  ],
+  "bars": 7936,
+  "ms": 0.7639266550540924,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/jax-step": {
+  "at": [
+   1795537928,
+   1795537929
+  ],
+  "bars": 7936,
+  "ms": 7.982347160577774,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/ripser": {
+  "bars": 7936,
+  "ms": 93.56348589062691,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/ripser++": {
+  "at": [
+   1795544732,
+   1795544734
+  ],
+  "others cpus": 0.47,
+  "status": "unsupported: ripserplusplus crashes with --dim 0 (core dump, 200 points)"
+ },
+ "batch/square/H0/256x32/ripser-pool": {
+  "bars": 7936,
+  "ms": 13.273410499095917,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 7936,
+  "ms": 1.2915171682834625,
+  "peak_mb": 38.7734375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/torch-step": {
+  "at": [
+   1795537275,
+   1795537276
+  ],
+  "bars": 7936,
+  "ms": 2.2488608956336975,
+  "peak_mb": 38.8359375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x32/tt-step": {
+  "bars": 7808,
+  "ms": 359.5403842628002,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/flash-ph": {
+  "at": [
+   1795542892,
+   1795542909
+  ],
+  "bars": 16128,
+  "ms": 869.4417998194695,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/gph": {
+  "at": [
+   1795545528,
+   1795545535
+  ],
+  "bars": 16128,
+  "ms": 294.1748797893524,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/gph-step": {
+  "bars": 15609,
+  "ms": 246.00756913423538,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/jax": {
+  "at": [
+   1795537378,
+   1795537379
+  ],
+  "bars": 16128,
+  "ms": 0.8972138166427612,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/jax-jit-step": {
+  "at": [
+   1795538348,
+   1795538349
+  ],
+  "bars": 16128,
+  "ms": 1.0007582604885101,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/jax-step": {
+  "at": [
+   1795537928,
+   1795537929
+  ],
+  "bars": 16128,
+  "ms": 7.966790348291397,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/ripser": {
+  "bars": 16128,
+  "ms": 182.8099638223648,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/ripser-pool": {
+  "bars": 16128,
+  "ms": 29.89089861512184,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/torch": {
+  "at": [
+   1795537189,
+   1795537190
+  ],
+  "bars": 16128,
+  "ms": 2.875443547964096,
+  "peak_mb": 283.18701171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/torch-step": {
+  "at": [
+   1795537275,
+   1795537276
+  ],
+  "bars": 16128,
+  "ms": 3.814440220594406,
+  "peak_mb": 283.31201171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H0/256x64/tt-step": {
+  "bars": 15609,
+  "ms": 406.82416409254074,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/flash-ph": {
+  "at": [
+   1795543173,
+   1795543196
+  ],
+  "bars": 6695,
+  "ms": 2098.690338432789,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/gph": {
+  "at": [
+   1795545615,
+   1795545623
+  ],
+  "bars": 6695,
+  "ms": 872.326634824276,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/gph-collapse": {
+  "bars": 6695,
+  "ms": 2085.359238088131,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/gph-step": {
+  "bars": 6689,
+  "ms": 845.1647534966469,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/jax": {
+  "at": [
+   1795537433,
+   1795537437
+  ],
+  "bars": 6695,
+  "ms": 6.8457722663879395,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/jax-jit-step": {
+  "at": [
+   1795538413,
+   1795538418
+  ],
+  "bars": 6695,
+  "ms": 5.737718194723129,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/jax-step": {
+  "at": [
+   1795537970,
+   1795537973
+  ],
+  "bars": 6695,
+  "ms": 14.992665499448776,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/ripser": {
+  "bars": 6695,
+  "ms": 1653.5717472434044,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/ripser++": {
+  "at": [
+   1795544802,
+   1795544811
+  ],
+  "bars": 6695,
+  "ms": 1651.0764509439468,
+  "others cpus": 0.3,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/ripser-pool": {
+  "bars": 6695,
+  "ms": 210.08677035570145,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/torch": {
+  "at": [
+   1795537196,
+   1795537198
+  ],
+  "bars": 6695,
+  "ms": 22.82673865556717,
+  "peak_mb": 1093.8876953125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/torch-step": {
+  "at": [
+   1795537277,
+   1795537278
+  ],
+  "bars": 6695,
+  "ms": 23.642785847187042,
+  "peak_mb": 1094.1376953125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x128/tt-step": {
+  "bars": 6689,
+  "ms": 1043.9303778111935,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/flash-ph": {
+  "at": [
+   1795543112,
+   1795543132
+  ],
+  "bars": 405,
+  "ms": 1197.0543414354324,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/gph": {
+  "at": [
+   1795545599,
+   1795545605
+  ],
+  "bars": 405,
+  "ms": 243.28699335455894,
+  "others cpus": 0.5,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/gph-collapse": {
+  "bars": 405,
+  "ms": 192.43870303034782,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/gph-step": {
+  "bars": 405,
+  "ms": 246.00454419851303,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/jax": {
+  "at": [
+   1795537422,
+   1795537427
+  ],
+  "bars": 405,
+  "ms": 2.636779099702835,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/jax-jit-step": {
+  "at": [
+   1795538395,
+   1795538402
+  ],
+  "bars": 405,
+  "ms": 1.829627901315689,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/jax-step": {
+  "at": [
+   1795537959,
+   1795537963
+  ],
+  "bars": 405,
+  "ms": 10.925766080617905,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/ripser": {
+  "bars": 405,
+  "ms": 83.94172042608261,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/ripser++": {
+  "at": [
+   1795544787,
+   1795544792
+  ],
+  "bars": 405,
+  "ms": 702.3301720619202,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/ripser-pool": {
+  "bars": 405,
+  "ms": 11.177152395248413,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/torch": {
+  "at": [
+   1795537196,
+   1795537197
+  ],
+  "bars": 405,
+  "ms": 8.189711719751358,
+  "peak_mb": 38.021484375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/torch-step": {
+  "at": [
+   1795537276,
+   1795537277
+  ],
+  "bars": 405,
+  "ms": 9.110849350690842,
+  "peak_mb": 38.052734375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x16/tt-step": {
+  "bars": 405,
+  "ms": 361.45012080669403,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/flash-ph": {
+  "at": [
+   1795543131,
+   1795543152
+  ],
+  "bars": 1173,
+  "ms": 1382.0159137248993,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/gph": {
+  "at": [
+   1795545604,
+   1795545610
+  ],
+  "bars": 1173,
+  "ms": 272.86332100629807,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/gph-collapse": {
+  "bars": 1173,
+  "ms": 240.6884990632534,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/gph-step": {
+  "bars": 1173,
+  "ms": 274.5681628584862,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/jax": {
+  "at": [
+   1795537426,
+   1795537429
+  ],
+  "bars": 1173,
+  "ms": 2.901718020439148,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/jax-jit-step": {
+  "at": [
+   1795538401,
+   1795538406
+  ],
+  "bars": 1173,
+  "ms": 1.9048601388931274,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/jax-step": {
+  "at": [
+   1795537962,
+   1795537966
+  ],
+  "bars": 1173,
+  "ms": 11.214636266231537,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/ripser": {
+  "bars": 1173,
+  "ms": 141.284067183733,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/ripser++": {
+  "at": [
+   1795544791,
+   1795544797
+  ],
+  "bars": 1173,
+  "ms": 784.7867608070374,
+  "others cpus": 0.41,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/ripser-pool": {
+  "bars": 1173,
+  "ms": 22.77139201760292,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/torch": {
+  "at": [
+   1795537196,
+   1795537197
+  ],
+  "bars": 1173,
+  "ms": 8.675068616867065,
+  "peak_mb": 54.70263671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/torch-step": {
+  "at": [
+   1795537277,
+   1795537278
+  ],
+  "bars": 1173,
+  "ms": 9.549200534820557,
+  "peak_mb": 54.76513671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x32/tt-step": {
+  "bars": 1167,
+  "ms": 445.42891532182693,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/flash-ph": {
+  "at": [
+   1795543152,
+   1795543173
+  ],
+  "bars": 2907,
+  "ms": 1570.3548230230808,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/gph": {
+  "at": [
+   1795545609,
+   1795545616
+  ],
+  "bars": 2907,
+  "ms": 413.25096040964127,
+  "others cpus": 0.48,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/gph-collapse": {
+  "bars": 2907,
+  "ms": 530.7432413101196,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/gph-step": {
+  "bars": 2899,
+  "ms": 398.6649923026562,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/jax": {
+  "at": [
+   1795537428,
+   1795537434
+  ],
+  "bars": 2907,
+  "ms": 3.432575613260269,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/jax-jit-step": {
+  "at": [
+   1795538405,
+   1795538414
+  ],
+  "bars": 2907,
+  "ms": 2.4262256920337677,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/jax-step": {
+  "at": [
+   1795537965,
+   1795537971
+  ],
+  "bars": 2907,
+  "ms": 11.744040995836258,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/ripser": {
+  "bars": 2907,
+  "ms": 401.94349735975266,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/ripser++": {
+  "at": [
+   1795544796,
+   1795544803
+  ],
+  "bars": 2907,
+  "ms": 1011.8066668510437,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/ripser-pool": {
+  "bars": 2907,
+  "ms": 55.804233998060226,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/torch": {
+  "at": [
+   1795537196,
+   1795537197
+  ],
+  "bars": 2907,
+  "ms": 11.952146887779236,
+  "peak_mb": 379.17431640625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/torch-step": {
+  "at": [
+   1795537277,
+   1795537278
+  ],
+  "bars": 2907,
+  "ms": 12.920252978801727,
+  "peak_mb": 379.29931640625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H1/256x64/tt-step": {
+  "bars": 2899,
+  "ms": 586.7635905742645,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/flash-ph": {
+  "at": [
+   1795543464,
+   1795543491
+  ],
+  "bars": 3,
+  "ms": 2456.0155123472214,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/gph": {
+  "at": [
+   1795545680,
+   1795545686
+  ],
+  "bars": 3,
+  "ms": 282.56427124142647,
+  "others cpus": 0.6,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/gph-collapse": {
+  "bars": 3,
+  "ms": 187.62051314115524,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/gph-step": {
+  "bars": 3,
+  "ms": 244.1721111536026,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/jax": {
+  "at": [
+   1795537483,
+   1795537485
+  ],
+  "bars": 3,
+  "ms": 5.370635539293289,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/jax-jit-step": {
+  "at": [
+   1795538462,
+   1795538467
+  ],
+  "bars": 3,
+  "ms": 2.5882869958877563,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/jax-step": {
+  "at": [
+   1795537999,
+   1795538001
+  ],
+  "bars": 3,
+  "ms": 15.588458627462387,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/ripser": {
+  "bars": 3,
+  "ms": 112.38079890608788,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/ripser++": {
+  "at": [
+   1795544867,
+   1795544873
+  ],
+  "bars": 3,
+  "ms": 757.2646588087082,
+  "others cpus": 0.44,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/ripser-pool": {
+  "bars": 3,
+  "ms": 15.140704810619354,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/torch": {
+  "at": [
+   1795537198,
+   1795537199
+  ],
+  "bars": 3,
+  "ms": 8.401360362768173,
+  "peak_mb": 43.78369140625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/torch-step": {
+  "at": [
+   1795537279,
+   1795537280
+  ],
+  "bars": 3,
+  "ms": 9.302221238613129,
+  "peak_mb": 43.81494140625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x16/tt-step": {
+  "bars": 3,
+  "ms": 380.22690638899803,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/flash-ph": {
+  "at": [
+   1795543490,
+   1795543519
+  ],
+  "bars": 10,
+  "ms": 2791.4550863206387,
+  "others cpus": 0.32,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/gph": {
+  "at": [
+   1795545686,
+   1795545693
+  ],
+  "bars": 10,
+  "ms": 445.1039843261242,
+  "others cpus": 0.69,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/gph-collapse": {
+  "bars": 10,
+  "ms": 264.94353637099266,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/gph-step": {
+  "bars": 10,
+  "ms": 297.2293309867382,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/jax": {
+  "at": [
+   1795537484,
+   1795537487
+  ],
+  "bars": 10,
+  "ms": 8.100815117359161,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/jax-jit-step": {
+  "at": [
+   1795538466,
+   1795538469
+  ],
+  "bars": 10,
+  "ms": 4.999276250600815,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/jax-step": {
+  "at": [
+   1795538000,
+   1795538002
+  ],
+  "bars": 10,
+  "ms": 18.212318420410156,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/ripser": {
+  "bars": 10,
+  "ms": 444.6474462747574,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/ripser++": {
+  "at": [
+   1795544872,
+   1795544878
+  ],
+  "bars": 10,
+  "ms": 885.5160139501095,
+  "others cpus": 0.17,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/ripser-pool": {
+  "bars": 10,
+  "ms": 63.48351761698723,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/torch": {
+  "at": [
+   1795537198,
+   1795537199
+  ],
+  "bars": 10,
+  "ms": 10.142505168914795,
+  "peak_mb": 163.63232421875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/torch-step": {
+  "at": [
+   1795537279,
+   1795537280
+  ],
+  "bars": 10,
+  "ms": 11.040851473808289,
+  "peak_mb": 163.69482421875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x32/tt-step": {
+  "bars": 10,
+  "ms": 494.41177770495415,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/flash-ph": {
+  "at": [
+   1795543518,
+   1795543546
+  ],
+  "bars": 19,
+  "ms": 2806.8620078265667,
+  "others cpus": 0.49,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/gph": {
+  "at": [
+   1795545692,
+   1795545699
+  ],
+  "bars": 19,
+  "ms": 781.9827347993851,
+  "others cpus": 0.97,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/gph-collapse": {
+  "bars": 19,
+  "ms": 379.75089624524117,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/gph-step": {
+  "bars": 19,
+  "ms": 418.4039831161499,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/jax": {
+  "at": [
+   1795537486,
+   1795537493
+  ],
+  "bars": 19,
+  "ms": 25.52417293190956,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/jax-jit-step": {
+  "at": [
+   1795538468,
+   1795538477
+  ],
+  "bars": 19,
+  "ms": 19.40545067191124,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/jax-step": {
+  "at": [
+   1795538001,
+   1795538008
+  ],
+  "bars": 19,
+  "ms": 35.61878949403763,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/ripser": {
+  "bars": 19,
+  "ms": 1414.570339024067,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/ripser++": {
+  "at": [
+   1795544877,
+   1795544884
+  ],
+  "bars": 19,
+  "ms": 1117.244590073824,
+  "others cpus": 0.44,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/ripser-pool": {
+  "bars": 19,
+  "ms": 183.48241969943047,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/torch": {
+  "at": [
+   1795537198,
+   1795537199
+  ],
+  "bars": 19,
+  "ms": 18.028102815151215,
+  "peak_mb": 287.03759765625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/torch-step": {
+  "at": [
+   1795537279,
+   1795537280
+  ],
+  "bars": 19,
+  "ms": 18.817488104104996,
+  "peak_mb": 287.13134765625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x48/tt-step": {
+  "bars": 19,
+  "ms": 610.6428131461143,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/flash-ph": {
+  "at": [
+   1795543545,
+   1795543578
+  ],
+  "bars": 20,
+  "ms": 3022.7217599749565,
+  "others cpus": 0.29,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/gph": {
+  "at": [
+   1795545699,
+   1795545706
+  ],
+  "bars": 20,
+  "ms": 616.9216930866241,
+  "others cpus": 0.48,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/gph-collapse": {
+  "bars": 20,
+  "ms": 546.6770268976688,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/gph-step": {
+  "bars": 19,
+  "ms": 599.9809503555298,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/jax": {
+  "at": [
+   1795537495,
+   1795537499
+  ],
+  "bars": 20,
+  "ms": 52.84326896071434,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/jax-jit-step": {
+  "at": [
+   1795538476,
+   1795538482
+  ],
+  "bars": 20,
+  "ms": 41.60020500421524,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/jax-step": {
+  "at": [
+   1795538007,
+   1795538011
+  ],
+  "bars": 20,
+  "ms": 63.497144728899,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/ripser": {
+  "bars": 20,
+  "ms": 3544.7361283004284,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/ripser++": {
+  "at": [
+   1795544884,
+   1795544892
+  ],
+  "bars": 20,
+  "ms": 1354.0999963879585,
+  "others cpus": 0.19,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/ripser-pool": {
+  "bars": 20,
+  "ms": 466.27693623304367,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/torch": {
+  "at": [
+   1795537199,
+   1795537200
+  ],
+  "bars": 20,
+  "ms": 26.856407523155212,
+  "peak_mb": 616.94287109375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/torch-step": {
+  "at": [
+   1795537279,
+   1795537280
+  ],
+  "bars": 20,
+  "ms": 27.806568890810013,
+  "peak_mb": 617.06787109375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "batch/square/H2/256x64/tt-step": {
+  "bars": 19,
+  "ms": 823.5644102096558,
+  "runs": 3,
+  "status": "ok"
+ },
+ "environment/flash-ph": {
+  "gpu before the run (name, load, memory used)": "NVIDIA H100 80GB HBM3, 0 %, 0 MiB",
+  "threads of gph": 16,
+  "time": "2026-11-24 17:52",
+  "torch": "2.15.0+cu132"
+ },
+ "environment/gph-step": {
+  "gpu before the run (name, load, memory used)": "NVIDIA H100 80GB HBM3, 0 %, 0 MiB",
+  "threads of gph": 8,
+  "time": "2026-11-18 19:28",
+  "torch": "2.15.0+cu132"
+ },
+ "environment/jax": {
+  "gpu before the run (name, load, memory used)": "NVIDIA H100 80GB HBM3, 79 %, 1169 MiB",
+  "threads of gph": 16,
+  "time": "2026-11-24 16:22",
+  "torch": "2.15.0+cu132"
+ },
+ "environment/jax-jit-step": {
+  "gpu before the run (name, load, memory used)": "NVIDIA H100 80GB HBM3, 99 %, 71871 MiB",
+  "threads of gph": 16,
+  "time": "2026-11-24 16:38",
+  "torch": "2.15.0+cu132"
+ },
+ "environment/jax-step": {
+  "gpu before the run (name, load, memory used)": "NVIDIA H100 80GB HBM3, 20 %, 71859 MiB",
+  "threads of gph": 16,
+  "time": "2026-11-24 16:32",
+  "torch": "2.15.0+cu132"
+ },
+ "environment/ripser++": {
+  "gpu before the run (name, load, memory used)": "NVIDIA H100 80GB HBM3, 0 %, 0 MiB",
+  "threads of gph": 16,
+  "time": "2026-11-24 18:25",
+  "torch": "2.15.0+cu132"
+ },
+ "environment/torch": {
+  "gpu before the run (name, load, memory used)": "NVIDIA H100 80GB HBM3, 0 %, 0 MiB",
+  "threads of gph": 16,
+  "time": "2026-11-24 16:19",
+  "torch": "2.15.0+cu132"
+ },
+ "environment/torch-step": {
+  "gpu before the run (name, load, memory used)": "NVIDIA H100 80GB HBM3, 41 %, 1169 MiB",
+  "threads of gph": 16,
+  "time": "2026-11-24 16:21",
+  "torch": "2.15.0+cu132"
+ },
+ "environment/tt-step": {
+  "gpu before the run (name, load, memory used)": "NVIDIA H100 80GB HBM3, 0 %, 2335 MiB",
+  "threads of gph": 8,
+  "time": "2026-11-18 19:35",
+  "torch": "2.15.0+cu132"
+ },
+ "single/gauss16/H0/1x1024/flash-ph": {
+  "at": [
+   1795543577,
+   1795543590
+  ],
+  "bars": 1023,
+  "ms": 7.117766886949539,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x1024/gph": {
+  "at": [
+   1795545705,
+   1795545710
+  ],
+  "bars": 1023,
+  "ms": 43.739162385463715,
+  "others cpus": 0.17,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x1024/gph-step": {
+  "bars": 1023,
+  "ms": 28.07704359292984,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x1024/jax": {
+  "at": [
+   1795537498,
+   1795537501
+  ],
+  "bars": 1023,
+  "ms": 0.8622854948043823,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x1024/jax-jit-step": {
+  "at": [
+   1795538481,
+   1795538483
+  ],
+  "bars": 1023,
+  "ms": 0.8887983858585358,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x1024/jax-step": {
+  "at": [
+   1795538010,
+   1795538012
+  ],
+  "bars": 1023,
+  "ms": 8.119776844978333,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x1024/ripser": {
+  "bars": 1023,
+  "ms": 229.4350489974022,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x1024/ripser++": {
+  "at": [
+   1795544891,
+   1795544893
+  ],
+  "others cpus": 1.17,
+  "status": "unsupported: ripserplusplus crashes with --dim 0 (core dump, 200 points)"
+ },
+ "single/gauss16/H0/1x1024/torch": {
+  "at": [
+   1795537199,
+   1795537200
+  ],
+  "bars": 1023,
+  "ms": 3.7380121648311615,
+  "peak_mb": 128.0625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x1024/torch-step": {
+  "at": [
+   1795537279,
+   1795537280
+  ],
+  "bars": 1023,
+  "ms": 4.640284925699234,
+  "peak_mb": 128.125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x1024/tt-step": {
+  "bars": 1023,
+  "ms": 29.408324509859085,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/flash-ph": {
+  "at": [
+   1795543589,
+   1795543602
+  ],
+  "bars": 2047,
+  "ms": 17.219234257936478,
+  "others cpus": 0.3,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/gph": {
+  "at": [
+   1795545709,
+   1795545714
+  ],
+  "bars": 2047,
+  "ms": 159.77437421679497,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/gph-step": {
+  "bars": 2047,
+  "ms": 124.8122937977314,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/jax": {
+  "at": [
+   1795537500,
+   1795537503
+  ],
+  "bars": 2047,
+  "ms": 0.9510815143585205,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/jax-jit-step": {
+  "at": [
+   1795538482,
+   1795538484
+  ],
+  "bars": 2047,
+  "ms": 1.0346174240112305,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/jax-step": {
+  "at": [
+   1795538013,
+   1795538015
+  ],
+  "bars": 2047,
+  "ms": 8.155938237905502,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/ripser": {
+  "bars": 2047,
+  "ms": 1009.6924379467964,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/torch": {
+  "at": [
+   1795537199,
+   1795537200
+  ],
+  "bars": 2047,
+  "ms": 4.964821040630341,
+  "peak_mb": 512.125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/torch-step": {
+  "at": [
+   1795537280,
+   1795537281
+  ],
+  "bars": 2047,
+  "ms": 5.830574780702591,
+  "peak_mb": 512.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x2048/tt-step": {
+  "bars": 2047,
+  "ms": 117.46728047728539,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/flash-ph": {
+  "at": [
+   1795543601,
+   1795543616
+  ],
+  "bars": 4095,
+  "ms": 55.68226054310799,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/gph": {
+  "at": [
+   1795545713,
+   1795545720
+  ],
+  "bars": 4095,
+  "ms": 676.7786592245102,
+  "others cpus": 0.52,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/gph-step": {
+  "bars": 4095,
+  "ms": 541.9243313372135,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/jax": {
+  "at": [
+   1795537502,
+   1795537504
+  ],
+  "bars": 4095,
+  "ms": 2.1202601492404938,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/jax-jit-step": {
+  "at": [
+   1795538483,
+   1795538485
+  ],
+  "bars": 4095,
+  "ms": 2.0523667335510254,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/jax-step": {
+  "at": [
+   1795538014,
+   1795538016
+  ],
+  "bars": 4095,
+  "ms": 8.142977952957153,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/ripser": {
+  "bars": 4095,
+  "ms": 4642.827853560448,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/torch": {
+  "at": [
+   1795537199,
+   1795537200
+  ],
+  "bars": 4095,
+  "ms": 8.52644070982933,
+  "peak_mb": 1056.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/torch-step": {
+  "at": [
+   1795537280,
+   1795537281
+  ],
+  "bars": 4095,
+  "ms": 9.438041597604752,
+  "peak_mb": 1056.5,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x4096/tt-step": {
+  "bars": 4095,
+  "ms": 544.3628951907158,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/flash-ph": {
+  "at": [
+   1795543615,
+   1795543629
+  ],
+  "bars": 8191,
+  "ms": 191.24963507056236,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/gph": {
+  "at": [
+   1795545719,
+   1795545734
+  ],
+  "bars": 8191,
+  "ms": 3110.7479445636272,
+  "others cpus": 0.31,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/gph-step": {
+  "bars": 8191,
+  "ms": 2240.3257563710213,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/jax": {
+  "at": [
+   1795537503,
+   1795537506
+  ],
+  "bars": 8191,
+  "ms": 5.725488066673279,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/jax-jit-step": {
+  "at": [
+   1795538484,
+   1795538487
+  ],
+  "bars": 8191,
+  "ms": 5.488734692335129,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/jax-step": {
+  "at": [
+   1795538015,
+   1795538017
+  ],
+  "bars": 8191,
+  "ms": 8.06906446814537,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/ripser": {
+  "bars": 8191,
+  "ms": 21030.643370002508,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/torch": {
+  "at": [
+   1795537199,
+   1795537200
+  ],
+  "bars": 8191,
+  "ms": 23.93074706196785,
+  "peak_mb": 1409.21240234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/torch-step": {
+  "at": [
+   1795537280,
+   1795537281
+  ],
+  "bars": 8191,
+  "ms": 24.857595562934875,
+  "peak_mb": 1409.71240234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H0/1x8192/tt-step": {
+  "bars": 8191,
+  "ms": 2235.810685902834,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/gph": {
+  "at": [
+   1795545798,
+   1795545804
+  ],
+  "bars": 1769,
+  "ms": 223.45921024680138,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/gph-collapse": {
+  "status": "stopped after 120 s"
+ },
+ "single/gauss16/H1/1x1024/gph-step": {
+  "bars": 1769,
+  "ms": 225.27878731489182,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/jax": {
+  "at": [
+   1795537541,
+   1795537549
+  ],
+  "bars": 1769,
+  "ms": 6.703097373247147,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/jax-jit-step": {
+  "at": [
+   1795538524,
+   1795538530
+  ],
+  "bars": 1769,
+  "ms": 5.818959325551987,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/jax-step": {
+  "at": [
+   1795538033,
+   1795538037
+  ],
+  "bars": 1769,
+  "ms": 15.266411006450653,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/ripser": {
+  "bars": 1769,
+  "ms": 1148.034404963255,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/ripser++": {
+  "at": [
+   1795544897,
+   1795544901
+  ],
+  "bars": 1769,
+  "ms": 324.9955177307129,
+  "others cpus": 0.18,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/torch": {
+  "at": [
+   1795537204,
+   1795537209
+  ],
+  "bars": 1769,
+  "ms": 23.34633097052574,
+  "peak_mb": 1013.10791015625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/torch-step": {
+  "at": [
+   1795537281,
+   1795537282
+  ],
+  "bars": 1769,
+  "ms": 24.088062345981598,
+  "peak_mb": 1013.17041015625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x1024/tt-step": {
+  "bars": 1769,
+  "ms": 228.95361483097076,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/gph": {
+  "at": [
+   1795545803,
+   1795545812
+  ],
+  "bars": 4142,
+  "ms": 1081.7710869014263,
+  "others cpus": 0.44,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/gph-step": {
+  "bars": 4140,
+  "ms": 1171.8793995678425,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/jax": {
+  "at": [
+   1795537548,
+   1795537555
+  ],
+  "bars": 4142,
+  "ms": 36.33534535765648,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/jax-jit-step": {
+  "at": [
+   1795538529,
+   1795538537
+  ],
+  "bars": 4142,
+  "ms": 36.125924438238144,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/jax-step": {
+  "at": [
+   1795538036,
+   1795538042
+  ],
+  "bars": 4142,
+  "ms": 45.509081333875656,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/ripser": {
+  "bars": 4142,
+  "ms": 5453.814208507538,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/ripser++": {
+  "at": [
+   1795544900,
+   1795544909
+  ],
+  "bars": 4142,
+  "ms": 1468.8294529914856,
+  "others cpus": 0.34,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/torch": {
+  "at": [
+   1795537208,
+   1795537210
+  ],
+  "bars": 4142,
+  "ms": 91.7900949716568,
+  "peak_mb": 2160.32763671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/torch-step": {
+  "at": [
+   1795537281,
+   1795537283
+  ],
+  "bars": 4142,
+  "ms": 92.58328005671501,
+  "peak_mb": 2160.45263671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x2048/tt-step": {
+  "bars": 4140,
+  "ms": 1183.4077686071396,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/flash-ph": {
+  "at": [
+   1795543732,
+   1795543748
+  ],
+  "bars": 321,
+  "ms": 25.445986539125443,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/gph": {
+  "at": [
+   1795545789,
+   1795545794
+  ],
+  "bars": 321,
+  "ms": 21.00912109017372,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/gph-collapse": {
+  "bars": 321,
+  "ms": 468.0427238345146,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/gph-step": {
+  "bars": 321,
+  "ms": 14.530263841152191,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/jax": {
+  "at": [
+   1795537511,
+   1795537534
+  ],
+  "bars": 321,
+  "ms": 3.2132528722286224,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/jax-jit-step": {
+  "at": [
+   1795538504,
+   1795538516
+  ],
+  "bars": 321,
+  "ms": 2.3265406489372253,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/jax-step": {
+  "at": [
+   1795538020,
+   1795538030
+  ],
+  "bars": 321,
+  "ms": 11.903364211320877,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/ripser": {
+  "bars": 321,
+  "ms": 53.412728011608124,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/ripser++": {
+  "at": [
+   1795544894,
+   1795544896
+  ],
+  "bars": 321,
+  "ms": 23.379284888505936,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/torch": {
+  "at": [
+   1795537203,
+   1795537205
+  ],
+  "bars": 321,
+  "ms": 10.70549339056015,
+  "peak_mb": 83.7373046875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/torch-step": {
+  "at": [
+   1795537281,
+   1795537282
+  ],
+  "bars": 321,
+  "ms": 11.481378227472305,
+  "peak_mb": 83.7529296875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x256/tt-step": {
+  "bars": 321,
+  "ms": 14.762897044420242,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/gph": {
+  "at": [
+   1795545811,
+   1795545832
+  ],
+  "bars": 9545,
+  "ms": 5201.427850872278,
+  "others cpus": 0.37,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/gph-step": {
+  "bars": 9547,
+  "ms": 5591.431822627783,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/jax": {
+  "at": [
+   1795537554,
+   1795537563
+  ],
+  "bars": 9545,
+  "ms": 158.59436243772507,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/jax-jit-step": {
+  "at": [
+   1795538539,
+   1795538550
+  ],
+  "bars": 9545,
+  "ms": 162.7371422946453,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/jax-step": {
+  "at": [
+   1795538041,
+   1795538049
+  ],
+  "bars": 9545,
+  "ms": 169.15932670235634,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/ripser": {
+  "bars": 9545,
+  "ms": 26511.961448937654,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/ripser++": {
+  "at": [
+   1795544908,
+   1795544938
+  ],
+  "bars": 9545,
+  "ms": 6929.9878887832165,
+  "others cpus": 0.31,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/torch": {
+  "at": [
+   1795537209,
+   1795537211
+  ],
+  "bars": 9545,
+  "ms": 330.522533506155,
+  "peak_mb": 3103.54296875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/torch-step": {
+  "at": [
+   1795537282,
+   1795537284
+  ],
+  "bars": 9545,
+  "ms": 330.7235278189182,
+  "peak_mb": 3103.79296875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x4096/tt-step": {
+  "bars": 9547,
+  "ms": 5761.927038431168,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/flash-ph": {
+  "at": [
+   1795543748,
+   1795543761
+  ],
+  "others cpus": 0.27,
+  "status": "error: ValueError: Triangle count 14601357 exceeds max_triangles=10000000. Reduce max_edge_length or increase max_triangles."
+ },
+ "single/gauss16/H1/1x512/gph": {
+  "at": [
+   1795545793,
+   1795545799
+  ],
+  "bars": 758,
+  "ms": 93.37940067052841,
+  "others cpus": 0.57,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/gph-collapse": {
+  "bars": 758,
+  "ms": 10477.45244950056,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/gph-step": {
+  "bars": 758,
+  "ms": 55.549949407577515,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/jax": {
+  "at": [
+   1795537533,
+   1795537542
+  ],
+  "bars": 758,
+  "ms": 3.862820565700531,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/jax-jit-step": {
+  "at": [
+   1795538515,
+   1795538521
+  ],
+  "bars": 758,
+  "ms": 2.9274597764015198,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/jax-step": {
+  "at": [
+   1795538029,
+   1795538034
+  ],
+  "bars": 758,
+  "ms": 12.271799147129059,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/ripser": {
+  "bars": 758,
+  "ms": 238.97850513458252,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/ripser++": {
+  "at": [
+   1795544895,
+   1795544898
+  ],
+  "bars": 758,
+  "ms": 80.61552792787552,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/torch": {
+  "at": [
+   1795537204,
+   1795537205
+  ],
+  "bars": 758,
+  "ms": 17.494402825832367,
+  "peak_mb": 213.93701171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/torch-step": {
+  "at": [
+   1795537281,
+   1795537282
+  ],
+  "bars": 758,
+  "ms": 18.22086051106453,
+  "peak_mb": 213.96826171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x512/tt-step": {
+  "bars": 758,
+  "ms": 53.6886602640152,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x8192/gph": {
+  "at": [
+   1795545831,
+   1795545867
+  ],
+  "bars": 22150,
+  "ms": 30891.524221748114,
+  "others cpus": 0.52,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x8192/gph-step": {
+  "bars": 22151,
+  "ms": 37998.32804873586,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x8192/jax": {
+  "at": [
+   1795537562,
+   1795537582
+  ],
+  "bars": 22150,
+  "ms": 1511.316180229187,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x8192/jax-jit-step": {
+  "at": [
+   1795538549,
+   1795538574
+  ],
+  "bars": 22150,
+  "ms": 1530.3148329257965,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x8192/jax-step": {
+  "at": [
+   1795538048,
+   1795538065
+  ],
+  "bars": 22150,
+  "ms": 1537.57930919528,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x8192/ripser": {
+  "status": "stopped after 120 s"
+ },
+ "single/gauss16/H1/1x8192/ripser++": {
+  "at": [
+   1795544937,
+   1795545011
+  ],
+  "bars": 22150,
+  "ms": 35472.66909480095,
+  "others cpus": 0.3,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x8192/torch": {
+  "at": [
+   1795537210,
+   1795537220
+  ],
+  "bars": 22150,
+  "ms": 2305.99706992507,
+  "peak_mb": 6286.00439453125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x8192/torch-step": {
+  "at": [
+   1795537284,
+   1795537294
+  ],
+  "bars": 22150,
+  "ms": 2304.7458678483963,
+  "peak_mb": 6286.50439453125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H1/1x8192/tt-step": {
+  "bars": 22151,
+  "ms": 37888.93869891763,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x1024/flash-ph": {
+  "at": [
+   1795544051,
+   1795544173
+  ],
+  "others cpus": 0.31,
+  "status": "stopped after 120 s"
+ },
+ "single/gauss16/H2/1x1024/gph": {
+  "at": [
+   1795546070,
+   1795546084
+  ],
+  "bars": 2060,
+  "ms": 2988.866701722145,
+  "others cpus": 0.35,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x1024/jax": {
+  "at": [
+   1795537803,
+   1795537832
+  ],
+  "bars": 2060,
+  "ms": 3917.9013296961784,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x1024/jax-jit-step": {
+  "at": [
+   1795538795,
+   1795538824
+  ],
+  "status": "out of memory"
+ },
+ "single/gauss16/H2/1x1024/jax-step": {
+  "at": [
+   1795538234,
+   1795538258
+  ],
+  "bars": 2060,
+  "ms": 3950.7984556257725,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x1024/ripser++": {
+  "at": [
+   1795545229,
+   1795545261
+  ],
+  "bars": 2060,
+  "ms": 6387.583926320076,
+  "others cpus": 0.44,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x1024/torch": {
+  "at": [
+   1795537231,
+   1795537241
+  ],
+  "bars": 2060,
+  "ms": 2163.37101534009,
+  "peak_mb": 9018.796875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x1024/torch-step": {
+  "at": [
+   1795537304,
+   1795537314
+  ],
+  "bars": 2060,
+  "ms": 2163.1264872848988,
+  "peak_mb": 9018.859375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/flash-ph": {
+  "at": [
+   1795543833,
+   1795543850
+  ],
+  "bars": 48,
+  "ms": 74.15824383497238,
+  "others cpus": 0.3,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/gph": {
+  "at": [
+   1795546039,
+   1795546044
+  ],
+  "bars": 48,
+  "ms": 10.894004255533218,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/gph-collapse": {
+  "bars": 48,
+  "ms": 55.16880750656128,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/gph-step": {
+  "bars": 48,
+  "ms": 12.792561203241348,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/jax": {
+  "at": [
+   1795537751,
+   1795537759
+  ],
+  "bars": 48,
+  "ms": 7.084224373102188,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/jax-jit-step": {
+  "at": [
+   1795538754,
+   1795538761
+  ],
+  "bars": 48,
+  "ms": 3.908902406692505,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/jax-step": {
+  "at": [
+   1795538205,
+   1795538209
+  ],
+  "bars": 48,
+  "ms": 17.178405076265335,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/ripser": {
+  "bars": 48,
+  "ms": 168.36615279316902,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/ripser++": {
+  "at": [
+   1795545190,
+   1795545193
+  ],
+  "bars": 48,
+  "ms": 24.909701198339462,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/torch": {
+  "at": [
+   1795537223,
+   1795537224
+  ],
+  "bars": 48,
+  "ms": 11.731594800949097,
+  "peak_mb": 256.587890625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/torch-step": {
+  "at": [
+   1795537296,
+   1795537297
+  ],
+  "bars": 48,
+  "ms": 12.571550905704498,
+  "peak_mb": 256.595703125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x128/tt-step": {
+  "bars": 48,
+  "ms": 13.36098462343216,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/flash-ph": {
+  "at": [
+   1795543849,
+   1795543867
+  ],
+  "bars": 152,
+  "ms": 295.2185980975628,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/gph": {
+  "at": [
+   1795546043,
+   1795546049
+  ],
+  "bars": 152,
+  "ms": 33.54724124073982,
+  "others cpus": 0.69,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/gph-collapse": {
+  "bars": 152,
+  "ms": 218.4634990990162,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/gph-step": {
+  "bars": 150,
+  "ms": 41.87135770916939,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/jax": {
+  "at": [
+   1795537759,
+   1795537767
+  ],
+  "bars": 152,
+  "ms": 18.598772585392,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/jax-jit-step": {
+  "at": [
+   1795538761,
+   1795538766
+  ],
+  "bars": 152,
+  "ms": 16.80338755249977,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/jax-step": {
+  "at": [
+   1795538208,
+   1795538212
+  ],
+  "bars": 152,
+  "ms": 28.66031602025032,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/ripser": {
+  "bars": 152,
+  "ms": 721.0872657597065,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/ripser++": {
+  "at": [
+   1795545192,
+   1795545195
+  ],
+  "bars": 152,
+  "ms": 116.91824719309807,
+  "others cpus": 0.32,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/torch": {
+  "at": [
+   1795537223,
+   1795537225
+  ],
+  "bars": 152,
+  "ms": 24.6414951980114,
+  "peak_mb": 1698.166015625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/torch-step": {
+  "at": [
+   1795537296,
+   1795537298
+  ],
+  "bars": 152,
+  "ms": 25.347966700792313,
+  "peak_mb": 1698.177734375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x192/tt-step": {
+  "bars": 150,
+  "ms": 42.73293539881706,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/flash-ph": {
+  "at": [
+   1795543866,
+   1795543885
+  ],
+  "bars": 246,
+  "ms": 609.5049753785133,
+  "others cpus": 0.29,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/gph": {
+  "at": [
+   1795546048,
+   1795546053
+  ],
+  "bars": 246,
+  "ms": 82.41454139351845,
+  "others cpus": 0.16,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/gph-collapse": {
+  "bars": 246,
+  "ms": 486.1557334661484,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/gph-step": {
+  "bars": 247,
+  "ms": 95.73004394769669,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/jax": {
+  "at": [
+   1795537766,
+   1795537772
+  ],
+  "bars": 246,
+  "ms": 33.90912711620331,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/jax-jit-step": {
+  "at": [
+   1795538765,
+   1795538769
+  ],
+  "bars": 246,
+  "ms": 31.45027533173561,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/jax-step": {
+  "at": [
+   1795538211,
+   1795538214
+  ],
+  "bars": 246,
+  "ms": 43.87456923723221,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/ripser": {
+  "bars": 246,
+  "ms": 2002.7078799903393,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/ripser++": {
+  "at": [
+   1795545194,
+   1795545198
+  ],
+  "bars": 246,
+  "ms": 146.4882232248783,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/torch": {
+  "at": [
+   1795537224,
+   1795537225
+  ],
+  "bars": 246,
+  "ms": 42.1888493001461,
+  "peak_mb": 1659.36669921875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/torch-step": {
+  "at": [
+   1795537297,
+   1795537298
+  ],
+  "bars": 246,
+  "ms": 42.58355870842934,
+  "peak_mb": 1659.38232421875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x256/tt-step": {
+  "bars": 247,
+  "ms": 98.1299914419651,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/flash-ph": {
+  "at": [
+   1795543884,
+   1795543909
+  ],
+  "bars": 274,
+  "ms": 1904.9710966646671,
+  "others cpus": 0.54,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/gph": {
+  "at": [
+   1795546052,
+   1795546057
+  ],
+  "bars": 274,
+  "ms": 147.22278341650963,
+  "others cpus": 0.36,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/gph-collapse": {
+  "bars": 274,
+  "ms": 1681.4437173306942,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/gph-step": {
+  "bars": 273,
+  "ms": 167.32726618647575,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/jax": {
+  "at": [
+   1795537772,
+   1795537779
+  ],
+  "bars": 274,
+  "ms": 50.37793517112732,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/jax-jit-step": {
+  "at": [
+   1795538768,
+   1795538773
+  ],
+  "bars": 274,
+  "ms": 50.70333182811737,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/jax-step": {
+  "at": [
+   1795538213,
+   1795538218
+  ],
+  "bars": 274,
+  "ms": 61.36026978492737,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/ripser": {
+  "bars": 274,
+  "ms": 4124.0295097231865,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/ripser++": {
+  "at": [
+   1795545197,
+   1795545201
+  ],
+  "bars": 274,
+  "ms": 237.5442534685135,
+  "others cpus": 0.69,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/torch": {
+  "at": [
+   1795537224,
+   1795537225
+  ],
+  "bars": 274,
+  "ms": 71.59346714615822,
+  "peak_mb": 948.1826171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/torch-step": {
+  "at": [
+   1795537297,
+   1795537298
+  ],
+  "bars": 274,
+  "ms": 72.5330300629139,
+  "peak_mb": 948.2021484375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x320/tt-step": {
+  "bars": 273,
+  "ms": 167.71910339593887,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x512/flash-ph": {
+  "at": [
+   1795543908,
+   1795543973
+  ],
+  "bars": 698,
+  "ms": 12103.84500771761,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x512/gph": {
+  "at": [
+   1795546056,
+   1795546063
+  ],
+  "bars": 698,
+  "ms": 464.62684869766235,
+  "others cpus": 0.43,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x512/jax": {
+  "at": [
+   1795537778,
+   1795537788
+  ],
+  "bars": 698,
+  "ms": 347.9318544268608,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x512/jax-jit-step": {
+  "at": [
+   1795538773,
+   1795538780
+  ],
+  "bars": 698,
+  "ms": 365.78186973929405,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x512/jax-step": {
+  "at": [
+   1795538217,
+   1795538224
+  ],
+  "bars": 698,
+  "ms": 362.19509318470955,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x512/ripser++": {
+  "at": [
+   1795545200,
+   1795545209
+  ],
+  "bars": 698,
+  "ms": 1333.8627964258194,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x512/torch": {
+  "at": [
+   1795537224,
+   1795537227
+  ],
+  "bars": 698,
+  "ms": 358.0173850059509,
+  "peak_mb": 3322.57568359375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x512/torch-step": {
+  "at": [
+   1795537297,
+   1795537300
+  ],
+  "bars": 698,
+  "ms": 355.4704636335373,
+  "peak_mb": 3322.60693359375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/flash-ph": {
+  "at": [
+   1795543817,
+   1795543834
+  ],
+  "bars": 18,
+  "ms": 15.020359307527542,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/gph": {
+  "at": [
+   1795546034,
+   1795546040
+  ],
+  "bars": 18,
+  "ms": 3.4501776099205017,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/gph-collapse": {
+  "bars": 18,
+  "ms": 4.935063421726227,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/gph-step": {
+  "bars": 18,
+  "ms": 4.060734063386917,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/jax": {
+  "at": [
+   1795537744,
+   1795537752
+  ],
+  "bars": 18,
+  "ms": 5.757637321949005,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/jax-jit-step": {
+  "at": [
+   1795538749,
+   1795538755
+  ],
+  "bars": 18,
+  "ms": 2.851884812116623,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/jax-step": {
+  "at": [
+   1795538202,
+   1795538205
+  ],
+  "bars": 18,
+  "ms": 15.71660116314888,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/ripser": {
+  "bars": 18,
+  "ms": 20.79256996512413,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/ripser++": {
+  "at": [
+   1795545187,
+   1795545191
+  ],
+  "bars": 18,
+  "ms": 12.129977345466614,
+  "others cpus": 0.92,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/torch": {
+  "at": [
+   1795537223,
+   1795537224
+  ],
+  "bars": 18,
+  "ms": 10.207168757915497,
+  "peak_mb": 36.13525390625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/torch-step": {
+  "at": [
+   1795537296,
+   1795537297
+  ],
+  "bars": 18,
+  "ms": 11.062104254961014,
+  "peak_mb": 36.13916015625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x64/tt-step": {
+  "bars": 18,
+  "ms": 4.535894840955734,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x768/flash-ph": {
+  "at": [
+   1795543972,
+   1795544052
+  ],
+  "bars": 1311,
+  "ms": 31719.279672950506,
+  "others cpus": 0.29,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x768/gph": {
+  "at": [
+   1795546062,
+   1795546071
+  ],
+  "bars": 1311,
+  "ms": 1255.6632794439793,
+  "others cpus": 0.42,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x768/jax": {
+  "at": [
+   1795537787,
+   1795537804
+  ],
+  "bars": 1311,
+  "ms": 1483.3215102553368,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x768/jax-jit-step": {
+  "at": [
+   1795538779,
+   1795538796
+  ],
+  "bars": 1311,
+  "ms": 1583.1341706216335,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x768/jax-step": {
+  "at": [
+   1795538223,
+   1795538235
+  ],
+  "bars": 1311,
+  "ms": 1512.6099176704884,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x768/ripser++": {
+  "at": [
+   1795545208,
+   1795545230
+  ],
+  "bars": 1311,
+  "ms": 4635.632041841745,
+  "others cpus": 0.56,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x768/torch": {
+  "at": [
+   1795537226,
+   1795537232
+  ],
+  "bars": 1311,
+  "ms": 1280.0523564219475,
+  "peak_mb": 10811.357421875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/gauss16/H2/1x768/torch-step": {
+  "at": [
+   1795537299,
+   1795537305
+  ],
+  "bars": 1311,
+  "ms": 1279.9434438347816,
+  "peak_mb": 10811.404296875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/flash-ph": {
+  "at": [
+   1795543628,
+   1795543642
+  ],
+  "bars": 1023,
+  "ms": 10.522115975618362,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/gph": {
+  "at": [
+   1795545733,
+   1795545738
+  ],
+  "bars": 1023,
+  "ms": 41.486915200948715,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/gph-step": {
+  "bars": 1011,
+  "ms": 27.476508170366287,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/jax": {
+  "at": [
+   1795537505,
+   1795537506
+  ],
+  "bars": 1023,
+  "ms": 0.8562915027141571,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/jax-jit-step": {
+  "at": [
+   1795538486,
+   1795538488
+  ],
+  "bars": 1023,
+  "ms": 0.9083375334739685,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/jax-step": {
+  "at": [
+   1795538016,
+   1795538017
+  ],
+  "bars": 1023,
+  "ms": 7.878512144088745,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/ripser": {
+  "bars": 1023,
+  "ms": 234.05562713742256,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/ripser++": {
+  "at": [
+   1795544892,
+   1795544893
+  ],
+  "others cpus": 0.53,
+  "status": "unsupported: ripserplusplus crashes with --dim 0 (core dump, 200 points)"
+ },
+ "single/sphere/H0/1x1024/torch": {
+  "at": [
+   1795537200,
+   1795537201
+  ],
+  "bars": 1023,
+  "ms": 5.932256579399109,
+  "peak_mb": 24.01171875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/torch-step": {
+  "at": [
+   1795537280,
+   1795537281
+  ],
+  "bars": 1023,
+  "ms": 6.853237748146057,
+  "peak_mb": 24.0234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x1024/tt-step": {
+  "bars": 1011,
+  "ms": 27.86816656589508,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/flash-ph": {
+  "at": [
+   1795543641,
+   1795543654
+  ],
+  "bars": 2047,
+  "ms": 19.481178373098373,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/gph": {
+  "at": [
+   1795545737,
+   1795545742
+  ],
+  "bars": 2047,
+  "ms": 154.91079539060593,
+  "others cpus": 0.64,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/gph-step": {
+  "bars": 1998,
+  "ms": 120.54125592112541,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/jax": {
+  "at": [
+   1795537505,
+   1795537506
+  ],
+  "bars": 2047,
+  "ms": 0.9698979556560516,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/jax-jit-step": {
+  "at": [
+   1795538487,
+   1795538489
+  ],
+  "bars": 2047,
+  "ms": 0.9990260004997253,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/jax-step": {
+  "at": [
+   1795538016,
+   1795538018
+  ],
+  "bars": 2047,
+  "ms": 7.86963477730751,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/ripser": {
+  "bars": 2047,
+  "ms": 981.5975688397884,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/torch": {
+  "at": [
+   1795537200,
+   1795537201
+  ],
+  "bars": 2047,
+  "ms": 6.028816103935242,
+  "peak_mb": 96.0234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/torch-step": {
+  "at": [
+   1795537280,
+   1795537281
+  ],
+  "bars": 2047,
+  "ms": 6.937168538570404,
+  "peak_mb": 96.046875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x2048/tt-step": {
+  "bars": 1998,
+  "ms": 118.9323328435421,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/flash-ph": {
+  "at": [
+   1795543654,
+   1795543667
+  ],
+  "bars": 4095,
+  "ms": 69.86348330974579,
+  "others cpus": 0.33,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/gph": {
+  "at": [
+   1795545742,
+   1795545749
+  ],
+  "bars": 4095,
+  "ms": 680.9535771608353,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/gph-step": {
+  "bars": 4095,
+  "ms": 536.1812226474285,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/jax": {
+  "at": [
+   1795537508,
+   1795537510
+  ],
+  "bars": 4095,
+  "ms": 1.620311290025711,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/jax-jit-step": {
+  "at": [
+   1795538488,
+   1795538490
+  ],
+  "bars": 4095,
+  "ms": 1.6681812703609467,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/jax-step": {
+  "at": [
+   1795538017,
+   1795538018
+  ],
+  "bars": 4095,
+  "ms": 7.985610514879227,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/ripser": {
+  "bars": 4095,
+  "ms": 4565.717961639166,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/torch": {
+  "at": [
+   1795537200,
+   1795537201
+  ],
+  "bars": 4095,
+  "ms": 8.593551814556122,
+  "peak_mb": 384.046875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/torch-step": {
+  "at": [
+   1795537280,
+   1795537281
+  ],
+  "bars": 4095,
+  "ms": 9.44339856505394,
+  "peak_mb": 384.09375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x4096/tt-step": {
+  "bars": 4095,
+  "ms": 534.8063111305237,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/flash-ph": {
+  "at": [
+   1795543667,
+   1795543681
+  ],
+  "bars": 8191,
+  "ms": 266.5207125246525,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/gph": {
+  "at": [
+   1795545748,
+   1795545762
+  ],
+  "bars": 8191,
+  "ms": 3077.5309465825558,
+  "others cpus": 0.43,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/gph-step": {
+  "bars": 8191,
+  "ms": 2234.7266860306263,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/jax": {
+  "at": [
+   1795537509,
+   1795537510
+  ],
+  "bars": 8191,
+  "ms": 4.402242600917816,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/jax-jit-step": {
+  "at": [
+   1795538489,
+   1795538491
+  ],
+  "bars": 8191,
+  "ms": 4.3662600219249725,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/jax-step": {
+  "at": [
+   1795538017,
+   1795538018
+  ],
+  "bars": 8191,
+  "ms": 7.9991742968559265,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/ripser": {
+  "bars": 8191,
+  "ms": 20235.482286661863,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/torch": {
+  "at": [
+   1795537203,
+   1795537204
+  ],
+  "bars": 8191,
+  "ms": 20.70334553718567,
+  "peak_mb": 1408.80615234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/torch-step": {
+  "at": [
+   1795537280,
+   1795537281
+  ],
+  "bars": 8191,
+  "ms": 21.633140742778778,
+  "peak_mb": 1408.89990234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H0/1x8192/tt-step": {
+  "bars": 8191,
+  "ms": 2262.93858140707,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/gph": {
+  "at": [
+   1795545877,
+   1795545883
+  ],
+  "bars": 312,
+  "ms": 309.21610817313194,
+  "others cpus": 0.19,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/gph-collapse": {
+  "status": "stopped after 120 s"
+ },
+ "single/sphere/H1/1x1024/gph-step": {
+  "bars": 314,
+  "ms": 170.45551910996437,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/jax": {
+  "at": [
+   1795537603,
+   1795537623
+  ],
+  "bars": 312,
+  "ms": 3.937695175409317,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/jax-jit-step": {
+  "at": [
+   1795538593,
+   1795538609
+  ],
+  "bars": 312,
+  "ms": 2.987552434206009,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/jax-step": {
+  "at": [
+   1795538080,
+   1795538093
+  ],
+  "bars": 312,
+  "ms": 12.348674237728119,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/ripser": {
+  "bars": 312,
+  "ms": 889.7752463817596,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/ripser++": {
+  "at": [
+   1795545014,
+   1795545017
+  ],
+  "bars": 312,
+  "ms": 234.6264086663723,
+  "others cpus": 0.19,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/torch": {
+  "at": [
+   1795537220,
+   1795537221
+  ],
+  "bars": 312,
+  "ms": 29.947947710752487,
+  "peak_mb": 116.92626953125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/torch-step": {
+  "at": [
+   1795537293,
+   1795537294
+  ],
+  "bars": 312,
+  "ms": 30.863020569086075,
+  "peak_mb": 116.93798828125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x1024/tt-step": {
+  "bars": 314,
+  "ms": 170.06445676088333,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/gph": {
+  "at": [
+   1795545882,
+   1795545892
+  ],
+  "bars": 687,
+  "ms": 1411.4192873239517,
+  "others cpus": 0.44,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/gph-step": {
+  "bars": 690,
+  "ms": 818.2106092572212,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/jax": {
+  "at": [
+   1795537622,
+   1795537639
+  ],
+  "bars": 687,
+  "ms": 6.9544389843940735,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/jax-jit-step": {
+  "at": [
+   1795538608,
+   1795538622
+  ],
+  "bars": 687,
+  "ms": 5.989145487546921,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/jax-step": {
+  "at": [
+   1795538092,
+   1795538105
+  ],
+  "bars": 687,
+  "ms": 15.528880059719086,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/ripser": {
+  "bars": 687,
+  "ms": 3974.085733294487,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/ripser++": {
+  "at": [
+   1795545017,
+   1795545023
+  ],
+  "bars": 687,
+  "ms": 977.0546294748783,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/torch": {
+  "at": [
+   1795537221,
+   1795537222
+  ],
+  "bars": 687,
+  "ms": 32.84396603703499,
+  "peak_mb": 247.0625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/torch-step": {
+  "at": [
+   1795537294,
+   1795537295
+  ],
+  "bars": 687,
+  "ms": 33.54579582810402,
+  "peak_mb": 247.0859375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x2048/tt-step": {
+  "bars": 690,
+  "ms": 825.8606418967247,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/flash-ph": {
+  "at": [
+   1795543760,
+   1795543776
+  ],
+  "bars": 73,
+  "ms": 40.04058614373207,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/gph": {
+  "at": [
+   1795545866,
+   1795545871
+  ],
+  "bars": 73,
+  "ms": 17.750490456819534,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/gph-collapse": {
+  "bars": 73,
+  "ms": 3011.0179483890533,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/gph-step": {
+  "bars": 73,
+  "ms": 17.568226903676987,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/jax": {
+  "at": [
+   1795537581,
+   1795537596
+  ],
+  "bars": 73,
+  "ms": 2.956174314022064,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/jax-jit-step": {
+  "at": [
+   1795538573,
+   1795538587
+  ],
+  "bars": 73,
+  "ms": 2.0913295447826385,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/jax-step": {
+  "at": [
+   1795538064,
+   1795538075
+  ],
+  "bars": 73,
+  "ms": 11.383108794689178,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/ripser": {
+  "bars": 73,
+  "ms": 45.91833055019379,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/ripser++": {
+  "at": [
+   1795545010,
+   1795545013
+  ],
+  "bars": 73,
+  "ms": 18.018346279859543,
+  "others cpus": 0.58,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/torch": {
+  "at": [
+   1795537220,
+   1795537221
+  ],
+  "bars": 73,
+  "ms": 10.465413331985474,
+  "peak_mb": 91.75732421875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/torch-step": {
+  "at": [
+   1795537293,
+   1795537294
+  ],
+  "bars": 73,
+  "ms": 11.308383196592331,
+  "peak_mb": 91.76025390625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x256/tt-step": {
+  "bars": 73,
+  "ms": 18.039368093013763,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/gph": {
+  "at": [
+   1795545891,
+   1795545910
+  ],
+  "bars": 1651,
+  "ms": 4761.890809983015,
+  "others cpus": 0.39,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/gph-step": {
+  "bars": 1651,
+  "ms": 4802.797142416239,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/jax": {
+  "at": [
+   1795537638,
+   1795537651
+  ],
+  "bars": 1651,
+  "ms": 23.299701511859894,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/jax-jit-step": {
+  "at": [
+   1795538622,
+   1795538641
+  ],
+  "bars": 1651,
+  "ms": 22.391516715288162,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/jax-step": {
+  "at": [
+   1795538105,
+   1795538115
+  ],
+  "bars": 1651,
+  "ms": 32.23050385713577,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/ripser": {
+  "bars": 1651,
+  "ms": 20300.752129405737,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/ripser++": {
+  "at": [
+   1795545023,
+   1795545046
+  ],
+  "bars": 1651,
+  "ms": 5021.864268928766,
+  "others cpus": 0.3,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/torch": {
+  "at": [
+   1795537221,
+   1795537222
+  ],
+  "bars": 1651,
+  "ms": 43.61345246434212,
+  "peak_mb": 991.91943359375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/torch-step": {
+  "at": [
+   1795537294,
+   1795537295
+  ],
+  "bars": 1651,
+  "ms": 44.36961188912392,
+  "peak_mb": 991.96630859375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x4096/tt-step": {
+  "bars": 1651,
+  "ms": 4935.704987496138,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/flash-ph": {
+  "at": [
+   1795543776,
+   1795543789
+  ],
+  "others cpus": 0.3,
+  "status": "error: ValueError: Triangle count 17391865 exceeds max_triangles=10000000. Reduce max_edge_length or increase max_triangles."
+ },
+ "single/sphere/H1/1x512/gph": {
+  "at": [
+   1795545873,
+   1795545878
+  ],
+  "bars": 162,
+  "ms": 79.80434969067574,
+  "others cpus": 0.65,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/gph-collapse": {
+  "bars": 162,
+  "ms": 38192.733611911535,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/gph-step": {
+  "bars": 166,
+  "ms": 75.84334537386894,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/jax": {
+  "at": [
+   1795537595,
+   1795537604
+  ],
+  "bars": 162,
+  "ms": 3.363717347383499,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/jax-jit-step": {
+  "at": [
+   1795538587,
+   1795538594
+  ],
+  "bars": 162,
+  "ms": 2.4798326194286346,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/jax-step": {
+  "at": [
+   1795538074,
+   1795538081
+  ],
+  "bars": 162,
+  "ms": 11.89369335770607,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/ripser": {
+  "bars": 162,
+  "ms": 208.64566043019295,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/ripser++": {
+  "at": [
+   1795545012,
+   1795545015
+  ],
+  "bars": 162,
+  "ms": 68.0069737136364,
+  "others cpus": 0.44,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/torch": {
+  "at": [
+   1795537220,
+   1795537221
+  ],
+  "bars": 162,
+  "ms": 21.86804637312889,
+  "peak_mb": 47.4365234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/torch-step": {
+  "at": [
+   1795537293,
+   1795537294
+  ],
+  "bars": 162,
+  "ms": 22.65920490026474,
+  "peak_mb": 47.4423828125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x512/tt-step": {
+  "bars": 166,
+  "ms": 76.08243450522423,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/gph": {
+  "at": [
+   1795545909,
+   1795545958
+  ],
+  "bars": 3545,
+  "ms": 21793.463606387377,
+  "others cpus": 0.34,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/gph-step": {
+  "bars": 3545,
+  "ms": 24683.50240588188,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/jax": {
+  "at": [
+   1795537650,
+   1795537662
+  ],
+  "bars": 3545,
+  "ms": 158.1498570740223,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/jax-jit-step": {
+  "at": [
+   1795538640,
+   1795538656
+  ],
+  "bars": 3545,
+  "ms": 157.06714615225792,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/jax-step": {
+  "at": [
+   1795538114,
+   1795538125
+  ],
+  "bars": 3545,
+  "ms": 169.04546320438385,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/ripser": {
+  "bars": 3545,
+  "ms": 84098.70709478855,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/ripser++": {
+  "at": [
+   1795545045,
+   1795545111
+  ],
+  "bars": 3545,
+  "ms": 21101.14175826311,
+  "others cpus": 0.3,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/torch": {
+  "at": [
+   1795537221,
+   1795537222
+  ],
+  "bars": 3545,
+  "ms": 103.67811098694801,
+  "peak_mb": 4130.8291015625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/torch-step": {
+  "at": [
+   1795537294,
+   1795537296
+  ],
+  "bars": 3545,
+  "ms": 104.53362390398979,
+  "peak_mb": 4130.9228515625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H1/1x8192/tt-step": {
+  "bars": 3545,
+  "ms": 22587.750431150198,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x1024/gph": {
+  "at": [
+   1795546232,
+   1795546353
+  ],
+  "others cpus": 0.36,
+  "status": "stopped after 120 s"
+ },
+ "single/sphere/H2/1x1024/jax": {
+  "at": [
+   1795537862,
+   1795537888
+  ],
+  "bars": 7,
+  "ms": 2463.243294507265,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x1024/jax-jit-step": {
+  "at": [
+   1795538866,
+   1795538888
+  ],
+  "bars": 7,
+  "ms": 2651.904996484518,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x1024/jax-step": {
+  "at": [
+   1795538280,
+   1795538305
+  ],
+  "bars": 7,
+  "ms": 2505.677904933691,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x1024/torch": {
+  "at": [
+   1795537255,
+   1795537272
+  ],
+  "bars": 7,
+  "ms": 4116.398338228464,
+  "peak_mb": 8434.7802734375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x1024/torch-step": {
+  "at": [
+   1795537327,
+   1795537345
+  ],
+  "bars": 7,
+  "ms": 4147.135131061077,
+  "peak_mb": 8434.7919921875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/flash-ph": {
+  "at": [
+   1795544193,
+   1795544221
+  ],
+  "bars": 1,
+  "ms": 456.4829617738724,
+  "others cpus": 0.61,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/gph": {
+  "at": [
+   1795546087,
+   1795546092
+  ],
+  "bars": 1,
+  "ms": 40.43877497315407,
+  "others cpus": 0.64,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/gph-collapse": {
+  "bars": 1,
+  "ms": 196.50089740753174,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/gph-step": {
+  "bars": 1,
+  "ms": 40.51137715578079,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/jax": {
+  "at": [
+   1795537835,
+   1795537841
+  ],
+  "bars": 1,
+  "ms": 6.930328905582428,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/jax-jit-step": {
+  "at": [
+   1795538828,
+   1795538835
+  ],
+  "bars": 1,
+  "ms": 3.816690295934677,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/jax-step": {
+  "at": [
+   1795538259,
+   1795538264
+  ],
+  "bars": 1,
+  "ms": 16.908198595046997,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/ripser": {
+  "bars": 1,
+  "ms": 252.66271457076073,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/ripser++": {
+  "at": [
+   1795545261,
+   1795545264
+  ],
+  "bars": 1,
+  "ms": 45.95479369163513,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/torch": {
+  "at": [
+   1795537240,
+   1795537241
+  ],
+  "bars": 1,
+  "ms": 10.668005794286728,
+  "peak_mb": 564.43603515625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/torch-step": {
+  "at": [
+   1795537313,
+   1795537314
+  ],
+  "bars": 1,
+  "ms": 11.482328176498413,
+  "peak_mb": 564.4375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x128/tt-step": {
+  "bars": 1,
+  "ms": 40.804777294397354,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/flash-ph": {
+  "at": [
+   1795544220,
+   1795544263
+  ],
+  "bars": 1,
+  "ms": 1577.6165053248405,
+  "others cpus": 0.61,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/gph": {
+  "at": [
+   1795546094,
+   1795546099
+  ],
+  "bars": 1,
+  "ms": 143.52809637784958,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/gph-collapse": {
+  "bars": 1,
+  "ms": 1170.1732762157917,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/gph-step": {
+  "bars": 1,
+  "ms": 150.07572248578072,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/jax": {
+  "at": [
+   1795537840,
+   1795537843
+  ],
+  "bars": 1,
+  "ms": 13.01722601056099,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/jax-jit-step": {
+  "at": [
+   1795538834,
+   1795538839
+  ],
+  "bars": 1,
+  "ms": 10.296087712049484,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/jax-step": {
+  "at": [
+   1795538263,
+   1795538265
+  ],
+  "bars": 1,
+  "ms": 23.314356803894043,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/ripser": {
+  "bars": 1,
+  "ms": 1088.1377942860126,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/ripser++": {
+  "at": [
+   1795545263,
+   1795545267
+  ],
+  "bars": 1,
+  "ms": 163.82791474461555,
+  "others cpus": 0.17,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/torch": {
+  "at": [
+   1795537240,
+   1795537241
+  ],
+  "bars": 1,
+  "ms": 20.535815507173538,
+  "peak_mb": 1201.865234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/torch-step": {
+  "at": [
+   1795537313,
+   1795537314
+  ],
+  "bars": 1,
+  "ms": 21.279312670230865,
+  "peak_mb": 1201.86767578125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x192/tt-step": {
+  "bars": 1,
+  "ms": 149.77197721600533,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/flash-ph": {
+  "at": [
+   1795544262,
+   1795544321
+  ],
+  "bars": 1,
+  "ms": 8626.883678138256,
+  "others cpus": 0.55,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/gph": {
+  "at": [
+   1795546099,
+   1795546107
+  ],
+  "bars": 1,
+  "ms": 1034.413818269968,
+  "others cpus": 0.52,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/gph-collapse": {
+  "bars": 1,
+  "ms": 3055.161088705063,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/gph-step": {
+  "bars": 1,
+  "ms": 1068.147722631693,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/jax": {
+  "at": [
+   1795537842,
+   1795537845
+  ],
+  "bars": 1,
+  "ms": 22.45047315955162,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/jax-jit-step": {
+  "at": [
+   1795538838,
+   1795538843
+  ],
+  "bars": 1,
+  "ms": 20.02205327153206,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/jax-step": {
+  "at": [
+   1795538264,
+   1795538266
+  ],
+  "bars": 1,
+  "ms": 32.83495828509331,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/ripser": {
+  "bars": 1,
+  "ms": 4498.376242816448,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/ripser++": {
+  "at": [
+   1795545266,
+   1795545273
+  ],
+  "bars": 1,
+  "ms": 1091.5506705641747,
+  "others cpus": 0.44,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/torch": {
+  "at": [
+   1795537241,
+   1795537242
+  ],
+  "bars": 1,
+  "ms": 42.034342885017395,
+  "peak_mb": 1652.2548828125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/torch-step": {
+  "at": [
+   1795537313,
+   1795537314
+  ],
+  "bars": 1,
+  "ms": 42.70828887820244,
+  "peak_mb": 1652.2578125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x256/tt-step": {
+  "bars": 1,
+  "ms": 1084.6168771386147,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/flash-ph": {
+  "at": [
+   1795544320,
+   1795544368
+  ],
+  "bars": 3,
+  "ms": 7613.601431250572,
+  "others cpus": 0.29,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/gph": {
+  "at": [
+   1795546106,
+   1795546115
+  ],
+  "bars": 3,
+  "ms": 1227.156575769186,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/gph-collapse": {
+  "bars": 3,
+  "ms": 7354.422532021999,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/gph-step": {
+  "bars": 3,
+  "ms": 1292.272187769413,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/jax": {
+  "at": [
+   1795537844,
+   1795537849
+  ],
+  "bars": 3,
+  "ms": 36.508459597826004,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/jax-jit-step": {
+  "at": [
+   1795538842,
+   1795538848
+  ],
+  "bars": 3,
+  "ms": 35.317759960889816,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/jax-step": {
+  "at": [
+   1795538265,
+   1795538269
+  ],
+  "bars": 3,
+  "ms": 48.619721084833145,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/ripser": {
+  "bars": 3,
+  "ms": 6737.9453629255295,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/ripser++": {
+  "at": [
+   1795545272,
+   1795545279
+  ],
+  "bars": 3,
+  "ms": 1274.0568444132805,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/torch": {
+  "at": [
+   1795537241,
+   1795537242
+  ],
+  "bars": 3,
+  "ms": 80.18887788057327,
+  "peak_mb": 2714.48095703125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/torch-step": {
+  "at": [
+   1795537313,
+   1795537315
+  ],
+  "bars": 3,
+  "ms": 80.89884370565414,
+  "peak_mb": 2714.48486328125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x320/tt-step": {
+  "bars": 3,
+  "ms": 1300.741147249937,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x512/flash-ph": {
+  "at": [
+   1795544367,
+   1795544461
+  ],
+  "bars": 5,
+  "ms": 38983.46868902445,
+  "others cpus": 0.28,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x512/gph": {
+  "at": [
+   1795546114,
+   1795546150
+  ],
+  "bars": 5,
+  "ms": 15449.06810671091,
+  "others cpus": 0.38,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x512/jax": {
+  "at": [
+   1795537848,
+   1795537853
+  ],
+  "bars": 5,
+  "ms": 174.82129111886024,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x512/jax-jit-step": {
+  "at": [
+   1795538847,
+   1795538854
+  ],
+  "bars": 5,
+  "ms": 181.63011595606804,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x512/jax-step": {
+  "at": [
+   1795538268,
+   1795538272
+  ],
+  "bars": 5,
+  "ms": 191.9328272342682,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x512/ripser++": {
+  "at": [
+   1795545279,
+   1795545328
+  ],
+  "bars": 5,
+  "ms": 15770.942974835634,
+  "others cpus": 0.45,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x512/torch": {
+  "at": [
+   1795537241,
+   1795537244
+  ],
+  "bars": 5,
+  "ms": 392.35201478004456,
+  "peak_mb": 4373.23828125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x512/torch-step": {
+  "at": [
+   1795537314,
+   1795537316
+  ],
+  "bars": 5,
+  "ms": 393.14916357398033,
+  "peak_mb": 4373.244140625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/flash-ph": {
+  "at": [
+   1795544172,
+   1795544194
+  ],
+  "bars": 1,
+  "ms": 50.89960619807243,
+  "others cpus": 0.31,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/gph": {
+  "at": [
+   1795546083,
+   1795546088
+  ],
+  "bars": 1,
+  "ms": 4.970598965883255,
+  "others cpus": 0.12,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/gph-collapse": {
+  "bars": 1,
+  "ms": 27.058947831392288,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/gph-step": {
+  "bars": 1,
+  "ms": 5.502726882696152,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/jax": {
+  "at": [
+   1795537831,
+   1795537836
+  ],
+  "bars": 1,
+  "ms": 5.495954304933548,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/jax-jit-step": {
+  "at": [
+   1795538823,
+   1795538829
+  ],
+  "bars": 1,
+  "ms": 2.732709050178528,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/jax-step": {
+  "at": [
+   1795538257,
+   1795538260
+  ],
+  "bars": 1,
+  "ms": 15.568945556879044,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/ripser": {
+  "bars": 1,
+  "ms": 28.53505313396454,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/ripser++": {
+  "at": [
+   1795545260,
+   1795545262
+  ],
+  "bars": 1,
+  "ms": 7.158748805522919,
+  "others cpus": 0.05,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/torch": {
+  "at": [
+   1795537240,
+   1795537241
+  ],
+  "bars": 1,
+  "ms": 9.06037911772728,
+  "peak_mb": 44.23583984375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/torch-step": {
+  "at": [
+   1795537313,
+   1795537314
+  ],
+  "bars": 1,
+  "ms": 9.914170950651169,
+  "peak_mb": 44.23681640625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x64/tt-step": {
+  "bars": 1,
+  "ms": 5.877189338207245,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x768/flash-ph": {
+  "at": [
+   1795544460,
+   1795544582
+  ],
+  "others cpus": 0.28,
+  "status": "stopped after 120 s"
+ },
+ "single/sphere/H2/1x768/gph": {
+  "at": [
+   1795546149,
+   1795546233
+  ],
+  "bars": 10,
+  "ms": 78948.10490310192,
+  "others cpus": 0.37,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x768/jax": {
+  "at": [
+   1795537852,
+   1795537863
+  ],
+  "bars": 10,
+  "ms": 853.0257977545261,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x768/jax-jit-step": {
+  "at": [
+   1795538853,
+   1795538864
+  ],
+  "bars": 10,
+  "ms": 878.9658360183239,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x768/jax-step": {
+  "at": [
+   1795538271,
+   1795538281
+  ],
+  "bars": 10,
+  "ms": 893.6625495553017,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x768/ripser++": {
+  "at": [
+   1795545328,
+   1795545449
+  ],
+  "others cpus": 0.32,
+  "status": "stopped after 120 s"
+ },
+ "single/sphere/H2/1x768/torch": {
+  "at": [
+   1795537243,
+   1795537255
+  ],
+  "bars": 10,
+  "ms": 2802.735358476639,
+  "peak_mb": 6784.91748046875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/sphere/H2/1x768/torch-step": {
+  "at": [
+   1795537315,
+   1795537328
+  ],
+  "bars": 10,
+  "ms": 2806.3891045749187,
+  "peak_mb": 6784.92626953125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/flash-ph": {
+  "at": [
+   1795543681,
+   1795543694
+  ],
+  "bars": 1023,
+  "ms": 8.092936128377914,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/gph": {
+  "at": [
+   1795545762,
+   1795545767
+  ],
+  "bars": 1023,
+  "ms": 37.23996877670288,
+  "others cpus": 0.11,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/gph-step": {
+  "bars": 680,
+  "ms": 25.926340371370316,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/jax": {
+  "at": [
+   1795537509,
+   1795537510
+  ],
+  "bars": 1023,
+  "ms": 0.8718706667423248,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/jax-jit-step": {
+  "at": [
+   1795538494,
+   1795538496
+  ],
+  "bars": 1023,
+  "ms": 0.9271018207073212,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/jax-step": {
+  "at": [
+   1795538018,
+   1795538020
+  ],
+  "bars": 1023,
+  "ms": 8.07005912065506,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/ripser": {
+  "bars": 1023,
+  "ms": 194.0225586295128,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/ripser++": {
+  "at": [
+   1795544893,
+   1795544894
+  ],
+  "others cpus": 0.03,
+  "status": "unsupported: ripserplusplus crashes with --dim 0 (core dump, 200 points)"
+ },
+ "single/square/H0/1x1024/torch": {
+  "at": [
+   1795537203,
+   1795537204
+  ],
+  "bars": 1023,
+  "ms": 5.970191210508347,
+  "peak_mb": 22.09814453125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/torch-step": {
+  "at": [
+   1795537281,
+   1795537282
+  ],
+  "bars": 1023,
+  "ms": 6.91305473446846,
+  "peak_mb": 22.10595703125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x1024/tt-step": {
+  "bars": 680,
+  "ms": 28.03598716855049,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/flash-ph": {
+  "at": [
+   1795543693,
+   1795543706
+  ],
+  "bars": 2047,
+  "ms": 20.062431693077087,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/gph": {
+  "at": [
+   1795545766,
+   1795545771
+  ],
+  "bars": 2047,
+  "ms": 145.34297958016396,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/gph-step": {
+  "bars": 898,
+  "ms": 111.75030469894409,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/jax": {
+  "at": [
+   1795537509,
+   1795537511
+  ],
+  "bars": 2047,
+  "ms": 0.9643286466598511,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/jax-jit-step": {
+  "at": [
+   1795538495,
+   1795538496
+  ],
+  "bars": 2047,
+  "ms": 1.033499836921692,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/jax-step": {
+  "at": [
+   1795538019,
+   1795538020
+  ],
+  "bars": 2047,
+  "ms": 8.063189685344696,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/ripser": {
+  "bars": 2047,
+  "ms": 849.1902910172939,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/torch": {
+  "at": [
+   1795537203,
+   1795537204
+  ],
+  "bars": 2047,
+  "ms": 6.041470915079117,
+  "peak_mb": 88.19482421875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/torch-step": {
+  "at": [
+   1795537281,
+   1795537282
+  ],
+  "bars": 2047,
+  "ms": 6.9252438843250275,
+  "peak_mb": 88.21044921875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x2048/tt-step": {
+  "bars": 898,
+  "ms": 115.6318224966526,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/flash-ph": {
+  "at": [
+   1795543705,
+   1795543719
+  ],
+  "bars": 4095,
+  "ms": 50.7085844874382,
+  "others cpus": 0.29,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/gph": {
+  "at": [
+   1795545770,
+   1795545777
+  ],
+  "bars": 4095,
+  "ms": 628.2402873039246,
+  "others cpus": 0.51,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/gph-step": {
+  "bars": 997,
+  "ms": 492.2100603580475,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/jax": {
+  "at": [
+   1795537510,
+   1795537511
+  ],
+  "bars": 4095,
+  "ms": 1.7345845699310303,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/jax-jit-step": {
+  "at": [
+   1795538500,
+   1795538502
+  ],
+  "bars": 4095,
+  "ms": 1.6679055988788605,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/jax-step": {
+  "at": [
+   1795538020,
+   1795538021
+  ],
+  "bars": 4095,
+  "ms": 8.082222193479538,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/ripser": {
+  "bars": 4095,
+  "ms": 3770.6459760665894,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/torch": {
+  "at": [
+   1795537203,
+   1795537204
+  ],
+  "bars": 4095,
+  "ms": 7.591329514980316,
+  "peak_mb": 352.38818359375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/torch-step": {
+  "at": [
+   1795537281,
+   1795537282
+  ],
+  "bars": 4095,
+  "ms": 8.486282080411911,
+  "peak_mb": 352.41943359375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x4096/tt-step": {
+  "bars": 997,
+  "ms": 502.33618542551994,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/flash-ph": {
+  "at": [
+   1795543718,
+   1795543733
+  ],
+  "bars": 8191,
+  "ms": 194.04730945825577,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/gph": {
+  "at": [
+   1795545776,
+   1795545790
+  ],
+  "bars": 8191,
+  "ms": 2916.1899276077747,
+  "others cpus": 0.32,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/gph-step": {
+  "bars": 1045,
+  "ms": 2109.265424311161,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/jax": {
+  "at": [
+   1795537510,
+   1795537511
+  ],
+  "bars": 8191,
+  "ms": 4.863254725933075,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/jax-jit-step": {
+  "at": [
+   1795538504,
+   1795538505
+  ],
+  "bars": 8191,
+  "ms": 4.5134536921978,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/jax-step": {
+  "at": [
+   1795538020,
+   1795538021
+  ],
+  "bars": 8191,
+  "ms": 8.32642987370491,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/ripser": {
+  "bars": 8191,
+  "ms": 17104.363225400448,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/torch": {
+  "at": [
+   1795537203,
+   1795537204
+  ],
+  "bars": 8191,
+  "ms": 18.48277449607849,
+  "peak_mb": 1408.77490234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/torch-step": {
+  "at": [
+   1795537281,
+   1795537282
+  ],
+  "bars": 8191,
+  "ms": 19.419360905885696,
+  "peak_mb": 1408.83740234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H0/1x8192/tt-step": {
+  "bars": 1045,
+  "ms": 2098.4106063842773,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/gph": {
+  "at": [
+   1795545965,
+   1795545971
+  ],
+  "bars": 261,
+  "ms": 218.52121502161026,
+  "others cpus": 0.29,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/gph-collapse": {
+  "bars": 261,
+  "ms": 2789.752174168825,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/gph-step": {
+  "bars": 252,
+  "ms": 214.23349529504776,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/jax": {
+  "at": [
+   1795537683,
+   1795537692
+  ],
+  "bars": 261,
+  "ms": 3.81629541516304,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/jax-jit-step": {
+  "at": [
+   1795538679,
+   1795538690
+  ],
+  "bars": 261,
+  "ms": 2.819288522005081,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/jax-step": {
+  "at": [
+   1795538143,
+   1795538152
+  ],
+  "bars": 261,
+  "ms": 12.330025434494019,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/ripser": {
+  "bars": 261,
+  "ms": 632.7263191342354,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/ripser++": {
+  "at": [
+   1795545113,
+   1795545116
+  ],
+  "bars": 261,
+  "ms": 151.247326284647,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/torch": {
+  "at": [
+   1795537222,
+   1795537223
+  ],
+  "bars": 261,
+  "ms": 30.29739484190941,
+  "peak_mb": 85.04345703125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/torch-step": {
+  "at": [
+   1795537295,
+   1795537296
+  ],
+  "bars": 261,
+  "ms": 31.19172528386116,
+  "peak_mb": 85.05126953125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x1024/tt-step": {
+  "bars": 252,
+  "ms": 216.31593629717827,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/gph": {
+  "at": [
+   1795545970,
+   1795545979
+  ],
+  "bars": 538,
+  "ms": 1136.937916278839,
+  "others cpus": 0.42,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/gph-collapse": {
+  "bars": 538,
+  "ms": 20764.490745961666,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/gph-step": {
+  "bars": 482,
+  "ms": 857.393279671669,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/jax": {
+  "at": [
+   1795537691,
+   1795537703
+  ],
+  "bars": 538,
+  "ms": 6.260883063077927,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/jax-jit-step": {
+  "at": [
+   1795538689,
+   1795538702
+  ],
+  "bars": 538,
+  "ms": 5.173448473215103,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/jax-step": {
+  "at": [
+   1795538151,
+   1795538162
+  ],
+  "bars": 538,
+  "ms": 15.012096613645554,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/ripser": {
+  "bars": 538,
+  "ms": 3142.8252533078194,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/ripser++": {
+  "at": [
+   1795545115,
+   1795545121
+  ],
+  "bars": 538,
+  "ms": 702.6172205805779,
+  "others cpus": 0.19,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/torch": {
+  "at": [
+   1795537222,
+   1795537223
+  ],
+  "bars": 538,
+  "ms": 33.81890431046486,
+  "peak_mb": 353.041015625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/torch-step": {
+  "at": [
+   1795537295,
+   1795537296
+  ],
+  "bars": 538,
+  "ms": 34.65104475617409,
+  "peak_mb": 353.056640625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x2048/tt-step": {
+  "bars": 482,
+  "ms": 883.5955783724785,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/flash-ph": {
+  "at": [
+   1795543788,
+   1795543804
+  ],
+  "bars": 53,
+  "ms": 15.593428164720535,
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/gph": {
+  "at": [
+   1795545957,
+   1795545962
+  ],
+  "bars": 53,
+  "ms": 10.42230799794197,
+  "others cpus": 0.14,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/gph-collapse": {
+  "bars": 53,
+  "ms": 47.21781238913536,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/gph-step": {
+  "bars": 54,
+  "ms": 10.854169726371765,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/jax": {
+  "at": [
+   1795537662,
+   1795537667
+  ],
+  "bars": 53,
+  "ms": 2.9977262020111084,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/jax-jit-step": {
+  "at": [
+   1795538656,
+   1795538662
+  ],
+  "bars": 53,
+  "ms": 2.1025650203227997,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/jax-step": {
+  "at": [
+   1795538124,
+   1795538130
+  ],
+  "bars": 53,
+  "ms": 11.55000552535057,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/ripser": {
+  "bars": 53,
+  "ms": 28.534777462482452,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/ripser++": {
+  "at": [
+   1795545110,
+   1795545112
+  ],
+  "bars": 53,
+  "ms": 12.350652366876602,
+  "others cpus": 1.15,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/torch": {
+  "at": [
+   1795537222,
+   1795537223
+  ],
+  "bars": 53,
+  "ms": 9.160887449979782,
+  "peak_mb": 72.357421875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/torch-step": {
+  "at": [
+   1795537295,
+   1795537296
+  ],
+  "bars": 53,
+  "ms": 10.085821151733398,
+  "peak_mb": 72.359375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x256/tt-step": {
+  "bars": 54,
+  "ms": 11.301558464765549,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/gph": {
+  "at": [
+   1795545978,
+   1795545994
+  ],
+  "bars": 1088,
+  "ms": 3635.049618780613,
+  "others cpus": 0.35,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/gph-collapse": {
+  "status": "stopped after 120 s"
+ },
+ "single/square/H1/1x4096/gph-step": {
+  "bars": 832,
+  "ms": 4412.045519798994,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/jax": {
+  "at": [
+   1795537702,
+   1795537708
+  ],
+  "bars": 1088,
+  "ms": 15.57663083076477,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/jax-jit-step": {
+  "at": [
+   1795538701,
+   1795538709
+  ],
+  "bars": 1088,
+  "ms": 14.610283076763153,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/jax-step": {
+  "at": [
+   1795538162,
+   1795538166
+  ],
+  "bars": 1088,
+  "ms": 24.21346679329872,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/ripser": {
+  "bars": 1088,
+  "ms": 14040.143072605133,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/ripser++": {
+  "at": [
+   1795545120,
+   1795545136
+  ],
+  "bars": 1088,
+  "ms": 3135.5248913168907,
+  "others cpus": 0.38,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/torch": {
+  "at": [
+   1795537222,
+   1795537223
+  ],
+  "bars": 1088,
+  "ms": 30.078701674938202,
+  "peak_mb": 926.626953125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/torch-step": {
+  "at": [
+   1795537295,
+   1795537296
+  ],
+  "bars": 1088,
+  "ms": 30.843254178762436,
+  "peak_mb": 926.658203125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x4096/tt-step": {
+  "bars": 832,
+  "ms": 4061.8110820651054,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/flash-ph": {
+  "at": [
+   1795543804,
+   1795543817
+  ],
+  "others cpus": 0.27,
+  "status": "error: ValueError: Triangle count 10862789 exceeds max_triangles=10000000. Reduce max_edge_length or increase max_triangles."
+ },
+ "single/square/H1/1x512/gph": {
+  "at": [
+   1795545961,
+   1795545966
+  ],
+  "bars": 118,
+  "ms": 45.205190777778625,
+  "others cpus": 0.55,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/gph-collapse": {
+  "bars": 118,
+  "ms": 360.5007268488407,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/gph-step": {
+  "bars": 120,
+  "ms": 43.29194128513336,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/jax": {
+  "at": [
+   1795537666,
+   1795537684
+  ],
+  "bars": 118,
+  "ms": 3.2840892672538757,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/jax-jit-step": {
+  "at": [
+   1795538661,
+   1795538680
+  ],
+  "bars": 118,
+  "ms": 2.2985823452472687,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/jax-step": {
+  "at": [
+   1795538129,
+   1795538144
+  ],
+  "bars": 118,
+  "ms": 11.913146823644638,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/ripser": {
+  "bars": 118,
+  "ms": 133.54596495628357,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/ripser++": {
+  "at": [
+   1795545111,
+   1795545114
+  ],
+  "bars": 118,
+  "ms": 41.277747601270676,
+  "others cpus": 0.02,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/torch": {
+  "at": [
+   1795537222,
+   1795537223
+  ],
+  "bars": 118,
+  "ms": 27.051188051700592,
+  "peak_mb": 45.92236328125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/torch-step": {
+  "at": [
+   1795537295,
+   1795537296
+  ],
+  "bars": 118,
+  "ms": 27.888718992471695,
+  "peak_mb": 45.92626953125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x512/tt-step": {
+  "bars": 120,
+  "ms": 45.03549635410309,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/gph": {
+  "at": [
+   1795545993,
+   1795546035
+  ],
+  "bars": 2183,
+  "ms": 18941.3875117898,
+  "others cpus": 0.36,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/gph-step": {
+  "bars": 1268,
+  "ms": 21590.708758682013,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/jax": {
+  "at": [
+   1795537707,
+   1795537745
+  ],
+  "bars": 2183,
+  "ms": 59.48091298341751,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/jax-jit-step": {
+  "at": [
+   1795538708,
+   1795538750
+  ],
+  "bars": 2183,
+  "ms": 57.27217718958855,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/jax-step": {
+  "at": [
+   1795538166,
+   1795538203
+  ],
+  "bars": 2183,
+  "ms": 68.65746155381203,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/ripser": {
+  "bars": 2183,
+  "ms": 66466.61855652928,
+  "runs": 1,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/ripser++": {
+  "at": [
+   1795545135,
+   1795545188
+  ],
+  "bars": 2183,
+  "ms": 16595.786575227976,
+  "others cpus": 0.28,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/torch": {
+  "at": [
+   1795537223,
+   1795537224
+  ],
+  "bars": 2183,
+  "ms": 94.97702866792679,
+  "peak_mb": 4130.08056640625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/torch-step": {
+  "at": [
+   1795537296,
+   1795537297
+  ],
+  "bars": 2183,
+  "ms": 95.20211443305016,
+  "peak_mb": 4130.14306640625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H1/1x8192/tt-step": {
+  "bars": 1268,
+  "ms": 20836.497128009796,
+  "runs": 2,
+  "status": "ok"
+ },
+ "single/square/H2/1x1024/flash-ph": {
+  "at": [
+   1795544704,
+   1795544732
+  ],
+  "bars": 1,
+  "ms": 2768.104523420334,
+  "others cpus": 0.31,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x1024/gph": {
+  "at": [
+   1795546386,
+   1795546397
+  ],
+  "bars": 1,
+  "ms": 1878.7026852369308,
+  "others cpus": 0.4,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x1024/jax": {
+  "at": [
+   1795537913,
+   1795537922
+  ],
+  "bars": 1,
+  "ms": 230.65218329429626,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x1024/jax-jit-step": {
+  "at": [
+   1795538909,
+   1795538915
+  ],
+  "bars": 1,
+  "ms": 204.4205777347088,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x1024/jax-step": {
+  "at": [
+   1795538326,
+   1795538332
+  ],
+  "bars": 1,
+  "ms": 238.90238627791405,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x1024/ripser++": {
+  "at": [
+   1795545466,
+   1795545478
+  ],
+  "bars": 1,
+  "ms": 2323.6037641763687,
+  "others cpus": 0.34,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x1024/torch": {
+  "at": [
+   1795537273,
+   1795537274
+  ],
+  "bars": 1,
+  "ms": 141.86430722475052,
+  "peak_mb": 406.76611328125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x1024/torch-step": {
+  "at": [
+   1795537345,
+   1795537346
+  ],
+  "bars": 1,
+  "ms": 142.46460422873497,
+  "peak_mb": 406.77392578125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/flash-ph": {
+  "at": [
+   1795544598,
+   1795544615
+  ],
+  "bars": 0,
+  "ms": 18.74510943889618,
+  "others cpus": 0.32,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/gph": {
+  "at": [
+   1795546357,
+   1795546362
+  ],
+  "bars": 0,
+  "ms": 6.615079939365387,
+  "others cpus": 0.51,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/gph-collapse": {
+  "bars": 0,
+  "ms": 8.836746215820312,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/gph-step": {
+  "bars": 0,
+  "ms": 8.03588330745697,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/jax": {
+  "at": [
+   1795537890,
+   1795537896
+  ],
+  "bars": 0,
+  "ms": 5.887970328330994,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/jax-jit-step": {
+  "at": [
+   1795538890,
+   1795538894
+  ],
+  "bars": 0,
+  "ms": 3.0691958963871,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/jax-step": {
+  "at": [
+   1795538307,
+   1795538311
+  ],
+  "bars": 0,
+  "ms": 16.474101692438126,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/ripser": {
+  "bars": 0,
+  "ms": 134.07574966549873,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/ripser++": {
+  "at": [
+   1795545450,
+   1795545453
+  ],
+  "bars": 0,
+  "ms": 12.599457055330276,
+  "others cpus": 0.02,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/torch": {
+  "at": [
+   1795537272,
+   1795537273
+  ],
+  "bars": 0,
+  "ms": 7.390893995761871,
+  "peak_mb": 35.212890625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/torch-step": {
+  "at": [
+   1795537344,
+   1795537345
+  ],
+  "bars": 0,
+  "ms": 7.963016629219055,
+  "peak_mb": 35.2138671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x128/tt-step": {
+  "bars": 0,
+  "ms": 8.616182953119278,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/flash-ph": {
+  "at": [
+   1795544614,
+   1795544631
+  ],
+  "bars": 0,
+  "ms": 32.03945606946945,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/gph": {
+  "at": [
+   1795546361,
+   1795546367
+  ],
+  "bars": 0,
+  "ms": 15.978846698999405,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/gph-collapse": {
+  "bars": 0,
+  "ms": 21.27492055296898,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/gph-step": {
+  "bars": 0,
+  "ms": 25.07053315639496,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/jax": {
+  "at": [
+   1795537895,
+   1795537899
+  ],
+  "bars": 0,
+  "ms": 8.416678756475449,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/jax-jit-step": {
+  "at": [
+   1795538893,
+   1795538898
+  ],
+  "bars": 0,
+  "ms": 5.326293408870697,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/jax-step": {
+  "at": [
+   1795538311,
+   1795538315
+  ],
+  "bars": 0,
+  "ms": 18.98309215903282,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/ripser": {
+  "bars": 0,
+  "ms": 442.1698786318302,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/ripser++": {
+  "at": [
+   1795545452,
+   1795545454
+  ],
+  "bars": 0,
+  "ms": 23.939479142427444,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/torch": {
+  "at": [
+   1795537272,
+   1795537273
+  ],
+  "bars": 0,
+  "ms": 7.951635867357254,
+  "peak_mb": 113.5888671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/torch-step": {
+  "at": [
+   1795537344,
+   1795537345
+  ],
+  "bars": 0,
+  "ms": 8.523333817720413,
+  "peak_mb": 113.59033203125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x192/tt-step": {
+  "bars": 0,
+  "ms": 22.913165390491486,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/flash-ph": {
+  "at": [
+   1795544632,
+   1795544650
+  ],
+  "bars": 0,
+  "ms": 57.488247752189636,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/gph": {
+  "at": [
+   1795546366,
+   1795546371
+  ],
+  "bars": 0,
+  "ms": 32.120462507009506,
+  "others cpus": 0.69,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/gph-collapse": {
+  "bars": 0,
+  "ms": 49.03053119778633,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/gph-step": {
+  "bars": 0,
+  "ms": 49.887459725141525,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/jax": {
+  "at": [
+   1795537898,
+   1795537902
+  ],
+  "bars": 0,
+  "ms": 9.86902043223381,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/jax-jit-step": {
+  "at": [
+   1795538897,
+   1795538901
+  ],
+  "bars": 0,
+  "ms": 6.759658455848694,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/jax-step": {
+  "at": [
+   1795538314,
+   1795538317
+  ],
+  "bars": 0,
+  "ms": 20.45866847038269,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/ripser": {
+  "bars": 0,
+  "ms": 1129.1322596371174,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/ripser++": {
+  "at": [
+   1795545454,
+   1795545456
+  ],
+  "bars": 0,
+  "ms": 46.88892140984535,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/torch": {
+  "at": [
+   1795537272,
+   1795537273
+  ],
+  "bars": 0,
+  "ms": 10.031331330537796,
+  "peak_mb": 251.5302734375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/torch-step": {
+  "at": [
+   1795537344,
+   1795537345
+  ],
+  "bars": 0,
+  "ms": 10.56743785738945,
+  "peak_mb": 251.5322265625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x256/tt-step": {
+  "bars": 0,
+  "ms": 51.92721635103226,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/flash-ph": {
+  "at": [
+   1795544649,
+   1795544666
+  ],
+  "bars": 0,
+  "ms": 99.92563724517822,
+  "others cpus": 0.31,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/gph": {
+  "at": [
+   1795546370,
+   1795546375
+  ],
+  "bars": 0,
+  "ms": 55.565446615219116,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/gph-collapse": {
+  "bars": 0,
+  "ms": 90.98213538527489,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/gph-step": {
+  "bars": 0,
+  "ms": 84.323700517416,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/jax": {
+  "at": [
+   1795537902,
+   1795537905
+  ],
+  "bars": 0,
+  "ms": 11.423811316490173,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/jax-jit-step": {
+  "at": [
+   1795538900,
+   1795538904
+  ],
+  "bars": 0,
+  "ms": 8.204717189073563,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/jax-step": {
+  "at": [
+   1795538316,
+   1795538320
+  ],
+  "bars": 0,
+  "ms": 22.308483719825745,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/ripser": {
+  "bars": 0,
+  "ms": 2235.8091101050377,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/ripser++": {
+  "at": [
+   1795545455,
+   1795545458
+  ],
+  "bars": 0,
+  "ms": 73.94866272807121,
+  "others cpus": 0.44,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/torch": {
+  "at": [
+   1795537272,
+   1795537273
+  ],
+  "bars": 0,
+  "ms": 13.330668210983276,
+  "peak_mb": 273.21630859375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/torch-step": {
+  "at": [
+   1795537344,
+   1795537345
+  ],
+  "bars": 0,
+  "ms": 13.933368027210236,
+  "peak_mb": 273.21875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x320/tt-step": {
+  "bars": 0,
+  "ms": 86.45731955766678,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x512/flash-ph": {
+  "at": [
+   1795544665,
+   1795544684
+  ],
+  "bars": 1,
+  "ms": 362.53486946225166,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x512/gph": {
+  "at": [
+   1795546375,
+   1795546380
+  ],
+  "bars": 1,
+  "ms": 259.3576908111572,
+  "others cpus": 0.19,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x512/jax": {
+  "at": [
+   1795537904,
+   1795537909
+  ],
+  "bars": 1,
+  "ms": 28.69296818971634,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x512/jax-jit-step": {
+  "at": [
+   1795538903,
+   1795538906
+  ],
+  "bars": 1,
+  "ms": 25.517147034406662,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x512/jax-step": {
+  "at": [
+   1795538319,
+   1795538323
+  ],
+  "bars": 1,
+  "ms": 39.44499045610428,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x512/ripser++": {
+  "at": [
+   1795545458,
+   1795545461
+  ],
+  "bars": 1,
+  "ms": 258.64188373088837,
+  "others cpus": 0.31,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x512/torch": {
+  "at": [
+   1795537272,
+   1795537273
+  ],
+  "bars": 1,
+  "ms": 31.3018336892128,
+  "peak_mb": 1021.55224609375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x512/torch-step": {
+  "at": [
+   1795537344,
+   1795537345
+  ],
+  "bars": 1,
+  "ms": 32.24355727434158,
+  "peak_mb": 1021.55615234375,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/flash-ph": {
+  "at": [
+   1795544581,
+   1795544599
+  ],
+  "bars": 0,
+  "ms": 12.847501784563065,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/gph": {
+  "at": [
+   1795546352,
+   1795546358
+  ],
+  "bars": 0,
+  "ms": 2.3685991764068604,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/gph-collapse": {
+  "bars": 0,
+  "ms": 2.1898485720157623,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/gph-step": {
+  "bars": 0,
+  "ms": 2.888765186071396,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/jax": {
+  "at": [
+   1795537887,
+   1795537891
+  ],
+  "bars": 0,
+  "ms": 5.1805004477500916,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/jax-jit-step": {
+  "at": [
+   1795538887,
+   1795538891
+  ],
+  "bars": 0,
+  "ms": 2.5179684162139893,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/jax-step": {
+  "at": [
+   1795538304,
+   1795538308
+  ],
+  "bars": 0,
+  "ms": 16.095466911792755,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/ripser": {
+  "bars": 0,
+  "ms": 14.155685901641846,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/ripser++": {
+  "at": [
+   1795545448,
+   1795545451
+  ],
+  "bars": 0,
+  "ms": 4.951033741235733,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/torch": {
+  "at": [
+   1795537271,
+   1795537272
+  ],
+  "bars": 0,
+  "ms": 7.028020918369293,
+  "peak_mb": 4.15087890625,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/torch-step": {
+  "at": [
+   1795537344,
+   1795537345
+  ],
+  "bars": 0,
+  "ms": 7.610902190208435,
+  "peak_mb": 4.1513671875,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x64/tt-step": {
+  "bars": 0,
+  "ms": 3.397483378648758,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x768/flash-ph": {
+  "at": [
+   1795544683,
+   1795544704
+  ],
+  "bars": 1,
+  "ms": 1153.3101424574852,
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x768/gph": {
+  "at": [
+   1795546379,
+   1795546387
+  ],
+  "bars": 1,
+  "ms": 776.3830944895744,
+  "others cpus": 0.52,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x768/jax": {
+  "at": [
+   1795537908,
+   1795537914
+  ],
+  "bars": 1,
+  "ms": 88.47461640834808,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x768/jax-jit-step": {
+  "at": [
+   1795538905,
+   1795538909
+  ],
+  "bars": 1,
+  "ms": 84.15551856160164,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x768/jax-step": {
+  "at": [
+   1795538322,
+   1795538327
+  ],
+  "bars": 1,
+  "ms": 99.14188832044601,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x768/ripser++": {
+  "at": [
+   1795545460,
+   1795545467
+  ],
+  "bars": 1,
+  "ms": 943.0261850357056,
+  "others cpus": 0.18,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x768/torch": {
+  "at": [
+   1795537272,
+   1795537273
+  ],
+  "bars": 1,
+  "ms": 81.96772634983063,
+  "peak_mb": 326.55078125,
+  "runs": 3,
+  "status": "ok"
+ },
+ "single/square/H2/1x768/torch-step": {
+  "at": [
+   1795537344,
+   1795537346
+  ],
+  "bars": 1,
+  "ms": 82.75159820914268,
+  "peak_mb": 326.556640625,
+  "runs": 3,
+  "status": "ok"
+ }
+}

@@ -1,0 +1,36 @@
+name: NVIDIA checks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernels:
+    if: github.ref == 'refs/heads/main' && vars.NVIDIA_RUNNER != ''
+    uses: ./.github/workflows/kernels.yml
+  regression:
+    needs: kernels
+    runs-on: ${{ vars.NVIDIA_RUNNER }}
+    timeout-minutes: 40
+    env:
+      XLA_PYTHON_CLIENT_PREALLOCATE: "false"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist
+      - name: Verify both installed CUDA paths on a fresh Linux GPU runner
+        run: |
+          nvidia-smi
+          (cd dist && sha256sum -c SHA256SUMS)
+          python3.12 -m venv "$RUNNER_TEMP/test-env"
+          source "$RUNNER_TEMP/test-env/bin/activate"
+          python -m pip install torch "jax[cuda13]==0.12.2" pytest giotto-ph dist/flashtda-*.whl dist/*+jaxlib.0.12.2-*.whl
+          python -I tests/check_inference.py torch
+          python -I tests/check_inference.py jax --require-addon
+          python -I -m pytest -q -rs tests/test_cuda_smoke.py tests/test_endpoint_cuda.py tests/test_prepared.py \
+            tests/test_parallel_retry.py tests/test_h1_counts.py tests/test_h2_counts.py --junitxml=results.xml
+          python -c 'import xml.etree.ElementTree as ET; assert not ET.parse("results.xml").findall(".//skipped")'

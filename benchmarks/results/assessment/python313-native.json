@@ -1,0 +1,40 @@
+{
+  "device": "cpu",
+  "seed": 17,
+  "runs": 5,
+  "steps": 50,
+  "large": false,
+  "versions": {
+    "jax": "0.12.2"
+  },
+  "cells": {
+    "embedding/jax": {
+      "route": "jax-jit",
+      "shape": [
+        24,
+        8
+      ],
+      "first_ms": 603.0126580008073,
+      "median_ms": 0.1479599995946046,
+      "p95_ms": 0.23073920092429034,
+      "value": 10.834293365478516,
+      "last_value": 10.299896240234375,
+      "live_bytes": []
+    },
+    "attention/jax": {
+      "route": "jax",
+      "shape": [
+        32,
+        32
+      ],
+      "first_ms": 9822.237183998368,
+      "median_ms": 12.488869000662817,
+      "p95_ms": 15.92396480118623,
+      "value": [
+        0.9396601319313049,
+        15.0
+      ]
+    }
+  },
+  "complete": true
+}

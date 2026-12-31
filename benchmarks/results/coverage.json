@@ -1,0 +1,820 @@
+{
+ "coverage/clouds H1, cutoff/circle 1024": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 1023,
+    "equal": true,
+    "jax equal": true,
+    "ms": 14.06189426779747
+   },
+   "H1": {
+    "bars": 655,
+    "equal": true,
+    "jax equal": true,
+    "ms": 84.43973585963249
+   }
+  },
+  "ms": 98.50163012742996,
+  "peak GB": 0.11713790893554688,
+  "points": 1024,
+  "reference ms": 105.85489496588707
+ },
+ "coverage/clouds H1, cutoff/circle 2048": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 2047,
+    "equal": true,
+    "jax equal": true,
+    "ms": 17.483152449131012
+   },
+   "H1": {
+    "bars": 1559,
+    "equal": true,
+    "jax equal": true,
+    "ms": 274.77534487843513
+   }
+  },
+  "ms": 292.25849732756615,
+  "peak GB": 0.47336387634277344,
+  "points": 2048,
+  "reference ms": 385.36180183291435
+ },
+ "coverage/clouds H1, cutoff/circle 4096": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 4095,
+    "equal": true,
+    "ms": 27.6486799120903
+   },
+   "H1": {
+    "bars": 3916,
+    "equal": true,
+    "ms": 458.41387286782265
+   }
+  },
+  "ms": 486.06255277991295,
+  "peak GB": 1.256077766418457,
+  "points": 4096,
+  "reference ms": 1707.1068324148655
+ },
+ "coverage/clouds H1, cutoff/gaussian 1024": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 1011,
+    "equal": true,
+    "jax equal": true,
+    "ms": 14.858394861221313
+   },
+   "H1": {
+    "bars": 1235,
+    "equal": true,
+    "jax equal": true,
+    "ms": 107.69115760922432
+   }
+  },
+  "ms": 122.54955247044563,
+  "peak GB": 0.19282960891723633,
+  "points": 1024,
+  "reference ms": 129.38092276453972
+ },
+ "coverage/clouds H1, cutoff/gaussian 2048": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 2032,
+    "equal": true,
+    "jax equal": true,
+    "ms": 15.09978249669075
+   },
+   "H1": {
+    "bars": 2830,
+    "equal": true,
+    "jax equal": true,
+    "ms": 202.48639211058617
+   }
+  },
+  "ms": 217.58617460727692,
+  "peak GB": 0.7167463302612305,
+  "points": 2048,
+  "reference ms": 462.0625451207161
+ },
+ "coverage/clouds H1, cutoff/gaussian 4096": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 4084,
+    "equal": true,
+    "ms": 24.723783135414124
+   },
+   "H1": {
+    "bars": 6428,
+    "equal": true,
+    "ms": 392.58765801787376
+   }
+  },
+  "ms": 417.3114411532879,
+  "peak GB": 1.6462268829345703,
+  "points": 4096,
+  "reference ms": 2070.173978805542
+ },
+ "coverage/clouds H1/1024": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 1023,
+    "equal": true,
+    "jax equal": true,
+    "ms": 15.555817633867264
+   },
+   "H1": {
+    "bars": 1305,
+    "equal": true,
+    "jax equal": true,
+    "ms": 275.63516050577164
+   }
+  },
+  "ms": 291.1909781396389,
+  "peak GB": 0.7291598320007324,
+  "points": 1024,
+  "reference ms": 1405.577190220356
+ },
+ "coverage/clouds H1/2048": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 2047,
+    "equal": true,
+    "jax equal": true,
+    "ms": 15.46289399266243
+   },
+   "H1": {
+    "bars": 2905,
+    "equal": true,
+    "jax equal": true,
+    "ms": 345.3785963356495
+   }
+  },
+  "ms": 360.8414903283119,
+  "peak GB": 2.31491756439209,
+  "points": 2048,
+  "reference ms": 5257.344294339418
+ },
+ "coverage/clouds H1/4096": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 4095,
+    "equal": true,
+    "ms": 23.94978329539299
+   },
+   "H1": {
+    "bars": 6500,
+    "equal": true,
+    "ms": 1269.763220101595
+   }
+  },
+  "ms": 1293.713003396988,
+  "peak GB": 3.4356918334960938,
+  "points": 4096,
+  "reference ms": 28024.416241794825
+ },
+ "coverage/clouds H2/256 x 4": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "jax equal": true,
+    "ms": 13.174213469028473
+   },
+   "H1": {
+    "bars": 953,
+    "equal": true,
+    "jax equal": true,
+    "ms": 106.6860482096672
+   },
+   "H2": {
+    "bars": 594,
+    "equal": true,
+    "jax equal": true,
+    "ms": 546.5891063213348
+   }
+  },
+  "ms": 666.4493680000305,
+  "peak GB": 1.7972025871276855,
+  "points": 256,
+  "reference ms": 7534.684557467699
+ },
+ "coverage/images T/-inf 1%": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 9186,
+    "equal": true,
+    "jax equal": true,
+    "ms": 36.35140880942345
+   },
+   "H1": {
+    "bars": 13626,
+    "equal": true,
+    "jax equal": true,
+    "ms": 50.80300197005272
+   }
+  },
+  "ms": 87.15441077947617,
+  "peak GB": 0.03541231155395508,
+  "reference ms": 45.39050906896591,
+  "voxels": 65536
+ },
+ "coverage/images T/2048^2 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 157645,
+    "equal": true,
+    "jax equal": true,
+    "ms": 60.4155994951725
+   },
+   "H1": {
+    "bars": 215758,
+    "equal": true,
+    "jax equal": true,
+    "ms": 46.65284603834152
+   }
+  },
+  "ms": 107.06844553351402,
+  "peak GB": 0.5289807319641113,
+  "reference ms": 1634.023629128933,
+  "voxels": 4194304
+ },
+ "coverage/images T/256^2 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 2477,
+    "equal": true,
+    "jax equal": true,
+    "ms": 56.26915395259857
+   },
+   "H1": {
+    "bars": 3297,
+    "equal": true,
+    "jax equal": true,
+    "ms": 61.03244051337242
+   }
+  },
+  "ms": 117.301594465971,
+  "peak GB": 0.008193016052246094,
+  "reference ms": 18.54560151696205,
+  "voxels": 65536
+ },
+ "coverage/images T/4096^2 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 631261,
+    "equal": true,
+    "jax equal": true,
+    "ms": 62.78704106807709
+   },
+   "H1": {
+    "bars": 863364,
+    "equal": true,
+    "jax equal": true,
+    "ms": 88.34297209978104
+   }
+  },
+  "ms": 151.13001316785812,
+  "peak GB": 2.117922782897949,
+  "reference ms": 6892.655439674854,
+  "voxels": 16777216
+ },
+ "coverage/images T/8192^2 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 2521556,
+    "equal": true,
+    "ms": 142.64235645532608
+   },
+   "H1": {
+    "bars": 3454986,
+    "equal": true,
+    "ms": 186.00566312670708
+   }
+  },
+  "ms": 328.64801958203316,
+  "peak GB": 8.471192359924316,
+  "reference ms": 27456.555992364883,
+  "voxels": 67108864
+ },
+ "coverage/images T/bf16": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 10014,
+    "equal": true,
+    "jax equal": true,
+    "ms": 46.96856439113617
+   },
+   "H1": {
+    "bars": 13113,
+    "equal": true,
+    "jax equal": true,
+    "ms": 43.966181576251984
+   }
+  },
+  "ms": 90.93474596738815,
+  "peak GB": 0.033818721771240234,
+  "reference ms": 45.745279639959335,
+  "voxels": 65536
+ },
+ "coverage/images T/fp16": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 10049,
+    "equal": true,
+    "jax equal": true,
+    "ms": 59.25128981471062
+   },
+   "H1": {
+    "bars": 13194,
+    "equal": true,
+    "jax equal": true,
+    "ms": 45.755524188280106
+   }
+  },
+  "ms": 105.00681400299072,
+  "peak GB": 0.03380632400512695,
+  "reference ms": 43.730542063713074,
+  "voxels": 65536
+ },
+ "coverage/images V/-inf 1%": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 12981,
+    "equal": true,
+    "jax equal": true,
+    "ms": 40.13245925307274
+   },
+   "H1": {
+    "bars": 9692,
+    "equal": true,
+    "jax equal": true,
+    "ms": 52.42147669196129
+   }
+  },
+  "ms": 92.55393594503403,
+  "peak GB": 0.03510713577270508,
+  "reference ms": 45.17997428774834,
+  "voxels": 65536
+ },
+ "coverage/images V/2048^2 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 216590,
+    "equal": true,
+    "jax equal": true,
+    "ms": 56.90708011388779
+   },
+   "H1": {
+    "bars": 156825,
+    "equal": true,
+    "jax equal": true,
+    "ms": 70.24019584059715
+   }
+  },
+  "ms": 127.14727595448494,
+  "peak GB": 0.5500574111938477,
+  "reference ms": 1901.9924625754356,
+  "voxels": 4194304
+ },
+ "coverage/images V/256^2 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 3350,
+    "equal": true,
+    "jax equal": true,
+    "ms": 58.88915807008743
+   },
+   "H1": {
+    "bars": 2396,
+    "equal": true,
+    "jax equal": true,
+    "ms": 63.97504359483719
+   }
+  },
+  "ms": 122.86420166492462,
+  "peak GB": 0.009074687957763672,
+  "reference ms": 12.565400451421738,
+  "voxels": 65536
+ },
+ "coverage/images V/4096^2 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 864943,
+    "equal": true,
+    "jax equal": true,
+    "ms": 68.18688660860062
+   },
+   "H1": {
+    "bars": 628972,
+    "equal": true,
+    "jax equal": true,
+    "ms": 88.26013281941414
+   }
+  },
+  "ms": 156.44701942801476,
+  "peak GB": 2.197174072265625,
+  "reference ms": 7485.202919691801,
+  "voxels": 16777216
+ },
+ "coverage/images V/8192^2 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 3459350,
+    "equal": true,
+    "ms": 132.7066756784916
+   },
+   "H1": {
+    "bars": 2518657,
+    "equal": true,
+    "ms": 200.15142112970352
+   }
+  },
+  "ms": 332.8580968081951,
+  "peak GB": 8.787169456481934,
+  "reference ms": 28162.735179066658,
+  "voxels": 67108864
+ },
+ "coverage/images V/bf16": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 13552,
+    "equal": true,
+    "jax equal": true,
+    "ms": 55.91902509331703
+   },
+   "H1": {
+    "bars": 9600,
+    "equal": true,
+    "jax equal": true,
+    "ms": 64.1409121453762
+   }
+  },
+  "ms": 120.05993723869324,
+  "peak GB": 0.03462839126586914,
+  "reference ms": 46.63587734103203,
+  "voxels": 65536
+ },
+ "coverage/images V/fp16": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 13622,
+    "equal": true,
+    "jax equal": true,
+    "ms": 53.68003994226456
+   },
+   "H1": {
+    "bars": 9641,
+    "equal": true,
+    "jax equal": true,
+    "ms": 19.360020756721497
+   }
+  },
+  "ms": 73.04006069898605,
+  "peak GB": 0.03462791442871094,
+  "reference ms": 50.6482757627964,
+  "voxels": 65536
+ },
+ "coverage/volumes T, rough/128^3 x 1": {
+  "error": "JaxRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 80.32GiB with allocator SE_0_space_0 on device 0. [tf-allocator-allocation-error=''] [executable_name='jit__reduce_any']"
+ },
+ "coverage/volumes T, rough/192^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 265941,
+    "equal": true,
+    "ms": 69.7440654039383
+   },
+   "H1": {
+    "bars": 1310743,
+    "equal": true,
+    "ms": 2359.123721718788
+   },
+   "H2": {
+    "bars": 979792,
+    "equal": true,
+    "ms": 100.54849460721016
+   }
+  },
+  "ms": 2529.4162817299366,
+  "peak GB": 2.7637829780578613,
+  "reference ms": 20002.700872719288,
+  "voxels": 7077888
+ },
+ "coverage/volumes T, rough/256^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 628227,
+    "equal": true,
+    "ms": 160.2902039885521
+   },
+   "H1": {
+    "bars": 3117151,
+    "equal": true,
+    "ms": 6192.77198985219
+   },
+   "H2": {
+    "bars": 2339330,
+    "equal": true,
+    "ms": 141.25284552574158
+   }
+  },
+  "ms": 6494.315039366484,
+  "peak GB": 6.571744918823242,
+  "reference ms": 51853.51995751262,
+  "voxels": 16777216
+ },
+ "coverage/volumes T, rough/64^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 10100,
+    "equal": true,
+    "jax equal": true,
+    "ms": 51.93094536662102
+   },
+   "H1": {
+    "bars": 47067,
+    "equal": true,
+    "jax equal": true,
+    "ms": 622.898057103157
+   },
+   "H2": {
+    "bars": 34271,
+    "equal": true,
+    "jax equal": true,
+    "ms": 53.23413014411926
+   }
+  },
+  "ms": 728.0631326138973,
+  "peak GB": 0.10093545913696289,
+  "reference ms": 454.9146443605423,
+  "voxels": 262144
+ },
+ "coverage/volumes T/-inf 1%": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 1865,
+    "equal": true,
+    "jax equal": true,
+    "ms": 59.51687693595886
+   },
+   "H1": {
+    "bars": 7556,
+    "equal": true,
+    "jax equal": true,
+    "ms": 515.255693346262
+   },
+   "H2": {
+    "bars": 3579,
+    "equal": true,
+    "jax equal": true,
+    "ms": 63.910018652677536
+   }
+  },
+  "ms": 638.6825889348984,
+  "peak GB": 0.07461071014404297,
+  "reference ms": 185.90059876441956,
+  "voxels": 110592
+ },
+ "coverage/volumes T/bf16": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 2333,
+    "equal": true,
+    "jax equal": true,
+    "ms": 44.43871229887009
+   },
+   "H1": {
+    "bars": 6622,
+    "equal": true,
+    "jax equal": true,
+    "ms": 166.13249853253365
+   },
+   "H2": {
+    "bars": 3413,
+    "equal": true,
+    "jax equal": true,
+    "ms": 61.754822731018066
+   }
+  },
+  "ms": 272.3260335624218,
+  "peak GB": 0.07373285293579102,
+  "reference ms": 153.3806435763836,
+  "voxels": 110592
+ },
+ "coverage/volumes T/fp16": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 2350,
+    "equal": true,
+    "jax equal": true,
+    "ms": 45.44908553361893
+   },
+   "H1": {
+    "bars": 6662,
+    "equal": true,
+    "jax equal": true,
+    "ms": 631.0424581170082
+   },
+   "H2": {
+    "bars": 3444,
+    "equal": true,
+    "jax equal": true,
+    "ms": 42.846597731113434
+   }
+  },
+  "ms": 719.3381413817406,
+  "peak GB": 0.07374000549316406,
+  "reference ms": 211.33341267704964,
+  "voxels": 110592
+ },
+ "coverage/volumes V, rough/128^3 x 1": {
+  "error": "JaxRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 80.32GiB with allocator SE_0_space_0 on device 0. [tf-allocator-allocation-error=''] [executable_name='jit__reduce_any']"
+ },
+ "coverage/volumes V, rough/192^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 1016370,
+    "equal": true,
+    "ms": 68.63079965114594
+   },
+   "H1": {
+    "bars": 1317296,
+    "equal": true,
+    "ms": 721.2661691009998
+   },
+   "H2": {
+    "bars": 254130,
+    "equal": true,
+    "ms": 77.83397659659386
+   }
+  },
+  "ms": 867.7309453487396,
+  "peak GB": 2.778369903564453,
+  "reference ms": 26484.782587736845,
+  "voxels": 7077888
+ },
+ "coverage/volumes V, rough/256^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 2405722,
+    "equal": true,
+    "ms": 122.43641540408134
+   },
+   "H1": {
+    "bars": 3132449,
+    "equal": true,
+    "ms": 2432.356331497431
+   },
+   "H2": {
+    "bars": 606709,
+    "equal": true,
+    "ms": 179.56409975886345
+   }
+  },
+  "ms": 2734.3568466603756,
+  "peak GB": 6.6213765144348145,
+  "reference ms": 72573.24142381549,
+  "voxels": 16777216
+ },
+ "coverage/volumes V, rough/64^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 37988,
+    "equal": true,
+    "jax equal": true,
+    "ms": 59.24907699227333
+   },
+   "H1": {
+    "bars": 47967,
+    "equal": true,
+    "jax equal": true,
+    "ms": 388.5686919093132
+   },
+   "H2": {
+    "bars": 8780,
+    "equal": true,
+    "jax equal": true,
+    "ms": 39.43101316690445
+   }
+  },
+  "ms": 487.248782068491,
+  "peak GB": 0.09876203536987305,
+  "reference ms": 478.4398414194584,
+  "voxels": 262144
+ },
+ "coverage/volumes V/-inf 1%": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 4288,
+    "equal": true,
+    "jax equal": true,
+    "ms": 61.50916963815689
+   },
+   "H1": {
+    "bars": 6761,
+    "equal": true,
+    "jax equal": true,
+    "ms": 233.85228216648102
+   },
+   "H2": {
+    "bars": 1554,
+    "equal": true,
+    "jax equal": true,
+    "ms": 40.38518667221069
+   }
+  },
+  "ms": 335.7466384768486,
+  "peak GB": 0.0654454231262207,
+  "reference ms": 125.05268305540085,
+  "voxels": 110592
+ },
+ "coverage/volumes V/bf16": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 4553,
+    "equal": true,
+    "jax equal": true,
+    "ms": 45.7984134554863
+   },
+   "H1": {
+    "bars": 6600,
+    "equal": true,
+    "jax equal": true,
+    "ms": 324.69379901885986
+   },
+   "H2": {
+    "bars": 1540,
+    "equal": true,
+    "jax equal": true,
+    "ms": 42.23410785198212
+   }
+  },
+  "ms": 412.7263203263283,
+  "peak GB": 0.06501626968383789,
+  "reference ms": 129.582017660141,
+  "voxels": 110592
+ },
+ "coverage/volumes V/fp16": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 4605,
+    "equal": true,
+    "jax equal": true,
+    "ms": 51.94598063826561
+   },
+   "H1": {
+    "bars": 6647,
+    "equal": true,
+    "jax equal": true,
+    "ms": 332.7026627957821
+   },
+   "H2": {
+    "bars": 1550,
+    "equal": true,
+    "jax equal": true,
+    "ms": 49.9565564095974
+   }
+  },
+  "ms": 434.6051998436451,
+  "peak GB": 0.06502103805541992,
+  "reference ms": 123.12078103423119,
+  "voxels": 110592
+ }
+}

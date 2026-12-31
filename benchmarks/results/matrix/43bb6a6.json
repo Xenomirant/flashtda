@@ -1,0 +1,1400 @@
+{
+ "cloud/cifar-pixels/batch 128 x 64/H0/jax": {
+  "bars": 8064,
+  "first s": 1.8,
+  "ms": 9.278,
+  "total": 98901.40602779388
+ },
+ "cloud/cifar-pixels/batch 128 x 64/H0/jax-jit": {
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "first s": 0.85,
+  "ms": 2.227,
+  "overflow": false,
+  "total": 98901.40602779388
+ },
+ "cloud/cifar-pixels/batch 128 x 64/H0/torch": {
+  "bars": 8064,
+  "first s": 0.78,
+  "ms": 5.061,
+  "peak GB": 0.651,
+  "total": 98901.40696239471
+ },
+ "cloud/cifar-pixels/batch 128 x 64/H1/jax": {
+  "bars": 1260,
+  "first s": 7.3,
+  "ms": 12.824,
+  "total": 529.3432416915894
+ },
+ "cloud/cifar-pixels/batch 128 x 64/H1/jax-jit": {
+  "bars": 1260,
+  "calibrate s": 6.49,
+  "first s": 2.44,
+  "ms": 3.249,
+  "overflow": false,
+  "total": 529.3432731628418
+ },
+ "cloud/cifar-pixels/batch 128 x 64/H1/torch": {
+  "bars": 1260,
+  "first s": 0.22,
+  "ms": 12.037,
+  "peak GB": 0.602,
+  "total": 529.3432941436768
+ },
+ "cloud/cifar-pixels/batch 128 x 64/H2/jax": {
+  "bars": 125,
+  "first s": 6.39,
+  "ms": 41.066,
+  "total": 23.169167518615723
+ },
+ "cloud/cifar-pixels/batch 128 x 64/H2/jax-jit": {
+  "bars": 125,
+  "calibrate s": 3.76,
+  "first s": 3.46,
+  "ms": 16.544,
+  "overflow": false,
+  "total": 23.169167518615723
+ },
+ "cloud/cifar-pixels/batch 128 x 64/H2/torch": {
+  "bars": 125,
+  "first s": 0.05,
+  "ms": 21.422,
+  "peak GB": 0.602,
+  "total": 23.169158935546875
+ },
+ "cloud/cifar-pixels/one cloud of 1024/H0/jax": {
+  "bars": 1023,
+  "first s": 2.6,
+  "ms": 9.758,
+  "total": 10832.420813560486
+ },
+ "cloud/cifar-pixels/one cloud of 1024/H0/jax-jit": {
+  "bars": 1023,
+  "calibrate s": 0.0,
+  "first s": 1.69,
+  "ms": 3.692,
+  "overflow": false,
+  "total": 10832.420813560486
+ },
+ "cloud/cifar-pixels/one cloud of 1024/H0/torch": {
+  "bars": 1023,
+  "first s": 0.79,
+  "ms": 5.257,
+  "peak GB": 0.117,
+  "total": 10832.420944213867
+ },
+ "cloud/cifar-pixels/one cloud of 1024/H1/jax": {
+  "bars": 197,
+  "first s": 6.92,
+  "ms": 20.368,
+  "total": 57.708796977996826
+ },
+ "cloud/cifar-pixels/one cloud of 1024/H1/jax-jit": {
+  "bars": 197,
+  "calibrate s": 6.4,
+  "first s": 2.93,
+  "ms": 9.576,
+  "overflow": false,
+  "total": 57.708796977996826
+ },
+ "cloud/cifar-pixels/one cloud of 1024/H1/torch": {
+  "bars": 197,
+  "first s": 0.26,
+  "ms": 24.295,
+  "peak GB": 1.777,
+  "total": 57.70879936218262
+ },
+ "cloud/cifar-pixels/one cloud of 1024/H2/jax": {
+  "bars": 25,
+  "first s": 7.9,
+  "ms": 300.027,
+  "total": 3.2461743354797363
+ },
+ "cloud/cifar-pixels/one cloud of 1024/H2/jax-jit": {
+  "bars": 25,
+  "calibrate s": 3.89,
+  "first s": 4.52,
+  "ms": 661.78,
+  "overflow": false,
+  "total": 3.2461743354797363
+ },
+ "cloud/cifar-pixels/one cloud of 1024/H2/torch": {
+  "bars": 25,
+  "first s": 0.23,
+  "ms": 198.03,
+  "peak GB": 6.217,
+  "total": 3.246176242828369
+ },
+ "cloud/cifar-pixels/one cloud of 4096/H0/jax": {
+  "bars": 4095,
+  "first s": 2.0,
+  "ms": 100.098,
+  "total": 41371.37736558914
+ },
+ "cloud/cifar-pixels/one cloud of 4096/H0/jax-jit": {
+  "bars": 4095,
+  "calibrate s": 0.0,
+  "first s": 1.04,
+  "ms": 99.253,
+  "overflow": false,
+  "total": 41371.37736558914
+ },
+ "cloud/cifar-pixels/one cloud of 4096/H0/torch": {
+  "bars": 4095,
+  "first s": 0.77,
+  "ms": 8.336,
+  "peak GB": 0.563,
+  "total": 41371.37783765793
+ },
+ "cloud/cifar-pixels/one cloud of 4096/H1/jax": {
+  "bars": 868,
+  "first s": 10.43,
+  "ms": 485.26,
+  "total": 210.52937698364258
+ },
+ "cloud/cifar-pixels/one cloud of 4096/H1/jax-jit": {
+  "bars": 868,
+  "calibrate s": 10.17,
+  "first s": 3.99,
+  "ms": 490.02,
+  "overflow": false,
+  "total": 210.52937698364258
+ },
+ "cloud/cifar-pixels/one cloud of 4096/H1/torch": {
+  "bars": 868,
+  "first s": 0.88,
+  "ms": 632.404,
+  "peak GB": 3.451,
+  "total": 210.52939224243164
+ },
+ "cloud/gaussian/batch 128 x 64/H0/jax": {
+  "bars": 8064,
+  "first s": 1.74,
+  "ms": 8.36,
+  "total": 29871.782453894615
+ },
+ "cloud/gaussian/batch 128 x 64/H0/jax-jit": {
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "first s": 0.78,
+  "ms": 0.316,
+  "overflow": false,
+  "total": 29871.782453894615
+ },
+ "cloud/gaussian/batch 128 x 64/H0/torch": {
+  "bars": 8064,
+  "first s": 0.68,
+  "ms": 2.943,
+  "peak GB": 0.139,
+  "total": 29871.782816171646
+ },
+ "cloud/gaussian/batch 128 x 64/H1/jax": {
+  "bars": 5705,
+  "first s": 8.0,
+  "ms": 13.426,
+  "total": 1199.083743572235
+ },
+ "cloud/gaussian/batch 128 x 64/H1/jax-jit": {
+  "bars": 5705,
+  "calibrate s": 7.38,
+  "first s": 2.39,
+  "ms": 3.406,
+  "overflow": false,
+  "total": 1199.083743572235
+ },
+ "cloud/gaussian/batch 128 x 64/H1/torch": {
+  "bars": 5705,
+  "first s": 0.25,
+  "ms": 12.474,
+  "peak GB": 0.195,
+  "total": 1199.0837881565094
+ },
+ "cloud/gaussian/batch 128 x 64/H2/jax": {
+  "bars": 2341,
+  "first s": 9.19,
+  "ms": 49.323,
+  "total": 235.96897745132446
+ },
+ "cloud/gaussian/batch 128 x 64/H2/jax-jit": {
+  "bars": 2341,
+  "calibrate s": 3.58,
+  "first s": 3.74,
+  "ms": 26.749,
+  "overflow": false,
+  "total": 235.96897745132446
+ },
+ "cloud/gaussian/batch 128 x 64/H2/torch": {
+  "bars": 2341,
+  "first s": 0.05,
+  "ms": 33.113,
+  "peak GB": 0.943,
+  "total": 235.9689965248108
+ },
+ "cloud/gaussian/one cloud of 1024/H0/jax": {
+  "bars": 1023,
+  "first s": 2.59,
+  "ms": 7.774,
+  "total": 3023.658302426338
+ },
+ "cloud/gaussian/one cloud of 1024/H0/jax-jit": {
+  "bars": 1023,
+  "calibrate s": 0.0,
+  "first s": 1.65,
+  "ms": 0.456,
+  "overflow": false,
+  "total": 3023.658302426338
+ },
+ "cloud/gaussian/one cloud of 1024/H0/torch": {
+  "bars": 1023,
+  "first s": 0.64,
+  "ms": 4.713,
+  "peak GB": 0.125,
+  "total": 3023.6583340168
+ },
+ "cloud/gaussian/one cloud of 1024/H1/jax": {
+  "bars": 1727,
+  "first s": 7.96,
+  "ms": 16.168,
+  "total": 293.55775570869446
+ },
+ "cloud/gaussian/one cloud of 1024/H1/jax-jit": {
+  "bars": 1727,
+  "calibrate s": 7.33,
+  "first s": 2.98,
+  "ms": 6.72,
+  "overflow": false,
+  "total": 293.55775570869446
+ },
+ "cloud/gaussian/one cloud of 1024/H1/torch": {
+  "bars": 1727,
+  "first s": 3.93,
+  "ms": 31.849,
+  "peak GB": 1.537,
+  "total": 293.5577540397644
+ },
+ "cloud/gaussian/one cloud of 1024/H2/jax": {
+  "bars": 2019,
+  "first s": 20.12,
+  "ms": 5899.574,
+  "total": 155.84540009498596
+ },
+ "cloud/gaussian/one cloud of 1024/H2/jax-jit": {
+  "status": "out of memory"
+ },
+ "cloud/gaussian/one cloud of 1024/H2/torch": {
+  "bars": 2019,
+  "first s": 4.13,
+  "ms": 4071.488,
+  "peak GB": 28.008,
+  "total": 155.84541034698486
+ },
+ "cloud/gaussian/one cloud of 4096/H0/jax": {
+  "bars": 4095,
+  "first s": 1.7,
+  "ms": 7.826,
+  "total": 11054.381811499596
+ },
+ "cloud/gaussian/one cloud of 4096/H0/jax-jit": {
+  "bars": 4095,
+  "calibrate s": 0.0,
+  "first s": 0.93,
+  "ms": 1.669,
+  "overflow": false,
+  "total": 11054.381811499596
+ },
+ "cloud/gaussian/one cloud of 4096/H0/torch": {
+  "bars": 4095,
+  "first s": 0.69,
+  "ms": 9.475,
+  "peak GB": 1.032,
+  "total": 11054.381936430931
+ },
+ "cloud/gaussian/one cloud of 4096/H1/jax": {
+  "bars": 9846,
+  "first s": 8.38,
+  "ms": 231.269,
+  "total": 1570.7205922603607
+ },
+ "cloud/gaussian/one cloud of 4096/H1/jax-jit": {
+  "bars": 9846,
+  "calibrate s": 8.14,
+  "first s": 3.76,
+  "ms": 250.178,
+  "overflow": false,
+  "total": 1570.7205922603607
+ },
+ "cloud/gaussian/one cloud of 4096/H1/torch": {
+  "bars": 9846,
+  "first s": 0.7,
+  "ms": 499.576,
+  "peak GB": 3.527,
+  "total": 1570.7205839157104
+ },
+ "cloud/mnist-activations/batch 128 x 64/H0/jax": {
+  "bars": 8064,
+  "first s": 6.57,
+  "ms": 8.056,
+  "total": 26518.09290125966
+ },
+ "cloud/mnist-activations/batch 128 x 64/H0/jax-jit": {
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "first s": 5.7,
+  "ms": 0.435,
+  "overflow": false,
+  "total": 26518.09290125966
+ },
+ "cloud/mnist-activations/batch 128 x 64/H0/torch": {
+  "bars": 8064,
+  "first s": 0.81,
+  "ms": 3.5,
+  "peak GB": 0.15,
+  "total": 26518.0931943655
+ },
+ "cloud/mnist-activations/batch 128 x 64/H1/jax": {
+  "bars": 1717,
+  "first s": 7.09,
+  "ms": 12.018,
+  "total": 894.3071390390396
+ },
+ "cloud/mnist-activations/batch 128 x 64/H1/jax-jit": {
+  "bars": 1717,
+  "calibrate s": 6.64,
+  "first s": 2.65,
+  "ms": 2.639,
+  "overflow": false,
+  "total": 894.3071573376656
+ },
+ "cloud/mnist-activations/batch 128 x 64/H1/torch": {
+  "bars": 1717,
+  "first s": 0.22,
+  "ms": 12.455,
+  "peak GB": 0.212,
+  "total": 894.3071883320808
+ },
+ "cloud/mnist-activations/batch 128 x 64/H2/jax": {
+  "bars": 265,
+  "first s": 6.22,
+  "ms": 41.644,
+  "total": 57.87915849685669
+ },
+ "cloud/mnist-activations/batch 128 x 64/H2/jax-jit": {
+  "bars": 265,
+  "calibrate s": 3.78,
+  "first s": 3.14,
+  "ms": 16.62,
+  "overflow": false,
+  "total": 57.87915849685669
+ },
+ "cloud/mnist-activations/batch 128 x 64/H2/torch": {
+  "bars": 265,
+  "first s": 0.05,
+  "ms": 26.132,
+  "peak GB": 0.588,
+  "total": 57.879165172576904
+ },
+ "cloud/mnist-activations/one cloud of 1024/H0/jax": {
+  "bars": 1023,
+  "first s": 2.96,
+  "ms": 7.966,
+  "total": 1701.7804831266403
+ },
+ "cloud/mnist-activations/one cloud of 1024/H0/jax-jit": {
+  "bars": 1023,
+  "calibrate s": 0.0,
+  "first s": 2.06,
+  "ms": 0.634,
+  "overflow": false,
+  "total": 1701.7804831266403
+ },
+ "cloud/mnist-activations/one cloud of 1024/H0/torch": {
+  "bars": 1023,
+  "first s": 0.79,
+  "ms": 6.424,
+  "peak GB": 0.052,
+  "total": 1701.7805058658123
+ },
+ "cloud/mnist-activations/one cloud of 1024/H1/jax": {
+  "bars": 529,
+  "first s": 11.63,
+  "ms": 13.616,
+  "total": 132.40788447856903
+ },
+ "cloud/mnist-activations/one cloud of 1024/H1/jax-jit": {
+  "bars": 529,
+  "calibrate s": 11.86,
+  "first s": 2.93,
+  "ms": 3.869,
+  "overflow": false,
+  "total": 132.40788447856903
+ },
+ "cloud/mnist-activations/one cloud of 1024/H1/torch": {
+  "bars": 529,
+  "first s": 0.25,
+  "ms": 23.258,
+  "peak GB": 0.343,
+  "total": 132.4078864455223
+ },
+ "cloud/mnist-activations/one cloud of 1024/H2/jax": {
+  "bars": 138,
+  "first s": 10.69,
+  "ms": 523.218,
+  "total": 15.319571733474731
+ },
+ "cloud/mnist-activations/one cloud of 1024/H2/jax-jit": {
+  "bars": 138,
+  "calibrate s": 4.63,
+  "first s": 9.48,
+  "ms": 5178.912,
+  "overflow": false,
+  "total": 15.319576621055603
+ },
+ "cloud/mnist-activations/one cloud of 1024/H2/torch": {
+  "bars": 138,
+  "first s": 0.46,
+  "ms": 423.992,
+  "peak GB": 1.814,
+  "total": 15.319575190544128
+ },
+ "cloud/mnist-activations/one cloud of 4096/H0/jax": {
+  "bars": 4095,
+  "first s": 2.23,
+  "ms": 9.579,
+  "total": 5303.170838207006
+ },
+ "cloud/mnist-activations/one cloud of 4096/H0/jax-jit": {
+  "bars": 4095,
+  "calibrate s": 0.0,
+  "first s": 1.27,
+  "ms": 4.383,
+  "overflow": false,
+  "total": 5303.170838207006
+ },
+ "cloud/mnist-activations/one cloud of 4096/H0/torch": {
+  "bars": 4095,
+  "first s": 0.82,
+  "ms": 8.914,
+  "peak GB": 0.387,
+  "total": 5303.170901566744
+ },
+ "cloud/mnist-activations/one cloud of 4096/H1/jax": {
+  "bars": 2841,
+  "first s": 9.65,
+  "ms": 73.429,
+  "total": 523.5143011212349
+ },
+ "cloud/mnist-activations/one cloud of 4096/H1/jax-jit": {
+  "bars": 2841,
+  "calibrate s": 10.09,
+  "first s": 3.57,
+  "ms": 64.505,
+  "overflow": false,
+  "total": 523.5143011212349
+ },
+ "cloud/mnist-activations/one cloud of 4096/H1/torch": {
+  "bars": 2841,
+  "first s": 4.02,
+  "ms": 73.638,
+  "peak GB": 1.344,
+  "total": 523.5143022537231
+ },
+ "cloud/patches/batch 128 x 64/H0/jax": {
+  "bars": 8064,
+  "first s": 1.67,
+  "ms": 7.751,
+  "total": 87696.7997896485
+ },
+ "cloud/patches/batch 128 x 64/H0/jax-jit": {
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "first s": 0.77,
+  "ms": 0.315,
+  "overflow": false,
+  "total": 87696.7997896485
+ },
+ "cloud/patches/batch 128 x 64/H0/torch": {
+  "bars": 8064,
+  "first s": 0.66,
+  "ms": 3.071,
+  "peak GB": 0.139,
+  "total": 87696.80095547996
+ },
+ "cloud/patches/batch 128 x 64/H1/jax": {
+  "bars": 860,
+  "first s": 11.02,
+  "ms": 12.033,
+  "total": 1266.918811261654
+ },
+ "cloud/patches/batch 128 x 64/H1/jax-jit": {
+  "bars": 860,
+  "calibrate s": 11.11,
+  "first s": 2.37,
+  "ms": 2.294,
+  "overflow": false,
+  "total": 1266.918811261654
+ },
+ "cloud/patches/batch 128 x 64/H1/torch": {
+  "bars": 860,
+  "first s": 0.27,
+  "ms": 11.261,
+  "peak GB": 0.195,
+  "total": 1266.918855726719
+ },
+ "cloud/patches/batch 128 x 64/H2/jax": {
+  "bars": 82,
+  "first s": 6.21,
+  "ms": 41.49,
+  "total": 51.81123352050781
+ },
+ "cloud/patches/batch 128 x 64/H2/jax-jit": {
+  "bars": 82,
+  "calibrate s": 3.72,
+  "first s": 3.37,
+  "ms": 17.85,
+  "overflow": false,
+  "total": 51.81123352050781
+ },
+ "cloud/patches/batch 128 x 64/H2/torch": {
+  "bars": 82,
+  "first s": 0.05,
+  "ms": 26.438,
+  "peak GB": 1.274,
+  "total": 51.81120681762695
+ },
+ "cloud/patches/one cloud of 1024/H0/jax": {
+  "bars": 1023,
+  "first s": 2.59,
+  "ms": 7.728,
+  "total": 955.8502278048545
+ },
+ "cloud/patches/one cloud of 1024/H0/jax-jit": {
+  "bars": 1023,
+  "calibrate s": 0.0,
+  "first s": 1.64,
+  "ms": 0.469,
+  "overflow": false,
+  "total": 955.8502278048545
+ },
+ "cloud/patches/one cloud of 1024/H0/torch": {
+  "bars": 1023,
+  "first s": 0.65,
+  "ms": 7.015,
+  "peak GB": 0.125,
+  "total": 955.8502396140248
+ },
+ "cloud/patches/one cloud of 1024/H1/jax": {
+  "bars": 207,
+  "first s": 6.65,
+  "ms": 15.623,
+  "total": 41.48809310793877
+ },
+ "cloud/patches/one cloud of 1024/H1/jax-jit": {
+  "bars": 207,
+  "calibrate s": 6.31,
+  "first s": 3.23,
+  "ms": 6.421,
+  "overflow": false,
+  "total": 41.48809310793877
+ },
+ "cloud/patches/one cloud of 1024/H1/torch": {
+  "bars": 207,
+  "first s": 0.31,
+  "ms": 32.806,
+  "peak GB": 1.781,
+  "total": 41.488089591264725
+ },
+ "cloud/patches/one cloud of 1024/H2/jax": {
+  "bars": 3,
+  "first s": 8.89,
+  "ms": 1320.042,
+  "total": 1.6729907989501953
+ },
+ "cloud/patches/one cloud of 1024/H2/jax-jit": {
+  "bars": 3,
+  "calibrate s": 5.43,
+  "first s": 24.51,
+  "ms": 20437.707,
+  "overflow": false,
+  "total": 1.6729907989501953
+ },
+ "cloud/patches/one cloud of 1024/H2/torch": {
+  "bars": 3,
+  "first s": 0.95,
+  "ms": 929.351,
+  "peak GB": 5.627,
+  "total": 1.6729907989501953
+ },
+ "cloud/patches/one cloud of 4096/H0/jax": {
+  "bars": 4095,
+  "first s": 1.77,
+  "ms": 8.173,
+  "total": 1315.662313173525
+ },
+ "cloud/patches/one cloud of 4096/H0/jax-jit": {
+  "bars": 4095,
+  "calibrate s": 0.0,
+  "first s": 0.9,
+  "ms": 1.678,
+  "overflow": false,
+  "total": 1315.662313173525
+ },
+ "cloud/patches/one cloud of 4096/H0/torch": {
+  "bars": 4095,
+  "first s": 0.67,
+  "ms": 12.584,
+  "peak GB": 1.032,
+  "total": 1315.662324482575
+ },
+ "cloud/patches/one cloud of 4096/H1/jax": {
+  "bars": 946,
+  "first s": 9.94,
+  "ms": 272.436,
+  "total": 81.96249081194401
+ },
+ "cloud/patches/one cloud of 4096/H1/jax-jit": {
+  "bars": 946,
+  "calibrate s": 9.58,
+  "first s": 3.65,
+  "ms": 259.554,
+  "overflow": false,
+  "total": 81.96249081194401
+ },
+ "cloud/patches/one cloud of 4096/H1/torch": {
+  "bars": 946,
+  "first s": 0.98,
+  "ms": 666.36,
+  "peak GB": 3.853,
+  "total": 81.96249198913574
+ },
+ "cloud/sphere/batch 128 x 64/H0/jax": {
+  "bars": 8064,
+  "first s": 1.56,
+  "ms": 7.722,
+  "total": 2386.133984753862
+ },
+ "cloud/sphere/batch 128 x 64/H0/jax-jit": {
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "first s": 0.8,
+  "ms": 0.29,
+  "overflow": false,
+  "total": 2386.1339848414063
+ },
+ "cloud/sphere/batch 128 x 64/H0/torch": {
+  "bars": 8064,
+  "first s": 0.65,
+  "ms": 3.049,
+  "peak GB": 0.138,
+  "total": 2386.1340139331296
+ },
+ "cloud/sphere/batch 128 x 64/H1/jax": {
+  "bars": 2134,
+  "first s": 10.44,
+  "ms": 11.765,
+  "total": 279.881827712059
+ },
+ "cloud/sphere/batch 128 x 64/H1/jax-jit": {
+  "bars": 2134,
+  "calibrate s": 10.18,
+  "first s": 2.44,
+  "ms": 1.862,
+  "overflow": false,
+  "total": 279.881827712059
+ },
+ "cloud/sphere/batch 128 x 64/H1/torch": {
+  "bars": 2134,
+  "first s": 0.32,
+  "ms": 12.68,
+  "peak GB": 0.213,
+  "total": 279.8818297088146
+ },
+ "cloud/sphere/batch 128 x 64/H2/jax": {
+  "bars": 157,
+  "first s": 6.11,
+  "ms": 43.29,
+  "total": 63.4008554816246
+ },
+ "cloud/sphere/batch 128 x 64/H2/jax-jit": {
+  "bars": 157,
+  "calibrate s": 3.6,
+  "first s": 3.18,
+  "ms": 19.668,
+  "overflow": false,
+  "total": 63.4008554816246
+ },
+ "cloud/sphere/batch 128 x 64/H2/torch": {
+  "bars": 157,
+  "first s": 0.07,
+  "ms": 37.502,
+  "peak GB": 1.223,
+  "total": 63.400857388973236
+ },
+ "cloud/sphere/one cloud of 1024/H0/jax": {
+  "bars": 1023,
+  "first s": 2.52,
+  "ms": 7.816,
+  "total": 93.78468240285292
+ },
+ "cloud/sphere/one cloud of 1024/H0/jax-jit": {
+  "bars": 1023,
+  "calibrate s": 0.0,
+  "first s": 1.68,
+  "ms": 0.439,
+  "overflow": false,
+  "total": 93.78468240285292
+ },
+ "cloud/sphere/one cloud of 1024/H0/torch": {
+  "bars": 1023,
+  "first s": 0.68,
+  "ms": 6.134,
+  "peak GB": 0.023,
+  "total": 93.78468357771635
+ },
+ "cloud/sphere/one cloud of 1024/H1/jax": {
+  "bars": 319,
+  "first s": 12.33,
+  "ms": 12.034,
+  "total": 11.507944859564304
+ },
+ "cloud/sphere/one cloud of 1024/H1/jax-jit": {
+  "bars": 319,
+  "calibrate s": 12.24,
+  "first s": 2.89,
+  "ms": 2.652,
+  "overflow": false,
+  "total": 11.507944859564304
+ },
+ "cloud/sphere/one cloud of 1024/H1/torch": {
+  "bars": 319,
+  "first s": 0.33,
+  "ms": 26.773,
+  "peak GB": 0.108,
+  "total": 11.507945097982883
+ },
+ "cloud/sphere/one cloud of 1024/H2/jax": {
+  "bars": 7,
+  "first s": 30.67,
+  "ms": 4673.335,
+  "total": 1.1684478223323822
+ },
+ "cloud/sphere/one cloud of 1024/H2/jax-jit": {
+  "bars": 7,
+  "calibrate s": 8.54,
+  "first s": 43.38,
+  "ms": 38810.717,
+  "overflow": false,
+  "total": 1.1684478223323822
+ },
+ "cloud/sphere/one cloud of 1024/H2/torch": {
+  "bars": 7,
+  "first s": 8.58,
+  "ms": 8365.783,
+  "peak GB": 11.537,
+  "total": 1.168447732925415
+ },
+ "cloud/sphere/one cloud of 4096/H0/jax": {
+  "bars": 4095,
+  "first s": 1.7,
+  "ms": 7.912,
+  "total": 227.14266400586348
+ },
+ "cloud/sphere/one cloud of 4096/H0/jax-jit": {
+  "bars": 4095,
+  "calibrate s": 0.0,
+  "first s": 0.92,
+  "ms": 1.222,
+  "overflow": false,
+  "total": 227.14266400586348
+ },
+ "cloud/sphere/one cloud of 4096/H0/torch": {
+  "bars": 4095,
+  "first s": 0.7,
+  "ms": 8.925,
+  "peak GB": 0.375,
+  "total": 227.1426668803906
+ },
+ "cloud/sphere/one cloud of 4096/H1/jax": {
+  "bars": 1597,
+  "first s": 14.63,
+  "ms": 34.025,
+  "total": 27.76541543379426
+ },
+ "cloud/sphere/one cloud of 4096/H1/jax-jit": {
+  "bars": 1597,
+  "calibrate s": 14.36,
+  "first s": 3.57,
+  "ms": 24.704,
+  "overflow": false,
+  "total": 27.76541543379426
+ },
+ "cloud/sphere/one cloud of 4096/H1/torch": {
+  "bars": 1597,
+  "first s": 0.38,
+  "ms": 43.17,
+  "peak GB": 0.978,
+  "total": 27.765416227281094
+ },
+ "cloud/square/batch 128 x 64/H0/jax": {
+  "bars": 8064,
+  "first s": 1.58,
+  "ms": 7.743,
+  "total": 696.30506274855
+ },
+ "cloud/square/batch 128 x 64/H0/jax-jit": {
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "first s": 0.75,
+  "ms": 0.291,
+  "overflow": false,
+  "total": 696.30506274855
+ },
+ "cloud/square/batch 128 x 64/H0/torch": {
+  "bars": 8064,
+  "first s": 0.63,
+  "ms": 2.945,
+  "peak GB": 0.138,
+  "total": 696.3050713219563
+ },
+ "cloud/square/batch 128 x 64/H1/jax": {
+  "bars": 1465,
+  "first s": 10.61,
+  "ms": 11.323,
+  "total": 48.330199025571346
+ },
+ "cloud/square/batch 128 x 64/H1/jax-jit": {
+  "bars": 1465,
+  "calibrate s": 10.14,
+  "first s": 2.47,
+  "ms": 1.634,
+  "overflow": false,
+  "total": 48.330199025571346
+ },
+ "cloud/square/batch 128 x 64/H1/torch": {
+  "bars": 1465,
+  "first s": 0.27,
+  "ms": 11.071,
+  "peak GB": 0.18,
+  "total": 48.330199893563986
+ },
+ "cloud/square/batch 128 x 64/H2/jax": {
+  "bars": 9,
+  "first s": 6.22,
+  "ms": 38.354,
+  "total": 0.04801461100578308
+ },
+ "cloud/square/batch 128 x 64/H2/jax-jit": {
+  "bars": 9,
+  "calibrate s": 3.73,
+  "first s": 3.25,
+  "ms": 14.485,
+  "overflow": false,
+  "total": 0.04801461100578308
+ },
+ "cloud/square/batch 128 x 64/H2/torch": {
+  "bars": 9,
+  "first s": 0.08,
+  "ms": 18.937,
+  "peak GB": 0.315,
+  "total": 0.04801464080810547
+ },
+ "cloud/square/one cloud of 1024/H0/jax": {
+  "bars": 1023,
+  "first s": 2.53,
+  "ms": 7.638,
+  "total": 21.05877404968487
+ },
+ "cloud/square/one cloud of 1024/H0/jax-jit": {
+  "bars": 1023,
+  "calibrate s": 0.0,
+  "first s": 1.63,
+  "ms": 0.441,
+  "overflow": false,
+  "total": 21.05877404968487
+ },
+ "cloud/square/one cloud of 1024/H0/torch": {
+  "bars": 1023,
+  "first s": 0.68,
+  "ms": 7.02,
+  "peak GB": 0.022,
+  "total": 21.058774293982424
+ },
+ "cloud/square/one cloud of 1024/H1/jax": {
+  "bars": 254,
+  "first s": 25.14,
+  "ms": 12.022,
+  "total": 2.7234972920268774
+ },
+ "cloud/square/one cloud of 1024/H1/jax-jit": {
+  "bars": 254,
+  "calibrate s": 25.27,
+  "first s": 3.04,
+  "ms": 2.451,
+  "overflow": false,
+  "total": 2.7234972920268774
+ },
+ "cloud/square/one cloud of 1024/H1/torch": {
+  "bars": 254,
+  "first s": 0.34,
+  "ms": 35.639,
+  "peak GB": 0.086,
+  "total": 2.7234973702579737
+ },
+ "cloud/square/one cloud of 1024/H2/jax": {
+  "bars": 5,
+  "first s": 8.4,
+  "ms": 247.075,
+  "total": 0.01563316583633423
+ },
+ "cloud/square/one cloud of 1024/H2/jax-jit": {
+  "bars": 5,
+  "calibrate s": 3.81,
+  "first s": 4.17,
+  "ms": 308.43,
+  "overflow": false,
+  "total": 0.01563316583633423
+ },
+ "cloud/square/one cloud of 1024/H2/torch": {
+  "bars": 5,
+  "first s": 0.17,
+  "ms": 143.054,
+  "peak GB": 0.549,
+  "total": 0.01563316583633423
+ },
+ "cloud/square/one cloud of 4096/H0/jax": {
+  "bars": 4095,
+  "first s": 1.66,
+  "ms": 7.838,
+  "total": 41.55035562653211
+ },
+ "cloud/square/one cloud of 4096/H0/jax-jit": {
+  "bars": 4095,
+  "calibrate s": 0.0,
+  "first s": 0.91,
+  "ms": 1.436,
+  "overflow": false,
+  "total": 41.55035562653211
+ },
+ "cloud/square/one cloud of 4096/H0/torch": {
+  "bars": 4095,
+  "first s": 0.66,
+  "ms": 9.62,
+  "peak GB": 0.344,
+  "total": 41.550356163294055
+ },
+ "cloud/square/one cloud of 4096/H1/jax": {
+  "bars": 1048,
+  "first s": 24.94,
+  "ms": 24.016,
+  "total": 5.760888098739088
+ },
+ "cloud/square/one cloud of 4096/H1/jax-jit": {
+  "bars": 1048,
+  "calibrate s": 24.2,
+  "first s": 3.31,
+  "ms": 14.354,
+  "overflow": false,
+  "total": 5.760888098739088
+ },
+ "cloud/square/one cloud of 4096/H1/torch": {
+  "bars": 1048,
+  "first s": 0.32,
+  "ms": 44.556,
+  "peak GB": 0.875,
+  "total": 5.760888098273426
+ },
+ "environment": {
+  "commit": "43bb6a6",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "limit s": 600.0,
+  "time": "2026-11-22 11:13",
+  "torch": "2.15.0+cu132"
+ },
+ "image/cifar/H0/jax": {
+  "bars": 11724,
+  "first s": 15.87,
+  "ms": 1029.961,
+  "total": 561.7254900136031
+ },
+ "image/cifar/H0/jax-jit": {
+  "bars": 11724,
+  "first s": 2.48,
+  "ms": 2.29,
+  "total": 561.7254900136031
+ },
+ "image/cifar/H0/torch": {
+  "bars": 11724,
+  "first s": 0.54,
+  "ms": 15.281,
+  "peak GB": 0.263,
+  "total": 561.7254900136031
+ },
+ "image/cifar/H1/jax": {
+  "bars": 14190,
+  "first s": 16.07,
+  "ms": 1160.956,
+  "total": 592.6405192099046
+ },
+ "image/cifar/H1/jax-jit": {
+  "bars": 14190,
+  "first s": 2.73,
+  "ms": 1.919,
+  "total": 592.6405192099046
+ },
+ "image/cifar/H1/torch": {
+  "bars": 14190,
+  "first s": 0.04,
+  "ms": 17.15,
+  "peak GB": 0.194,
+  "total": 592.6405192099046
+ },
+ "image/field/H0/jax": {
+  "bars": 33250,
+  "first s": 18.15,
+  "ms": 1236.466,
+  "total": 2040.851978935607
+ },
+ "image/field/H0/jax-jit": {
+  "bars": 33250,
+  "first s": 3.14,
+  "ms": 8.344,
+  "total": 2040.851978935607
+ },
+ "image/field/H0/torch": {
+  "bars": 33250,
+  "first s": 0.64,
+  "ms": 31.991,
+  "peak GB": 1.111,
+  "total": 2040.851978935607
+ },
+ "image/field/H1/jax": {
+  "bars": 107707,
+  "first s": 16.92,
+  "ms": 1351.362,
+  "total": 4228.945856811479
+ },
+ "image/field/H1/jax-jit": {
+  "bars": 107707,
+  "first s": 3.76,
+  "ms": 5.789,
+  "total": 4228.945856811479
+ },
+ "image/field/H1/torch": {
+  "bars": 107707,
+  "first s": 0.04,
+  "ms": 24.372,
+  "peak GB": 0.764,
+  "total": 4228.945856811479
+ },
+ "image/mnist/H0/jax": {
+  "bars": 126,
+  "first s": 15.73,
+  "ms": 1053.836,
+  "total": 74.59607954369858
+ },
+ "image/mnist/H0/jax-jit": {
+  "bars": 126,
+  "first s": 2.54,
+  "ms": 1.873,
+  "total": 74.59607954369858
+ },
+ "image/mnist/H0/torch": {
+  "bars": 126,
+  "first s": 0.57,
+  "ms": 15.489,
+  "peak GB": 0.199,
+  "total": 74.59607954369858
+ },
+ "image/mnist/H1/jax": {
+  "bars": 2262,
+  "first s": 14.08,
+  "ms": 1013.578,
+  "total": 479.215674161911
+ },
+ "image/mnist/H1/jax-jit": {
+  "bars": 2262,
+  "first s": 2.55,
+  "ms": 1.64,
+  "total": 479.215674161911
+ },
+ "image/mnist/H1/torch": {
+  "bars": 2262,
+  "first s": 0.03,
+  "ms": 15.516,
+  "peak GB": 0.149,
+  "total": 479.215674161911
+ },
+ "image/tiny-imagenet/H0/jax": {
+  "bars": 17584,
+  "first s": 17.93,
+  "ms": 1243.248,
+  "total": 1086.6836669609183
+ },
+ "image/tiny-imagenet/H0/jax-jit": {
+  "bars": 17584,
+  "first s": 3.16,
+  "ms": 3.179,
+  "total": 1086.6836669609183
+ },
+ "image/tiny-imagenet/H0/torch": {
+  "bars": 17584,
+  "first s": 0.59,
+  "ms": 18.822,
+  "peak GB": 0.275,
+  "total": 1086.6836669609183
+ },
+ "image/tiny-imagenet/H1/jax": {
+  "bars": 26664,
+  "first s": 18.34,
+  "ms": 1388.218,
+  "total": 1942.1463985112496
+ },
+ "image/tiny-imagenet/H1/jax-jit": {
+  "bars": 26664,
+  "first s": 4.15,
+  "ms": 2.651,
+  "total": 1942.1463985112496
+ },
+ "image/tiny-imagenet/H1/torch": {
+  "bars": 26664,
+  "first s": 0.04,
+  "ms": 20.733,
+  "peak GB": 0.192,
+  "total": 1942.1463985112496
+ },
+ "volume/field/H0/jax": {
+  "bars": 1909,
+  "first s": 23.39,
+  "ms": 1614.955,
+  "total": 278.27024202561006
+ },
+ "volume/field/H0/jax-jit": {
+  "bars": 1909,
+  "first s": 6.06,
+  "ms": 21.637,
+  "total": 278.27024202561006
+ },
+ "volume/field/H0/torch": {
+  "bars": 1909,
+  "first s": 0.6,
+  "ms": 55.785,
+  "peak GB": 1.442,
+  "total": 278.27024202561006
+ },
+ "volume/field/H1/jax": {
+  "bars": 19713,
+  "first s": 30.23,
+  "ms": 1049.568,
+  "total": 704.2907761663955
+ },
+ "volume/field/H1/jax-jit": {
+  "bars": 19713,
+  "calibrate s": 20.29,
+  "first s": 21.8,
+  "ms": 123.57,
+  "overflow": false,
+  "total": 704.2907761663955
+ },
+ "volume/field/H1/torch": {
+  "bars": 19713,
+  "first s": 0.41,
+  "ms": 219.386,
+  "peak GB": 1.724,
+  "total": 704.2907761663955
+ },
+ "volume/field/H2/jax": {
+  "bars": 16867,
+  "first s": 19.49,
+  "ms": 1607.17,
+  "total": 501.511259459774
+ },
+ "volume/field/H2/jax-jit": {
+  "bars": 16867,
+  "first s": 5.1,
+  "ms": 7.486,
+  "total": 501.511259459774
+ },
+ "volume/field/H2/torch": {
+  "bars": 16867,
+  "first s": 0.03,
+  "ms": 26.155,
+  "peak GB": 0.579,
+  "total": 501.511259459774
+ },
+ "volume/medmnist-nodule/H0/jax": {
+  "bars": 23854,
+  "first s": 22.48,
+  "ms": 1658.16,
+  "total": 409.2862809454091
+ },
+ "volume/medmnist-nodule/H0/jax-jit": {
+  "bars": 23854,
+  "first s": 5.94,
+  "ms": 41.237,
+  "total": 409.2862809454091
+ },
+ "volume/medmnist-nodule/H0/torch": {
+  "bars": 23854,
+  "first s": 0.68,
+  "ms": 130.248,
+  "peak GB": 3.838,
+  "total": 409.2862809454091
+ },
+ "volume/medmnist-nodule/H1/jax": {
+  "bars": 68986,
+  "first s": 109.31,
+  "ms": 4097.26,
+  "total": 1410.6666849707253
+ },
+ "volume/medmnist-nodule/H1/jax-jit": {
+  "bars": 68986,
+  "calibrate s": 13.3,
+  "first s": 46.25,
+  "ms": 1265.825,
+  "overflow": false,
+  "total": 1410.6666849707253
+ },
+ "volume/medmnist-nodule/H1/torch": {
+  "bars": 68986,
+  "first s": 0.65,
+  "ms": 457.592,
+  "peak GB": 4.591,
+  "total": 1410.6666849707253
+ },
+ "volume/medmnist-nodule/H2/jax": {
+  "bars": 35399,
+  "first s": 17.48,
+  "ms": 1541.478,
+  "total": 949.3215821743943
+ },
+ "volume/medmnist-nodule/H2/jax-jit": {
+  "bars": 35399,
+  "first s": 3.92,
+  "ms": 14.246,
+  "total": 949.3215821743943
+ },
+ "volume/medmnist-nodule/H2/torch": {
+  "bars": 35399,
+  "first s": 0.05,
+  "ms": 51.678,
+  "peak GB": 1.549,
+  "total": 949.3215821743943
+ },
+ "volume/medmnist-organ/H0/jax": {
+  "bars": 26580,
+  "first s": 22.47,
+  "ms": 1678.312,
+  "total": 1101.6549204662442
+ },
+ "volume/medmnist-organ/H0/jax-jit": {
+  "bars": 26580,
+  "first s": 5.93,
+  "ms": 41.422,
+  "total": 1101.6549204662442
+ },
+ "volume/medmnist-organ/H0/torch": {
+  "bars": 26580,
+  "first s": 0.67,
+  "ms": 130.46,
+  "peak GB": 3.838,
+  "total": 1101.6549204662442
+ },
+ "volume/medmnist-organ/H1/jax": {
+  "bars": 104587,
+  "first s": 108.28,
+  "ms": 4199.619,
+  "total": 4054.576539454516
+ },
+ "volume/medmnist-organ/H1/jax-jit": {
+  "bars": 104587,
+  "calibrate s": 13.38,
+  "first s": 45.82,
+  "ms": 992.437,
+  "overflow": false,
+  "total": 4054.576539454516
+ },
+ "volume/medmnist-organ/H1/torch": {
+  "bars": 104587,
+  "first s": 0.69,
+  "ms": 481.797,
+  "peak GB": 4.592,
+  "total": 4054.576539454516
+ },
+ "volume/medmnist-organ/H2/jax": {
+  "bars": 67975,
+  "first s": 17.41,
+  "ms": 1580.639,
+  "total": 3161.5137470341288
+ },
+ "volume/medmnist-organ/H2/jax-jit": {
+  "bars": 67975,
+  "first s": 3.87,
+  "ms": 14.394,
+  "total": 3161.5137470341288
+ },
+ "volume/medmnist-organ/H2/torch": {
+  "bars": 67975,
+  "first s": 0.05,
+  "ms": 51.76,
+  "peak GB": 1.549,
+  "total": 3161.5137470341288
+ },
+ "volume/video/H0/jax": {
+  "bars": 11440,
+  "first s": 19.93,
+  "ms": 1529.38,
+  "total": 254.46266551222652
+ },
+ "volume/video/H0/jax-jit": {
+  "bars": 11440,
+  "first s": 4.12,
+  "ms": 28.632,
+  "total": 254.46266551222652
+ },
+ "volume/video/H0/torch": {
+  "bars": 11440,
+  "first s": 0.65,
+  "ms": 91.691,
+  "peak GB": 2.822,
+  "total": 254.46266551222652
+ },
+ "volume/video/H1/jax": {
+  "bars": 30608,
+  "first s": 130.48,
+  "ms": 34961.58,
+  "total": 844.2486177967439
+ },
+ "volume/video/H1/jax-jit": {
+  "bars": 30608,
+  "calibrate s": 14.78,
+  "first s": 44.91,
+  "ms": 278.532,
+  "overflow": false,
+  "total": 844.2486177967439
+ },
+ "volume/video/H1/torch": {
+  "bars": 30608,
+  "first s": 0.53,
+  "ms": 351.303,
+  "peak GB": 3.377,
+  "total": 844.2486177967439
+ },
+ "volume/video/H2/jax": {
+  "bars": 15575,
+  "first s": 18.91,
+  "ms": 1570.585,
+  "total": 347.5495156081379
+ },
+ "volume/video/H2/jax-jit": {
+  "bars": 15575,
+  "first s": 4.0,
+  "ms": 10.945,
+  "total": 347.5495156081379
+ },
+ "volume/video/H2/torch": {
+  "bars": 15575,
+  "first s": 0.04,
+  "ms": 40.544,
+  "peak GB": 1.19,
+  "total": 347.5495156081379
+ }
+}

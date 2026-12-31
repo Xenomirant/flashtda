@@ -1,0 +1,573 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.7cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[round]{natbib}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\one}{\mathbf{1}}
+\renewcommand{\top}{\operatorname{top}}
+\newcommand{\spn}{\operatorname{span}}
+
+\title{Correctness of the kernels for Vietoris--Rips persistence in degrees 1 and 2}
+\author{Working note for the \texttt{flashtda} package}
+\date{17 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The kernels \texttt{h1} and \texttt{h2} of \texttt{flashtda} compute the persistence pairs of the Vietoris--Rips filtration of a finite set with a symmetric dissimilarity in degrees 1 and 2. The triangle inequality is never used: the arguments below need only an order on the edges.
+This note proves that their output is correct.
+In degree 1 the edges are retracted onto the relative neighbourhood graph and the pairs are read from a presentation with one generator for every edge of that graph outside the minimum spanning tree.
+In degree 2 the kernel uses a matching of triangles with tetrahedra given by spanning forests of the lune graphs.
+We prove that this matching is acyclic and that the labels of the kernel are the boundary of its Morse complex.
+We also prove the rules by which relations are skipped, the treatment of equal distances, and the treatment of a distance threshold.
+\end{abstract}
+
+\section{Setting}
+
+Let $X$ be a finite set, $E$ be the set of two-element subsets of $X$, and $\leq$ be a total order on $E$.
+We write $uv$ for $\{u, v\} \in E$.
+In the application $X$ is a point cloud with distances $U \colon E \to \R$, and $\leq$ is an order in which $U$ does not decrease (Section~\ref{sec:ties}).
+Coefficients are in $\F$ throughout.
+
+For a subset $\sigma \subseteq X$ with at least two elements let $\top(\sigma)$ be its largest edge.
+For $e \in E$ let $K_e$ be the simplicial complex of all vertices and of all simplices $\sigma$ of dimension at most 3 with $\top(\sigma) \leq e$.
+Simplices of higher dimension do not affect homology in degrees at most 2.
+The complexes $K_e$, $e \in E$, form a filtration, and $H_q(K_e)$ with the maps induced by the inclusions is a persistence module indexed by $E$.
+A \emph{pair} $(b, d)$ in degree $q$ is a bar $[b, d)$ of this module with $b < d$ in $E$, and an \emph{essential class} is a bar $[b, \infty)$.
+
+\begin{definition}
+The \emph{lune} of $e = uv \in E$ is $L(e) = \{ w \in X \setminus e : uw < e \text{ and } wv < e \}$.
+The \emph{lune graph} $\Gamma(e)$ has the vertex set $L(e)$ and the edges $wx$ with $wx < e$.
+Let $G = \{ e \in E : L(e) = \emptyset \}$ be the edge set of the relative neighbourhood graph, $T$ be the edge set of the minimum spanning tree with respect to $\leq$, and $C = G \setminus T$.
+\end{definition}
+
+The triangles with $\top = uv$ are $uvw$ with $w \in L(uv)$, and the tetrahedra with $\top = uv$ are $uvwx$ with $wx$ an edge of $\Gamma(uv)$.
+We have $T \subseteq G$, since an edge with a nonempty lune is the largest edge of a triangle.
+For $e \in E$ let $E_e = \{ e' \in E : e' \leq e \}$, and $C_e$, $G_e$, $T_e$ be the intersections of $C$, $G$, $T$ with $E_e$.
+By Kruskal's algorithm $T_e$ is a spanning forest of the graph $(X, E_e)$, hence also of $(X, G_e)$.
+
+\section{Presentations}
+
+Both kernels end with the same reduction, which we state for a module given by generators and relations.
+
+\begin{lemma}\label{lem:presentation}
+Let $A$ be a finite set, $b \colon A \to E$ be a map, and $V_e = \spn\{ \one_a : b(a) \leq e \} \subseteq \F^A$.
+Let $r_1, \dots, r_m \in \F^A$ and $g(1) \leq \dots \leq g(m)$ in $E$ be such that $r_j \in V_{g(j)}$, and let $S_e = \spn\{ r_j : g(j) \leq e \}$.
+Order $A$ so that $b$ does not decrease, and reduce the matrix with the columns $r_1, \dots, r_m$ from left to right: while the last nonzero coordinate (the pivot) of a column is the pivot of an earlier column, add that column to it.
+Then the persistence module $M_e = V_e / S_e$ is a direct sum of interval modules:
+$[b(a), g(j))$ for every nonzero reduced column $j$ with pivot $a$, and $[b(a), \infty)$ for every $a \in A$ that is not a pivot.
+\end{lemma}
+
+\begin{proof}
+Let $r'_j$ be the reduced columns and $J$ be the set of $j$ with $r'_j \neq 0$.
+A column is changed only by adding earlier columns, so $r'_j \in S_{g(j)}$ and $\{ r'_j : j \in J, g(j) \leq e \}$ spans $S_e$.
+The pivots $a_j$, $j \in J$, are distinct.
+Hence the vectors $r'_j$, $j \in J$, together with $\one_a$ for $a$ not a pivot, form a basis of $\F^A$.
+Since $b$ does not decrease along the order of $A$, we have $r'_j \in V_{b(a_j)}$ and $r'_j \notin V_{e}$ for $e < b(a_j)$.
+So for every $e$ the basis vectors that lie in $V_e$ form a basis of $V_e$, namely $r'_j$ with $b(a_j) \leq e$ and $\one_a$ with $b(a) \leq e$, and a subset of them, $r'_j$ with $g(j) \leq e$, is a basis of $S_e$.
+Thus $M$ splits into the modules spanned by single basis vectors.
+The vector $r'_j$ gives the interval $[b(a_j), g(j))$, and $\one_a$ gives $[b(a), \infty)$.
+\end{proof}
+
+The intervals with $b(a) = g(j)$ are empty.
+The order of columns of equal grade and of coordinates of equal value of $b$ affects the pivots, and does not affect the module.
+
+\begin{lemma}\label{lem:skip}
+In the setting of Lemma~\ref{lem:presentation} let $I \subseteq \{1, \dots, m\}$ be such that for every $j \notin I$ the vector $r_j$ lies in the span of the vectors $r_i$ with $i \in I$, $g(i) \leq g(j)$.
+Then the relations $r_i$, $i \in I$, define the same subspaces $S_e$ and the same module.
+\end{lemma}
+
+\begin{proof}
+For every $e$ the span of $\{ r_i : i \in I, g(i) \leq e \}$ contains $r_j$ for all $j$ with $g(j) \leq e$.
+\end{proof}
+
+\section{Degree 1}
+
+\begin{definition}
+A \emph{witness rule} assigns to every $e \in E \setminus G$ an element $\omega(e) \in L(e)$.
+Let $r \colon \F^E \to \F^G$ be the linear map with $r(e) = e$ for $e \in G$ and
+\[
+r(uv) = r(uw) + r(wv), \qquad w = \omega(uv),
+\]
+for $uv \in E \setminus G$, and let $\rho \colon \F^E \to \F^C$ be $r$ followed by the restriction to $C$.
+\end{definition}
+
+The recursion is well defined since $uw, wv < uv$.
+The vectors $\rho(e)$ are the labels of the kernel: $\rho(e) = \one_e$ for $e \in C$, $\rho(e) = 0$ for $e \in T$, and $\rho(uv) = \rho(uw) + \rho(wv)$ otherwise.
+We identify $\F^E$ with the 1-chains of $K_e$ for the largest $e$.
+
+\begin{lemma}\label{lem:retraction}
+For every $e \in E$ the chain $r(e)$ is supported on $G_e$, and $e + r(e)$ is the boundary of a 2-chain of $K_e$.
+\end{lemma}
+
+\begin{proof}
+Induction on $e$.
+For $e \in G$ both statements are trivial.
+For $e = uv \notin G$ and $w = \omega(e)$ the chains $r(uw)$ and $r(wv)$ are supported on $G_e$, and
+\[
+e + r(e) = \partial(uvw) + (uw + r(uw)) + (wv + r(wv)),
+\]
+where $\top(uvw) = e$ and the other two terms are boundaries in $K_{uw}$ and $K_{wv}$.
+\end{proof}
+
+\begin{theorem}\label{thm:h1}
+For every $e \in E$ the map $z \mapsto \rho(z)$ on the 1-cycles of $K_e$ induces an isomorphism
+\[
+H_1(K_e) \to \F^{C_e} / \spn\{ \rho(\partial t) : t \text{ a triangle}, \top(t) \leq e \},
+\]
+and these isomorphisms commute with the maps induced by the inclusions $K_e \subseteq K_{e'}$ and $\F^{C_e} \subseteq \F^{C_{e'}}$.
+\end{theorem}
+
+\begin{proof}
+Let $Z$ and $B$ be the cycles and the boundaries of $K_e$ in degree 1 and $Z_G$ be the cycle space of the graph $(X, G_e)$.
+By Lemma~\ref{lem:retraction}, $z + r(z) \in B$ for every chain $z$ of $K_e$.
+So $r$ maps $Z$ into $Z_G$, it is the identity on $Z_G \subseteq Z$, and for $z \in Z$ we have $z \in B$ if and only if $r(z) \in r(B)$: if $r(z) = r(c)$ with $c \in B$, then $z = (z + r(z)) + (r(c) + c) + c \in B$.
+Hence $r$ induces an isomorphism $Z / B \to Z_G / r(B)$.
+Since $T_e$ is a spanning forest of $(X, G_e)$, the restriction of a cycle to the edges outside the forest is an isomorphism $Z_G \to \F^{C_e}$.
+Its composition with $r$ is $\rho$, and $B$ is spanned by the boundaries of the triangles of $K_e$.
+The maps commute with the inclusions because $r$ and $\rho$ do not depend on $e$.
+\end{proof}
+
+By Theorem~\ref{thm:h1} and Lemma~\ref{lem:presentation} with $A = C$, $b(c) = c$, the relations $\rho(\partial t)$ and the grades $\top(t)$, the pairs in degree 1 are the pairs (pivot, grade) of the reduction.
+The assumption $\rho(\partial t) \in V_{\top(t)}$ holds by Lemma~\ref{lem:retraction}.
+The kernel does not use all triangles.
+
+\begin{lemma}\label{lem:components}
+Let $e = uv \in E \setminus G$.
+The relation $\rho(\partial(uvw))$ is zero for $w = \omega(e)$.
+If $w$ and $x$ belong to one connected component of $\Gamma(e)$, then $\rho(\partial(uvw)) + \rho(\partial(uvx))$ lies in the span of the relations of triangles $t$ with $\top(t) < e$.
+\end{lemma}
+
+\begin{proof}
+The first statement is the definition of $\rho(e)$.
+For the second it suffices to consider an edge $wx$ of $\Gamma(e)$.
+Then $uvwx$ is a tetrahedron, and $\partial \partial (uvwx) = 0$ gives
+\[
+\rho(\partial(uvw)) + \rho(\partial(uvx)) = \rho(\partial(uwx)) + \rho(\partial(vwx)),
+\]
+where $\top(uwx), \top(vwx) < e$.
+\end{proof}
+
+\begin{corollary}\label{cor:h1}
+Let a set $W(e) \subseteq L(e)$ be given for every $e \in E \setminus G$, such that $W(e)$ meets every connected component of $\Gamma(e)$ that does not contain $\omega(e)$.
+Then the reduction of the relations $\rho(\partial(e \cup \{w\}))$, $w \in W(e)$, in the order of $e$ gives the pairs in degree 1: every $c \in C$ that is the pivot of a reduced column of grade $e$ gives the pair $(c, e)$, and every other $c \in C$ gives an essential class born at $c$.
+\end{corollary}
+
+\begin{proof}
+By induction on $e$ and Lemma~\ref{lem:components}, every relation of grade $e$ lies in the span of the chosen relations of grades at most $e$.
+The claim follows from Lemma~\ref{lem:skip}.
+\end{proof}
+
+The kernel uses the minimax witness $\omega(e)$ and one of two sets $W(e)$.
+The first consists of all $w \in L(e)$ that are not adjacent to $\omega(e)$ in $\Gamma(e)$, which contains every component other than that of $\omega(e)$.
+The second removes from the first every $w$ that has a neighbour $x$ in $\Gamma(e)$ with $x$ adjacent to $\omega(e)$ or $x < w$ in a fixed order of $X$.
+The smallest vertex of a component that does not contain $\omega(e)$ has no such neighbour, so the condition of Corollary~\ref{cor:h1} holds for both.
+The corollary holds for every witness rule.
+There are no pairs $(c, e)$ with $c = e$, since $c \in G$ and the grades are outside $G$.
+
+\section{Degree 2}
+
+\begin{definition}
+For every $e \in E \setminus G$ fix a spanning forest of $\Gamma(e)$ with one root in every connected component, and one of the components, with the root $w_0(e)$.
+For $w \in L(e)$ that is not a root let $p_e(w)$ be its parent and let $h_e(w) \geq 1$ be its distance to the root in the forest.
+The matching $\mu$ consists of the pairs
+\begin{itemize}
+\item[(a)] $(e, \; e \cup \{w_0(e)\})$ for $e \in E \setminus G$,
+\item[(b)] $(e \cup \{w\}, \; e \cup \{w, p_e(w)\})$ for $e \in E \setminus G$ and $w \in L(e)$ not a root.
+\end{itemize}
+\end{definition}
+
+The kernel takes the smallest vertex of every component as its root and the component of the smallest vertex of $L(e)$ as the first one.
+
+\begin{lemma}\label{lem:matching}
+The pairs of $\mu$ are disjoint, the two simplices of a pair have the same value of $\top$, and $\mu$ is acyclic.
+The simplices of dimensions 1 to 3 outside $\mu$ are the edges of $G$, the triangles $e \cup \{w\}$ with $w$ a root of $\Gamma(e)$ other than $w_0(e)$, and the tetrahedra $e \cup \{w, x\}$ with $wx$ an edge of $\Gamma(e)$ outside the forest.
+\end{lemma}
+
+\begin{proof}
+A pair of type (a) or (b) with a given $e$ consists of simplices with $\top = e$, because $p_e(w)$ is a neighbour of $w$ in $\Gamma(e)$.
+So pairs with different $e$ are disjoint.
+For a given $e$, the triangle $e \cup \{w\}$ is in the pair (a) if $w = w_0(e)$ and in one pair (b) if $w$ is not a root.
+A tetrahedron $e \cup \{w, x\}$ is in a pair (b) if and only if $x = p_e(w)$ or $w = p_e(x)$, and both cannot hold.
+This proves the first two statements and the list of unmatched simplices.
+
+A path of $\mu$ is a sequence $\sigma_0, \tau_0, \sigma_1, \tau_1, \dots$ with $(\sigma_i, \tau_i) \in \mu$ and $\sigma_{i+1}$ a facet of $\tau_i$ other than $\sigma_i$.
+We show that no path returns to its first simplex.
+Let the $\sigma_i$ be edges, $\sigma_i = uv$ and $\tau_i = uvw$.
+Then $\sigma_{i+1}$ is $uw$ or $vw$, so $\sigma_{i+1} < \sigma_i$.
+Let the $\sigma_i$ be triangles, $\sigma_i = uvw$ with $\top(\sigma_i) = e = uv$, and $\tau_i = uvwp$ with $p = p_e(w)$.
+Then $\sigma_{i+1}$ is $uwp$ or $vwp$, with $\top(\sigma_{i+1}) < e$, or $\sigma_{i+1} = uvp$.
+In the last case $\top(\sigma_{i+1}) = e$, and either $p$ is a root, so that $\sigma_{i+1}$ is not the first simplex of a pair and the path ends, or $h_e(p) = h_e(w) - 1$.
+So the pair $(\top(\sigma_i), h(\sigma_i))$, where $h$ is the distance of the third vertex to its root, decreases in the lexicographic order along the path.
+\end{proof}
+
+By Lemma~\ref{lem:matching} the matching $\mu$ restricts to an acyclic matching of every $K_e$.
+By discrete Morse theory \citep{forman1998} in the form for filtrations \citep{mischaikow2013}, the unmatched (critical) simplices of $K_e$ form a chain complex $M_e$ with $H_*(M_e) \cong H_*(K_e)$, the complexes $M_e$ form a filtration of the complex $M$ of all critical simplices, and the isomorphisms commute with the inclusions.
+Over $\F$ the boundary of a critical simplex $\tau$ in $M$ is the sum over the critical simplices $\sigma$ of dimension $\dim \tau - 1$ of the number of paths that start at a facet of $\tau$ and end at $\sigma$, modulo 2.
+Here a path $\sigma_0, \tau_0, \dots, \sigma_k$ ends at $\sigma_k$, and a single simplex is a path.
+
+\begin{definition}
+Let $A_2$ be the set of critical triangles.
+The label $\rho_2(t) \in \F^{A_2}$ of a triangle $t$ is defined by $\rho_2(t) = \one_t$ if $t \in A_2$, $\rho_2(t) = 0$ if $t = e \cup \{w_0(e)\}$, and
+\[
+\rho_2(uvw) = \rho_2(uvp) + \rho_2(uwp) + \rho_2(vwp), \qquad p = p_e(w),
+\]
+if $t = uvw$ with $\top(t) = e = uv$ and $w$ is not a root.
+\end{definition}
+
+\begin{lemma}\label{lem:labels}
+The coordinate of $\rho_2(t)$ at $s \in A_2$ is the number of paths of $\mu$ from $t$ to $s$ modulo 2, and $\rho_2(t)$ is supported on the critical triangles with $\top \leq \top(t)$.
+The boundary in $M$ of a critical tetrahedron $uvwx$ is
+\[
+\rho_2(uvw) + \rho_2(uvx) + \rho_2(uwx) + \rho_2(vwx).
+\]
+\end{lemma}
+
+\begin{proof}
+The recursion is well defined by the order used in the proof of Lemma~\ref{lem:matching}.
+A path from a critical triangle is that triangle alone.
+There is no path from the second simplex of a pair (a) to a critical triangle, since such a triangle is neither critical nor the first simplex of a pair.
+A path from the first simplex $uvw$ of a pair (b) continues through one of the other three facets of $uvwp$, which gives the recursion.
+The values of $\top$ do not increase along a path.
+The formula for the boundary is the description of the boundary of $M$.
+\end{proof}
+
+\begin{theorem}\label{thm:h2}
+Order the critical tetrahedra by $\top$ and the critical triangles by $\top$, and reduce the matrix whose columns are the boundaries of Lemma~\ref{lem:labels} from left to right.
+The pairs in degree 2 are the pairs $(\top(s), \top(\tau))$ with $\top(s) < \top(\tau)$, where the critical triangle $s$ is the pivot of the reduced column of the critical tetrahedron $\tau$.
+For every $e \in E$ the number of essential classes of degree 2 born at $e$ is the number of critical triangles with $\top = e$ that are not pivots minus the number of pairs $(c, e)$ in degree 1.
+\end{theorem}
+
+\begin{proof}
+Refine the filtration of $M$ to a filtration that adds one critical simplex at a time, in an order in which $\top$ does not decrease, the dimension does not decrease among simplices of equal $\top$, and the triangles and the tetrahedra follow the orders of the reduction.
+The persistence algorithm \citep{edelsbrunner2002} applied to the refinement reduces the columns of every dimension separately, and pairs the pivot $s$ of a reduced column with the simplex $\tau$ of that column: a class is born when $s$ is added and dies when $\tau$ is added.
+For the filtration $M_e$, $e \in E$, this is a bar $[\top(s), \top(\tau))$, which is empty if $\top(s) = \top(\tau)$.
+This gives the first statement.
+
+In the refinement every critical triangle is either the pivot of a tetrahedron, or it gives a class of degree 2 that does not die, or it kills a class of degree 1 and is paired with a critical edge.
+A critical edge $c$ and a critical triangle with $\top = e$ satisfy $c \neq e$, since $c \in G$ and $e \notin G$.
+So the triangles of the third kind with $\top = e$ correspond to the bars $[c, e)$ of $H_1(K_e)$, $e \in E$, that is, to the pairs $(c, e)$ in degree 1.
+The triangles of the second kind with $\top = e$ are the essential classes born at $e$.
+\end{proof}
+
+In the filtration of all of $E$ the complex $K_e$ for the largest $e$ is a full simplex, there are no essential classes, and the kernel returns the pairs of the first statement.
+The relation of a tetrahedron of a pair (b) is zero by the definition of $\rho_2$, so the kernel lists the edges of the lune graphs outside the forests only.
+
+It does not use all of these either.
+Call an edge $wx$ of $\Gamma(e)$ \emph{covered} if there is $y \in L(e)$ with $wy < wx$ and $xy < wx$, that is, if the lune of $wx$ meets the lune of $e$.
+
+\begin{lemma}\label{lem:covered}
+Let $e = uv \in E \setminus G$ and let $wx$ be an edge of $\Gamma(e)$ covered by $y$.
+Then $wy$ and $xy$ are edges of $\Gamma(e)$, $\top(uwxy), \top(vwxy) < e$, and
+\[
+\rho_2(\partial(uvwx)) = \rho_2(\partial(uvwy)) + \rho_2(\partial(uvxy)) + \rho_2(\partial(uwxy)) + \rho_2(\partial(vwxy)).
+\]
+\end{lemma}
+
+\begin{proof}
+All edges of $uvwxy$ other than $e$ are smaller than $e$, since $w, x, y \in L(e)$ and $wy, xy < wx < e$.
+So $uvwxy$ is a simplex of $K_e$, its five facets are the tetrahedra of the formula, $\partial \partial (uvwxy) = 0$, and $\rho_2$ is linear.
+\end{proof}
+
+\begin{corollary}\label{cor:h2}
+Theorem~\ref{thm:h2} holds for the matrix whose columns are the boundaries of the critical tetrahedra $e \cup \{w, x\}$ with $wx$ not covered.
+\end{corollary}
+
+\begin{proof}
+Every tetrahedron $\tau$ with $\top(\tau) = e$ is $e \cup \{w, x\}$ for an edge $wx$ of $\Gamma(e)$, and $\rho_2(\partial \tau)$ is zero if $wx$ is in the forest and is the column of $\tau$ otherwise.
+Order the tetrahedra by $(e, wx)$ lexicographically.
+By induction in this order and Lemma~\ref{lem:covered}, $\rho_2(\partial \tau)$ lies in the span of the columns of the remaining tetrahedra with $\top \leq \top(\tau)$: for a covered $wx$ the four terms of the lemma come earlier in the order, two with the same $e$ and two with a smaller one.
+So for every $e$ the columns with $\top \leq e$ span the same subspace before and after the covered edges are removed (Lemma~\ref{lem:skip}), and the set of pivots of the reduced columns with $\top \leq e$ is determined by this subspace.
+Both statements of the theorem depend on these sets only.
+\end{proof}
+
+The edges of $\Gamma(e)$ that are not covered are the edges of the relative neighbourhood graph of $L(e)$ that are smaller than $e$.
+So the relations of degree 2 at $e$ come from this graph minus the forest, as the births of degree 1 come from the relative neighbourhood graph of $X$ minus the spanning tree.
+The kernel tests the rule on four vertices $y$ that are fixed for the pair $wx$ before it forms a column, and on all $y$ for the nonzero columns.
+
+\begin{lemma}\label{lem:apex}
+Let $e = uv \in E \setminus G$, let $a \in L(e)$ be adjacent in $\Gamma(e)$ to every other vertex of $L(e)$, and let the forest of $\Gamma(e)$ be the star at $a$.
+Then there is no critical triangle with $\top = e$, and for every tetrahedron $uvwx$ with $\top = e$
+\[
+\rho_2(\partial(uvwx)) = \rho_2(\partial(uwxa)) + \rho_2(\partial(vwxa)), \qquad \top(uwxa), \top(vwxa) < e,
+\]
+if $w, x \neq a$, and $\rho_2(\partial(uvwx)) = 0$ otherwise.
+\end{lemma}
+
+\begin{proof}
+$\Gamma(e)$ is connected, so its only root is $w_0(e) = a$.
+If $a \in \{w, x\}$ then $wx$ is an edge of the forest.
+Otherwise $uvwxa$ is a simplex with $\top = e$, as in Lemma~\ref{lem:covered}, and of its five facets $uvwa$ and $uvxa$ are tetrahedra of pairs (b), with $\rho_2 \partial = 0$.
+\end{proof}
+
+So Corollary~\ref{cor:h2} also holds without the columns of the edges $e$ of Lemma~\ref{lem:apex}: in the induction of its proof they are sums of columns with a smaller $\top$.
+The kernel looks for an apex in every lune graph, and forms the graph, a forest by propagation and the columns only where there is none.
+In the terms of edge collapse, an edge with an apex is dominated at the moment it enters the filtration.
+
+\section{Equal distances and absent edges}\label{sec:ties}
+
+Let $U \colon E \to \R \cup \{\infty\}$ be a function that is not necessarily injective, and let $\leq$ be a total order on $E$ in which $U$ does not decrease.
+The kernels take the order of a stable sort of the values of $U$.
+The Vietoris--Rips complex at the scale $s$ is $K_{e(s)}$, where $e(s)$ is the largest edge with $U \leq s$.
+So the persistence module indexed by the scales is obtained from the module indexed by $E$ by this change of index: a pair $(b, d)$ gives the bar $[U(b), U(d))$, which is empty if $U(b) = U(d)$.
+The pairs depend on the order $\leq$, and the bars of positive length do not.
+
+\begin{corollary}\label{cor:prefix}
+Let $e^* \in E$ and consider the filtration $K_e$, $e \leq e^*$, in which the edges larger than $e^*$ are absent.
+Its pairs in degrees 1 and 2 are the pairs $(b, d)$ of the whole filtration with $d \leq e^*$.
+Its essential classes are born at the edges $b \leq e^*$ of the pairs $(b, d)$ with $d > e^*$ and of the essential classes of the whole filtration.
+\end{corollary}
+
+\begin{proof}
+The module of the shorter filtration is the restriction of the module indexed by $E$ to the indices $e \leq e^*$.
+\end{proof}
+
+A threshold $s$ corresponds to $e^* = e(s)$, and edges with $U = \infty$ are the last in the order and are never present.
+The lunes, the lune graphs, the labels and the relations of the edges $e \leq e^*$ use only edges smaller than $e$, and $T_{e^*}$ is a spanning forest of $(X, E_{e^*})$.
+So the kernels compute the pairs and the essential classes of Corollary~\ref{cor:prefix} from tables over the edges $e \leq e^*$ alone, by Corollary~\ref{cor:h1} and Theorem~\ref{thm:h2}.
+
+\begin{corollary}\label{cor:radius}
+Let $v \in X$ be joined to every other vertex by an edge with $U < \infty$, and let $e^*$ be the largest of these edges.
+Then every pair $(b, d)$ in degrees 1 and 2 has $d \leq e^*$, and the filtration $K_e$, $e \leq e^*$, has the same pairs as the whole filtration and no essential classes.
+\end{corollary}
+
+\begin{proof}
+For $e \geq e^*$ the complex $K_e$ contains all edges at $v$ and is a flag complex, so it is a cone with apex $v$ and its homology in positive degrees is zero.
+A pair $(b, d)$ is a class that is nonzero in $K_e$ for $b \leq e < d$, so $d \leq e^*$.
+The rest is Corollary~\ref{cor:prefix}.
+\end{proof}
+
+The kernel of degree 1 stops earlier.
+The births are the elements of $C$, which it finds first.
+If every $c \in C$ with $c \leq e'$ is the pivot of a reduced column of grade at most $e$, for some $e \leq e'$, then by Corollary~\ref{cor:prefix} the pairs of the filtration $K_{e''}$, $e'' \leq e'$, are these pairs: a further pair would need a further birth.
+So the reduction is carried out for the grades in increasing order and ends at the first such $e$ (the stopping rule of \citet{koyama2023}).
+
+The kernels leave out the edges with $U$ larger than the enclosing radius $\min_v \max_w U(vw)$, as Ripser does \citep{bauer2021}.
+The edges that remain form a set $E_{e'}$ with $e' \geq e^*$ for a vertex $v$ at which the minimum is attained, and the corollary applies to $e'$ as well.
+
+\section{The reduction in few rounds}\label{sec:dense}
+
+The reduction of Lemma~\ref{lem:presentation} adds one column at a time, and the number of additions to one column can be large.
+The next form takes few rounds.
+
+\begin{lemma}\label{lem:dense}
+In the setting of Lemma~\ref{lem:presentation} repeat the following round on the columns $r_1, \dots, r_m$ until it changes nothing.
+For every $a \in A$ that is a pivot, let $o(a)$ be the first column with the pivot $a$.
+To every column $j$ add at once the columns $o(a)$ over all nonzero coordinates $a$ of the column $j$ with $o(a) < j$.
+The rounds end, and at the end the nonzero columns have distinct pivots, which are the pivots of the left-to-right reduction.
+\end{lemma}
+
+\begin{proof}
+A column is changed only by adding earlier columns, in the state they have at the start of the round, so after every round the columns $1, \dots, j$ span the same subspace as $r_1, \dots, r_j$.
+At the end no column $j$ has a nonzero coordinate $a$ with $o(a) < j$; for $a$ the pivot of $j$ this says $o(a) = j$, so the pivots are distinct.
+A matrix obtained by additions of earlier columns in which the nonzero columns have distinct pivots has the pivots of the left-to-right reduction: the pivots of the columns $1, \dots, j$ are the last nonzero coordinates of the vectors of $\spn\{ r_1, \dots, r_j \}$.
+The rounds end by induction on $j$.
+The first column never changes.
+Suppose the columns before $j$ do not change from some round on.
+Then the set $P$ of the $a$ with $o(a) < j$ is fixed, and so are the columns $o(a)$, $a \in P$; the column $o(a)$ has the pivot $a$ and no other coordinate in $P$ above $a$.
+So a round removes the largest coordinate of the column $j$ that lies in $P$ and adds no larger coordinate in $P$: this coordinate decreases until there is none.
+\end{proof}
+
+A round is a product of two matrices over $\F$: the coordinates to clear, and the columns $o(a)$.
+The columns that are added have been cleared in the rounds before, so a column is cleared along chains of doubling length.
+On the matrices of the benchmark the rounds number 4 to 8, where the left-to-right reduction in rounds of one addition per column takes 12 to 106; we have no bound.
+Clearing every owned coordinate and not only the pivot is the exhaustive reduction of sequential codes \citep{edelsbrunner2020}.
+The parallel reduction of \citet{mendozasmith2017} adds one column to a column per round, the one with the same pivot.
+
+\section{Coordinates left out in degree 2}\label{sec:compress}
+
+Call a critical triangle \emph{negative} if it is the death of a pair in degree 1 for the refinement in the proof of Theorem~\ref{thm:h2}, pairs of equal $\top$ included.
+
+\begin{lemma}\label{lem:compress}
+In the reduction of Theorem~\ref{thm:h2} no column has a negative triangle as its last nonzero coordinate at any time.
+So the coordinates of the negative triangles can be deleted from all columns, and the pivots stay the same.
+A critical triangle that is not negative and not a pivot is an essential class.
+The negative triangles are found by the reduction in degree 1 of the Morse complex of $\mu$: with $\lambda$ the linear map on edges given by $\lambda(c) = \one_c$ for $c \in C$, $\lambda(t) = 0$ for $t \in T$ and $\lambda(e) = \lambda(\partial(e \cup \{w_0(e)\}) + e)$ for the other edges, reduce the vectors $\lambda(\partial s)$ of the critical triangles $s$ from left to right in their order; $s$ is negative when its reduced vector is not zero.
+\end{lemma}
+
+\begin{proof}
+A column is the boundary of a critical tetrahedron in the Morse complex, and a sum of columns is a cycle $z$ of that complex.
+Let $s$ be the last triangle of $z \neq 0$.
+Then $\partial z = 0$ writes the boundary of $s$ as the sum of the boundaries of earlier critical triangles, so in the reduction in degree 1 the column of $s$ becomes zero: $s$ is not negative.
+A coordinate that is never the last one of a column does not enter the choice of the columns that are added, so deleting it changes no pivot.
+The third statement is the count of Theorem~\ref{thm:h2}.
+The boundary of a critical triangle in the Morse complex follows the gradient paths from its edges, which pass through the pairs of an edge with a triangle only: an edge $e \notin G$ is replaced by the other two edges of $e \cup \{w_0(e)\}$, an edge of $T$ leads to no critical edge, and an edge of $C$ is critical.
+This is $\lambda$, and the persistence algorithm in degree 1 on the Morse complex is the reduction of the vectors $\lambda(\partial s)$.
+\end{proof}
+
+Deleting the rows of negative simplices is the compression of \citet{bauer2014}.
+On Gaussian points 31 to 43\% of the critical triangles remain.
+
+\section{Vertices that leave the filtration, and sparse filtrations}\label{sec:limits}
+
+Let $\beta \colon E \to \R \cup \{\infty\}$ be values of the edges that do not decrease along $\leq$, and $\ell \colon X \to \R \cup \{\infty\}$ be \emph{limits} of the vertices.
+A subset $\sigma \subseteq X$ with at least two elements is \emph{admitted} if $\beta(\top(\sigma)) < \infty$ and $\beta(\top(\sigma)) \leq \ell(x)$ for all $x \in \sigma$.
+A subset of an admitted set is admitted: its largest edge is not larger and its vertices are among those of $\sigma$.
+So the vertices and the admitted simplices of dimension at most 3 with $\top(\sigma) \leq e$ form a complex $K^\ell_e$, and these complexes form a filtration.
+Without limits ($\ell = \infty$) this is the filtration of Section~\ref{sec:ties} with the edges of infinite value absent.
+For an admitted edge $e = uv$ let
+\[
+L^\ell(e) = \{ w \in L(e) : \ell(w) \geq \beta(e) \},
+\]
+and $\Gamma^\ell(e)$ be the graph on $L^\ell(e)$ with the edges $wx < e$.
+For $w \in L^\ell(e)$ the edges $uw$, $wv$ are admitted, since $\beta(uw) \leq \beta(e) \leq \min(\ell(u), \ell(w))$, and so are the edges of $\Gamma^\ell(e)$.
+Hence the triangles of the filtration with $\top = e$ are $uvw$ with $w \in L^\ell(e)$, and the tetrahedra are $uvwx$ with $wx$ an edge of $\Gamma^\ell(e)$.
+Let $G^\ell$ be the set of admitted edges with $L^\ell(e) = \emptyset$, $T^\ell$ be the minimum spanning forest of the graph of admitted edges, and $C^\ell = G^\ell \setminus T^\ell$.
+As before $T^\ell \subseteq G^\ell$.
+
+\begin{lemma}\label{lem:limits}
+Lemma~\ref{lem:retraction}, Theorem~\ref{thm:h1}, Lemma~\ref{lem:components} and Corollary~\ref{cor:h1} hold for the filtration $K^\ell$ with $L^\ell$, $\Gamma^\ell$, $G^\ell$, $T^\ell$, $C^\ell$ in place of $L$, $\Gamma$, $G$, $T$, $C$, for witness rules with $\omega(e) \in L^\ell(e)$.
+\end{lemma}
+
+\begin{proof}
+The proofs use the complex only through the following facts, which hold for $K^\ell$ by the remarks above.
+For an admitted $e = uv \notin G^\ell$ and $w \in L^\ell(e)$, $uvw$ is a triangle of the complex with $\top(uvw) = e$ whose other edges are edges of the complex smaller than $e$ (Lemma~\ref{lem:retraction}).
+The boundaries of $K^\ell_e$ in degree 1 are spanned by the boundaries of its triangles, and $T^\ell_e$ is a spanning forest of the graph of the edges of $K^\ell_e$, hence of $(X, G^\ell_e)$ (Theorem~\ref{thm:h1}).
+For an edge $wx$ of $\Gamma^\ell(e)$ the triangles $uwx$ and $vwx$ belong to the complex and have $\top < e$; the identity of Lemma~\ref{lem:components} is the vanishing of the sum of the boundaries of the four faces of $uvwx$ as a chain, which does not need $uvwx$ itself.
+\end{proof}
+
+So the kernel for graphs computes the pairs of $K^\ell$ when it restricts every lune to the vertices $w$ with $\ell(w) \geq \beta(e)$ and leaves out the edges that are not admitted.
+
+\paragraph{Sparse filtrations.}
+Let $d$ be a metric on $X$, $0 < \varepsilon < 1$, and $\lambda \colon X \to (0, \infty]$.
+Following \citet{cavanna2015} in the parametrisation of the Gudhi library, a point $x$ carries at scale $a$ a ball of radius $\varrho_x(a) = \min(a / 2, \lambda(x) / \varepsilon)$ and leaves at $\ell(x) = 2 \lambda(x) / (\varepsilon (1 - \varepsilon))$.
+The balls of $u$ and $v$, $\lambda(v) \leq \lambda(u)$, meet from the value $\beta(uv) = d(u, v)$ on if $\varepsilon d(u, v) \leq 2 \lambda(v)$, and from $\beta(uv) = 2 (d(u, v) - \lambda(v) / \varepsilon)$ on if $2 \lambda(v) < \varepsilon d(u, v) \leq \lambda(u) + \lambda(v)$; otherwise they never meet, $\beta(uv) = \infty$.
+The sparse filtration is $K^\ell$ for these $\beta$ and $\ell$.
+\citet{cavanna2015} take for $\lambda$ the insertion radii of a farthest-point order and prove that the filtration is multiplicatively interleaved with the Vietoris--Rips filtration, with the factor $1 / (1 - \varepsilon)$ in this parametrisation.
+We say that $\lambda$ \emph{covers} if for every $s > 0$ and every $x \in X$ there is $y \in X$ with $\lambda(y) \geq s$ and $d(x, y) \leq s$.
+
+\begin{lemma}\label{lem:covering}
+Let $\lambda$ cover. Then for every $a > 0$ and every $x \in X$:
+\begin{enumerate}
+\item there is $y$ with $\ell(y) \geq a$ and $d(x, y) + (1 - \varepsilon) a / 2 \leq \varrho_y(a)$;
+\item if $\ell(x) < \infty$, there is $y$ with $\ell(y) > \ell(x)$ and $d(x, y) + \varrho_x(\ell(x)) \leq \varrho_y(\ell(x))$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) Let $s = \varepsilon a / 2$.
+A point $y$ with $\lambda(y) \geq s$ has $\ell(y) \geq a / (1 - \varepsilon) \geq a$ and $\varrho_y(a) = a / 2$.
+If $\lambda(x) \geq s$, take $y = x$.
+Otherwise take $y$ with $\lambda(y) \geq s$ and $d(x, y) \leq s$: then $d(x, y) + (1 - \varepsilon) a / 2 \leq a / 2$.
+(2) We have $\varrho_x(\ell(x)) = \lambda(x) / \varepsilon$.
+Let $s = \lambda(x) / (1 - \varepsilon)$ and $y$ be a point with $\lambda(y) \geq s$ and $d(x, y) \leq s$.
+Then $\ell(y) \geq \ell(x) / (1 - \varepsilon) > \ell(x)$ and
+$\varrho_y(\ell(x)) = \min(\lambda(x) / (\varepsilon (1 - \varepsilon)), \lambda(y) / \varepsilon) = \lambda(x) / (\varepsilon (1 - \varepsilon)) = \lambda(x) / \varepsilon + \lambda(x) / (1 - \varepsilon) \geq \varrho_x(\ell(x)) + d(x, y)$.
+\end{proof}
+
+In a space in which the points are centres of balls (for a finite metric space, $\ell_\infty$), statement (1) says that the balls of radius $(1 - \varepsilon) a / 2$ around all points lie in the union of the balls $\varrho_y(a)$ of the points that have not left at $a$, which lies in the union of the balls of radius $a / 2$; statement (2) says that the ball of a point that leaves lies in the ball of a point that stays longer.
+These are the two statements for which the proof of \citet{cavanna2015} uses the farthest-point order (their covering lemma); the rest of that proof, the nerve of the cones over the balls, does not refer to the order.
+We have not written that part out again: that the interleaving holds for every covering $\lambda$ rests on this reading of their proof, and is checked numerically in the tests of the package against the exact bars.
+
+Covering radii arise without a farthest-point order.
+Let $N_0 \subset N_1 \subset \dots \subset N_k = X$ with $N_0$ one point, $m_i$ be the largest distance of a point of $X$ to $N_{i-1}$, and $\lambda = \infty$ on $N_0$, $\lambda = m_i$ on $N_i \setminus N_{i-1}$.
+The $m_i$ do not increase, and for $s \in (m_{i+1}, m_i]$ (with $m_{k+1} = 0$, and $i = 0$ for $s > m_1$) the points with $\lambda \geq s$ contain $N_i$, which is within $m_{i+1} < s$ of every point: $\lambda$ covers.
+The package chooses the sets in rounds of many points that are far from each other, and can keep the sets of an earlier cloud when the points have moved; only the number of edges, not the statement above, depends on how the sets are chosen.
+
+\section{Vectors modulo the dead coordinates}\label{sec:alive}
+
+In the setting of Lemma~\ref{lem:presentation} let $r'_1, \dots, r'_m$ be the reduced columns, $P_i$ be the set of pivots of the nonzero columns among $r'_1, \dots, r'_i$ (the coordinates that are dead after column $i$), and $S^i = \spn\{ r_1, \dots, r_i \}$.
+The nonzero $r'_j$, $j \leq i$, form a basis of $S^i$ with distinct pivots, so $\F^A = S^i \oplus \F^{A \setminus P_i}$.
+Let $\nu_i \colon \F^A \to \F^{A \setminus P_i}$ be the projection along $S^i$: the vector $\nu_i(v)$ is the unique vector without coordinates in $P_i$ that differs from $v$ by an element of $S^i$.
+
+\begin{lemma}\label{lem:alive}
+Let $0 \leq i < m$ and reduce the columns $\nu_i(r_{i+1}), \dots, \nu_i(r_m)$ from left to right among themselves, with the result $n'_{i+1}, \dots, n'_m$.
+Then for every $j > i$ the column $n'_j$ is zero if and only if $r'_j$ is zero, and otherwise both have the same pivot.
+Moreover $\nu_{i'} \circ \nu_i = \nu_{i'}$ for $i \leq i'$, and $\nu_i(v)$ is obtained from $v$ by replacing every coordinate $a \in P_i$ of $v$ by the vector $\nu_i(\one_a)$, whose coordinates are smaller than $a$.
+\end{lemma}
+
+\begin{proof}
+For a subspace $S$ with a basis of distinct pivots and a vector $v$, an element of $v + S$ whose pivot is not a pivot of the basis has the smallest pivot among the elements of $v + S$ (a nonzero element of $S$ has the pivot of a basis vector, so adding it either leaves the pivot or replaces it by a larger one); and if $v \in S$, zero is the only element of $v + S$ whose pivot is not a pivot of the basis.
+The column $r'_j$ is such an element of $r_j + S^{j-1}$ for the basis $\{ r'_k : k < j, r'_k \neq 0 \}$.
+The column $n'_j$ lies in $\nu_i(r_j) + \spn\{ \nu_i(r_k) : i < k < j \} \subseteq r_j + S^{j-1}$, because $\nu_i(v) + v \in S^i \subseteq S^{j-1}$.
+The nonzero vectors among $r'_1, \dots, r'_i, n'_{i+1}, \dots, n'_{j-1}$ have distinct pivots (those of the $n'$ are outside $P_i$) and span $S^{j-1}$, and the pivot of $n'_j$ is none of them.
+So $n'_j$ and $r'_j$ are both the zero vector or both have the smallest pivot of $r_j + S^{j-1}$.
+The composition $\nu_{i'} \circ \nu_i$ has values in $\F^{A \setminus P_{i'}}$ and differs from the identity by elements of $S^i + S^{i'} = S^{i'}$, so it is $\nu_{i'}$.
+The last statement is the linearity of $\nu_i$; $\nu_i(\one_a)$ is the reduced column with the pivot $a$ without that pivot, mapped by $\nu_i$, and the coordinates of that column are at most $a$.
+\end{proof}
+
+The kernel for graphs on filtrations with limits takes the relations in segments.
+It keeps $\nu_i(\one_a)$ for the dead coordinates (the substitution), applies it to a label when a later segment reads the label, and reduces every segment on its own, with the rounds of Lemma~\ref{lem:dense}: by Lemma~\ref{lem:alive} the pairs are those of Corollary~\ref{cor:h1}.
+A vector then has coordinates only among the classes that are alive, which on a filtration over many scales are few where the births are many.
+
+\section{Relation to earlier work}
+
+The relative neighbourhood graph as the set of edges that can give birth in degree 1, and the complex in which an edge keeps one triangle for every connected component of its lune, are due to \citet{koyama2023}, who prove that the inclusion of this complex induces isomorphisms in homology of degree 1 (their Theorem 4.1). It is not homotopy equivalent to the Vietoris--Rips complex (their Remark 4.8); their appendix proves the analogue in degree $q$ for a different complex in every degree, built from the lunes of $q$-simplices (their Theorem A.5).
+\citet{koyama2024} match a simplex with its coface on the earliest vertex of its lune and obtain an acyclic matching from apparent pairs \citep{bauer2021}.
+The labels of degree 1 are an annotation in the sense of \citet{busaryev2012}.
+The pairs (b) of triangles with tetrahedra along spanning forests of the lune graphs, Lemma~\ref{lem:matching}, Lemma~\ref{lem:labels} and Corollary~\ref{cor:h2} are not taken from these papers.
+We have not found them elsewhere, and this has to be checked again before a publication.
+
+\begin{thebibliography}{99}
+
+\bibitem[Bauer(2021)]{bauer2021}
+U.~Bauer.
+\newblock Ripser: efficient computation of {V}ietoris--{R}ips persistence barcodes.
+\newblock \emph{Journal of Applied and Computational Topology}, 5:391--423, 2021.
+
+\bibitem[Bauer et~al.(2014)Bauer, Kerber, and Reininghaus]{bauer2014}
+U.~Bauer, M.~Kerber, and J.~Reininghaus.
+\newblock Clear and compress: computing persistent homology in chunks.
+\newblock In \emph{Topological Methods in Data Analysis and Visualization III}, Springer, 2014.
+
+\bibitem[Busaryev et~al.(2012)Busaryev, Cabello, Chen, Dey, and Wang]{busaryev2012}
+O.~Busaryev, S.~Cabello, C.~Chen, T.~K. Dey, and Y.~Wang.
+\newblock Annotating simplices with a homology basis and its applications.
+\newblock In \emph{Scandinavian Symposium and Workshops on Algorithm Theory}, 2012. arXiv:1107.3793.
+
+\bibitem[Cavanna et~al.(2015)Cavanna, Jahanseir, and Sheehy]{cavanna2015}
+N.~J. Cavanna, M.~Jahanseir, and D.~R. Sheehy.
+\newblock A geometric perspective on sparse filtrations.
+\newblock In \emph{Proceedings of the Canadian Conference on Computational Geometry}, 2015. arXiv:1506.03797.
+
+\bibitem[Edelsbrunner et~al.(2002)Edelsbrunner, Letscher, and Zomorodian]{edelsbrunner2002}
+H.~Edelsbrunner, D.~Letscher, and A.~Zomorodian.
+\newblock Topological persistence and simplification.
+\newblock \emph{Discrete \& Computational Geometry}, 28:511--533, 2002.
+
+\bibitem[Edelsbrunner and {\"O}lsb{\"o}ck(2020)]{edelsbrunner2020}
+H.~Edelsbrunner and K.~{\"O}lsb{\"o}ck.
+\newblock Tri-partitions and bases of an ordered complex.
+\newblock \emph{Discrete \& Computational Geometry}, 2020.
+
+\bibitem[Forman(1998)]{forman1998}
+R.~Forman.
+\newblock Morse theory for cell complexes.
+\newblock \emph{Advances in Mathematics}, 134(1):90--145, 1998.
+
+\bibitem[Koyama et~al.(2023)Koyama, M{\'e}moli, Robins, and Turner]{koyama2023}
+M.~A. Koyama, F.~M{\'e}moli, V.~Robins, and K.~Turner.
+\newblock Computation of degree-1 persistent homology on larger point-clouds using the reduced {V}ietoris--{R}ips filtration.
+\newblock arXiv:2307.16333, 2023.
+
+\bibitem[Koyama et~al.(2024)Koyama, Robins, and Turner]{koyama2024}
+M.~A. Koyama, V.~Robins, and K.~Turner.
+\newblock The distilled {V}ietoris--{R}ips filtration for persistent homology and a new memory-efficient algorithm.
+\newblock arXiv:2412.07805, 2024.
+
+\bibitem[Mendoza-Smith and Tanner(2017)]{mendozasmith2017}
+R.~Mendoza-Smith and J.~Tanner.
+\newblock Parallel multi-scale reduction of persistent homology filtrations.
+\newblock arXiv:1708.04710, 2017.
+
+\bibitem[Mischaikow and Nanda(2013)]{mischaikow2013}
+K.~Mischaikow and V.~Nanda.
+\newblock Morse theory for filtrations and efficient computation of persistent homology.
+\newblock \emph{Discrete \& Computational Geometry}, 50:330--353, 2013.
+
+\end{thebibliography}
+
+\end{document}

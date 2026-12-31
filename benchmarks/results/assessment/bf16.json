@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "device": "H100",
+  "torch": "2.16.0+cu132",
+  "jax": "0.12.2",
+  "input": "cloud_mnist-activations_one_cloud_of_4096.npy",
+  "sha256": "43218a8df922e1eb80c1983821af1858604ce597a1114a3bc524e34625a66e0e",
+  "results": [
+    {
+      "route": "torch",
+      "bars": 2848,
+      "max_length_error": 5.819643034143951e-07,
+      "max_gradient_error": 0.00048828125
+    },
+    {
+      "route": "jax",
+      "bars": 2848,
+      "max_length_error": 5.755415282138188e-07,
+      "max_gradient_error": 0.0009765625
+    },
+    {
+      "route": "jax-jit",
+      "bars": 2848,
+      "max_length_error": 5.755415282138188e-07,
+      "max_gradient_error": 0.0009765625
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "atol": 1e-09,
+ "cells": {
+  "2-D TopoMortar patches 80 x 48^2/fresh": {
+   "count": 80,
+   "differ": 8,
+   "max_abs": 0.5330833557486585
+  },
+  "2-D TopoMortar patches 80 x 48^2/trained": {
+   "count": 80,
+   "differ": 0,
+   "max_abs": 1.7763568394002505e-15
+  },
+  "2-D whole images 10 x 512^2/fresh": {
+   "count": 10,
+   "differ": 10,
+   "max_abs": 1.6483160112229598
+  },
+  "2-D whole images 10 x 512^2/trained": {
+   "count": 10,
+   "differ": 0,
+   "max_abs": 5.684341886080802e-14
+  },
+  "3-D CREMI crops 2 x 32 x 192 x 192/fresh": {
+   "count": 2,
+   "differ": 0,
+   "max_abs": 3.637978807091713e-12
+  },
+  "3-D CREMI crops 2 x 32 x 192 x 192/trained": {
+   "count": 2,
+   "differ": 0,
+   "max_abs": 2.842170943040401e-14
+  },
+  "3-D paper patch 96 x 96 x 48/fresh": {
+   "count": 1,
+   "differ": 0,
+   "max_abs": 0.0
+  },
+  "3-D paper patch 96 x 96 x 48/trained": {
+   "count": 1,
+   "differ": 0,
+   "max_abs": 2.842170943040401e-14
+  },
+  "3-D whole 128^3/fresh": {
+   "count": 1,
+   "status": "over 300 s"
+  },
+  "3-D whole 128^3/trained": {
+   "count": 1,
+   "differ": 0,
+   "max_abs": 5.684341886080802e-14
+  },
+  "3-D whole 192 x 192 x 96/fresh": {
+   "count": 1,
+   "status": "over 300 s"
+  },
+  "3-D whole 192 x 192 x 96/trained": {
+   "count": 1,
+   "differ": 0,
+   "max_abs": 0.0
+  }
+ },
+ "reference": "betti_matching_6394a20.json (official)",
+ "rtol": 1e-09,
+ "torch": "1eedd2f"
+}

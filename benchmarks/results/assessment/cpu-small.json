@@ -1,0 +1,180 @@
+{
+  "device": "cpu",
+  "seed": 17,
+  "runs": 20,
+  "steps": 50,
+  "large": false,
+  "versions": {
+    "torch": "2.16.0",
+    "jax": "0.12.2"
+  },
+  "cells": {
+    "embedding/torch": {
+      "route": "torch",
+      "shape": [
+        24,
+        8
+      ],
+      "first_ms": 19.534903000021586,
+      "median_ms": 1.1022074995707953,
+      "p95_ms": 1.367506450151268,
+      "value": 10.834297180175781,
+      "last_value": 10.29990005493164,
+      "live_bytes": []
+    },
+    "embedding/jax": {
+      "route": "jax-jit",
+      "shape": [
+        24,
+        8
+      ],
+      "first_ms": 557.0419270006823,
+      "median_ms": 0.16277550093946047,
+      "p95_ms": 0.1957630489414442,
+      "value": 10.834293365478516,
+      "last_value": 10.299896240234375,
+      "live_bytes": []
+    },
+    "geometry/torch": {
+      "route": "torch",
+      "shape": [
+        24,
+        2
+      ],
+      "first_ms": 14.108728999417508,
+      "median_ms": 10.657319997335435,
+      "p95_ms": 10.841838049600483,
+      "value": 1.5374587774276733,
+      "last_value": 1.3686875104904175,
+      "live_bytes": []
+    },
+    "geometry/jax": {
+      "route": "torch pairs + jax-jit",
+      "shape": [
+        24,
+        2
+      ],
+      "first_ms": 121.00505700072972,
+      "median_ms": 5.837721000716556,
+      "p95_ms": 6.023947598441738,
+      "value": 1.5374587774276733,
+      "last_value": 1.3686875104904175,
+      "live_bytes": []
+    },
+    "attention/torch": {
+      "route": "torch",
+      "shape": [
+        32,
+        32
+      ],
+      "first_ms": 3.4958069991262164,
+      "median_ms": 3.0782084995735204,
+      "p95_ms": 3.1267294467397737,
+      "value": [
+        0.9396601319313049,
+        15.0
+      ]
+    },
+    "attention/jax": {
+      "route": "jax",
+      "shape": [
+        32,
+        32
+      ],
+      "first_ms": 9177.018851998582,
+      "median_ms": 13.516795501345769,
+      "p95_ms": 22.682064998843998,
+      "value": [
+        0.9396601319313049,
+        15.0
+      ]
+    },
+    "image/torch": {
+      "route": "torch",
+      "shape": [
+        2,
+        12,
+        12
+      ],
+      "first_ms": 25.5473860015627,
+      "median_ms": 23.537400000350317,
+      "p95_ms": 23.939932701614453,
+      "value": 3.5915300846099854,
+      "last_value": 2.867701530456543,
+      "live_bytes": []
+    },
+    "image/jax": {
+      "route": "torch pairs + jax-jit",
+      "shape": [
+        2,
+        12,
+        12
+      ],
+      "first_ms": 265.38903600157937,
+      "median_ms": 12.856269000621978,
+      "p95_ms": 16.761724999378202,
+      "value": 3.5915300846099854,
+      "last_value": 2.867701530456543,
+      "live_bytes": []
+    },
+    "volume/torch": {
+      "route": "torch",
+      "shape": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "first_ms": 30.855517001327826,
+      "median_ms": 28.814464500101167,
+      "p95_ms": 35.25408600180526,
+      "value": 2.7971222400665283,
+      "last_value": 1.7977185249328613,
+      "live_bytes": []
+    },
+    "volume/jax": {
+      "route": "torch pairs + jax-jit",
+      "shape": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "first_ms": 249.3037629974424,
+      "median_ms": 28.39806550036883,
+      "p95_ms": 29.634320900731836,
+      "value": 2.7971222400665283,
+      "last_value": 1.7977185249328613,
+      "live_bytes": []
+    },
+    "field/torch": {
+      "route": "torch",
+      "shape": [
+        10,
+        10,
+        10
+      ],
+      "first_ms": 14.749082998605445,
+      "median_ms": 5.327070501152775,
+      "p95_ms": 5.378350400860654,
+      "value": 0.22476798295974731,
+      "last_value": 0.1933729201555252,
+      "live_bytes": []
+    },
+    "field/jax": {
+      "route": "torch pairs + jax-jit",
+      "shape": [
+        10,
+        10,
+        10
+      ],
+      "first_ms": 117.64384499838343,
+      "median_ms": 5.788528498669621,
+      "p95_ms": 6.0130989008030165,
+      "value": 0.22476798295974731,
+      "last_value": 0.1933729201555252,
+      "live_bytes": []
+    }
+  },
+  "complete": true
+}

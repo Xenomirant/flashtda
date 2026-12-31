@@ -1,0 +1,915 @@
+{
+ "cloud/gaussian/batch 128 x 64/H0/jax": {
+  "at": [
+   1795536217,
+   1795536226
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 1.73,
+  "ms": 7.477,
+  "total": 29871.782453894615
+ },
+ "cloud/gaussian/batch 128 x 64/H0/jax-jit": {
+  "at": [
+   1795536246,
+   1795536253
+  ],
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 0.81,
+  "ms": 0.258,
+  "overflow": false,
+  "total": 29871.782453894615
+ },
+ "cloud/gaussian/batch 128 x 64/H0/torch": {
+  "at": [
+   1795536207,
+   1795536215
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 0.7,
+  "ms": 2.952,
+  "peak GB": 0.139,
+  "total": 29871.782816171646
+ },
+ "cloud/gaussian/batch 128 x 64/H1/jax": {
+  "at": [
+   1795536226,
+   1795536235
+  ],
+  "bars": 5705,
+  "cpu wait": 0.0,
+  "first s": 7.94,
+  "ms": 12.569,
+  "total": 1199.083743572235
+ },
+ "cloud/gaussian/batch 128 x 64/H1/jax-jit": {
+  "at": [
+   1795536253,
+   1795536263
+  ],
+  "bars": 5705,
+  "calibrate s": 7.14,
+  "cpu wait": 0.0,
+  "first s": 2.25,
+  "ms": 3.307,
+  "overflow": false,
+  "total": 1199.083743572235
+ },
+ "cloud/gaussian/batch 128 x 64/H1/torch": {
+  "at": [
+   1795536215,
+   1795536216
+  ],
+  "bars": 5705,
+  "cpu wait": 0.0,
+  "first s": 0.26,
+  "ms": 12.466,
+  "peak GB": 0.195,
+  "total": 1199.0837881565094
+ },
+ "cloud/gaussian/batch 128 x 64/H2/jax": {
+  "at": [
+   1795536235,
+   1795536245
+  ],
+  "bars": 2341,
+  "cpu wait": 0.0,
+  "first s": 9.2,
+  "ms": 48.705,
+  "total": 235.96897745132446
+ },
+ "cloud/gaussian/batch 128 x 64/H2/jax-jit": {
+  "at": [
+   1795536263,
+   1795536271
+  ],
+  "bars": 2341,
+  "calibrate s": 3.63,
+  "cpu wait": 0.0,
+  "first s": 4.04,
+  "ms": 26.618,
+  "overflow": false,
+  "total": 235.96897745132446
+ },
+ "cloud/gaussian/batch 128 x 64/H2/torch": {
+  "at": [
+   1795536216,
+   1795536217
+  ],
+  "bars": 2341,
+  "cpu wait": 0.0,
+  "first s": 0.05,
+  "ms": 32.814,
+  "peak GB": 0.943,
+  "total": 235.9689965248108
+ },
+ "cloud/gaussian/one cloud of 1024/H0/jax": {
+  "at": [
+   1795536306,
+   1795536316
+  ],
+  "bars": 1023,
+  "cpu wait": 0.0,
+  "first s": 2.65,
+  "ms": 7.494,
+  "total": 3023.658302426338
+ },
+ "cloud/gaussian/one cloud of 1024/H0/jax-jit": {
+  "at": [
+   1795536362,
+   1795536372
+  ],
+  "bars": 1023,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 1.72,
+  "ms": 0.417,
+  "overflow": false,
+  "total": 3023.658302426338
+ },
+ "cloud/gaussian/one cloud of 1024/H0/torch": {
+  "at": [
+   1795536272,
+   1795536282
+  ],
+  "bars": 1023,
+  "cpu wait": 0.0,
+  "first s": 0.68,
+  "ms": 4.485,
+  "peak GB": 0.125,
+  "total": 3023.6583340168
+ },
+ "cloud/gaussian/one cloud of 1024/H1/jax": {
+  "at": [
+   1795536316,
+   1795536324
+  ],
+  "bars": 1727,
+  "cpu wait": 0.0,
+  "first s": 7.79,
+  "ms": 15.577,
+  "total": 293.55775570869446
+ },
+ "cloud/gaussian/one cloud of 1024/H1/jax-jit": {
+  "at": [
+   1795536372,
+   1795536382
+  ],
+  "bars": 1727,
+  "calibrate s": 7.36,
+  "cpu wait": 0.0,
+  "first s": 3.02,
+  "ms": 6.641,
+  "overflow": false,
+  "total": 293.55775570869446
+ },
+ "cloud/gaussian/one cloud of 1024/H1/torch": {
+  "at": [
+   1795536282,
+   1795536287
+  ],
+  "bars": 1727,
+  "cpu wait": 0.0,
+  "first s": 4.23,
+  "ms": 30.962,
+  "peak GB": 1.537,
+  "total": 293.5577540397644
+ },
+ "cloud/gaussian/one cloud of 1024/H2/jax": {
+  "at": [
+   1795536324,
+   1795536362
+  ],
+  "bars": 2019,
+  "cpu wait": 0.0,
+  "first s": 20.13,
+  "ms": 5759.639,
+  "total": 155.84540009498596
+ },
+ "cloud/gaussian/one cloud of 1024/H2/jax-jit": {
+  "at": [
+   1795536382,
+   1795536411
+  ],
+  "status": "out of memory"
+ },
+ "cloud/gaussian/one cloud of 1024/H2/torch": {
+  "at": [
+   1795536287,
+   1795536303
+  ],
+  "bars": 2019,
+  "cpu wait": 0.0,
+  "first s": 4.09,
+  "ms": 4055.094,
+  "peak GB": 28.008,
+  "total": 155.84541034698486
+ },
+ "cloud/gaussian/one cloud of 4096/H0/jax": {
+  "at": [
+   1795536425,
+   1795536434
+  ],
+  "bars": 4095,
+  "cpu wait": 0.0,
+  "first s": 1.72,
+  "ms": 7.62,
+  "total": 11054.381811499596
+ },
+ "cloud/gaussian/one cloud of 4096/H0/jax-jit": {
+  "at": [
+   1795536445,
+   1795536453
+  ],
+  "bars": 4095,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 0.98,
+  "ms": 1.556,
+  "overflow": false,
+  "total": 11054.381811499596
+ },
+ "cloud/gaussian/one cloud of 4096/H0/torch": {
+  "at": [
+   1795536412,
+   1795536422
+  ],
+  "bars": 4095,
+  "cpu wait": 0.0,
+  "first s": 0.71,
+  "ms": 9.432,
+  "peak GB": 1.032,
+  "total": 11054.381936430931
+ },
+ "cloud/gaussian/one cloud of 4096/H1/jax": {
+  "at": [
+   1795536434,
+   1795536444
+  ],
+  "bars": 9846,
+  "cpu wait": 0.0,
+  "first s": 8.47,
+  "ms": 222.526,
+  "total": 1570.7205922603607
+ },
+ "cloud/gaussian/one cloud of 4096/H1/jax-jit": {
+  "at": [
+   1795536453,
+   1795536466
+  ],
+  "bars": 9846,
+  "calibrate s": 8.36,
+  "cpu wait": 0.0001,
+  "first s": 3.85,
+  "ms": 243.28,
+  "overflow": false,
+  "total": 1570.7205922603607
+ },
+ "cloud/gaussian/one cloud of 4096/H1/torch": {
+  "at": [
+   1795536422,
+   1795536424
+  ],
+  "bars": 9846,
+  "cpu wait": 0.0,
+  "first s": 0.69,
+  "ms": 496.684,
+  "peak GB": 3.527,
+  "total": 1570.7205839157104
+ },
+ "cloud/patches/batch 128 x 64/H0/jax": {
+  "at": [
+   1795537099,
+   1795537107
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 1.66,
+  "ms": 7.492,
+  "total": 87696.7997896485
+ },
+ "cloud/patches/batch 128 x 64/H0/torch": {
+  "at": [
+   1795537089,
+   1795537097
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 0.61,
+  "ms": 3.013,
+  "peak GB": 0.139,
+  "total": 87696.80095547996
+ },
+ "cloud/patches/batch 128 x 64/H1/torch": {
+  "at": [
+   1795537097,
+   1795537098
+  ],
+  "bars": 860,
+  "cpu wait": 0.0,
+  "first s": 0.25,
+  "ms": 11.39,
+  "peak GB": 0.195,
+  "total": 1266.918855726719
+ },
+ "cloud/patches/batch 128 x 64/H2/torch": {
+  "at": [
+   1795537098,
+   1795537098
+  ],
+  "bars": 82,
+  "cpu wait": 0.0,
+  "first s": 0.05,
+  "ms": 26.631,
+  "peak GB": 1.274,
+  "total": 51.81120681762695
+ },
+ "cloud/sphere/batch 128 x 64/H0/jax": {
+  "at": [
+   1795536478,
+   1795536487
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 1.62,
+  "ms": 7.44,
+  "total": 2386.133984753862
+ },
+ "cloud/sphere/batch 128 x 64/H0/jax-jit": {
+  "at": [
+   1795536506,
+   1795536514
+  ],
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 0.8,
+  "ms": 0.261,
+  "overflow": false,
+  "total": 2386.1339848414063
+ },
+ "cloud/sphere/batch 128 x 64/H0/torch": {
+  "at": [
+   1795536467,
+   1795536476
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 0.65,
+  "ms": 3.041,
+  "peak GB": 0.138,
+  "total": 2386.1340139331296
+ },
+ "cloud/sphere/batch 128 x 64/H1/jax": {
+  "at": [
+   1795536487,
+   1795536498
+  ],
+  "bars": 2134,
+  "cpu wait": 0.0,
+  "first s": 10.85,
+  "ms": 11.256,
+  "total": 279.881827712059
+ },
+ "cloud/sphere/batch 128 x 64/H1/jax-jit": {
+  "at": [
+   1795536514,
+   1795536526
+  ],
+  "bars": 2134,
+  "calibrate s": 10.03,
+  "cpu wait": 0.0,
+  "first s": 2.62,
+  "ms": 1.781,
+  "overflow": false,
+  "total": 279.881827712059
+ },
+ "cloud/sphere/batch 128 x 64/H1/torch": {
+  "at": [
+   1795536476,
+   1795536477
+  ],
+  "bars": 2134,
+  "cpu wait": 0.0,
+  "first s": 0.3,
+  "ms": 12.034,
+  "peak GB": 0.213,
+  "total": 279.8818297088146
+ },
+ "cloud/sphere/batch 128 x 64/H2/jax": {
+  "at": [
+   1795536498,
+   1795536505
+  ],
+  "bars": 157,
+  "cpu wait": 0.0,
+  "first s": 6.19,
+  "ms": 42.444,
+  "total": 63.4008554816246
+ },
+ "cloud/sphere/batch 128 x 64/H2/jax-jit": {
+  "at": [
+   1795536526,
+   1795536534
+  ],
+  "bars": 157,
+  "calibrate s": 3.77,
+  "cpu wait": 0.0,
+  "first s": 3.3,
+  "ms": 19.579,
+  "overflow": false,
+  "total": 63.4008554816246
+ },
+ "cloud/sphere/batch 128 x 64/H2/torch": {
+  "at": [
+   1795536477,
+   1795536477
+  ],
+  "bars": 157,
+  "cpu wait": 0.0005,
+  "first s": 0.08,
+  "ms": 36.666,
+  "peak GB": 1.223,
+  "total": 63.400857388973236
+ },
+ "cloud/sphere/one cloud of 1024/H0/jax": {
+  "at": [
+   1795536578,
+   1795536588
+  ],
+  "bars": 1023,
+  "cpu wait": 0.0,
+  "first s": 2.51,
+  "ms": 7.403,
+  "total": 93.78468240285292
+ },
+ "cloud/sphere/one cloud of 1024/H0/jax-jit": {
+  "at": [
+   1795536652,
+   1795536660
+  ],
+  "bars": 1023,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 1.69,
+  "ms": 0.414,
+  "overflow": false,
+  "total": 93.78468240285292
+ },
+ "cloud/sphere/one cloud of 1024/H0/torch": {
+  "at": [
+   1795536534,
+   1795536544
+  ],
+  "bars": 1023,
+  "cpu wait": 0.0,
+  "first s": 0.74,
+  "ms": 5.981,
+  "peak GB": 0.023,
+  "total": 93.78468357771635
+ },
+ "cloud/sphere/one cloud of 1024/H1/jax": {
+  "at": [
+   1795536588,
+   1795536601
+  ],
+  "bars": 319,
+  "cpu wait": 0.0,
+  "first s": 12.38,
+  "ms": 11.763,
+  "total": 11.507944859564304
+ },
+ "cloud/sphere/one cloud of 1024/H1/jax-jit": {
+  "at": [
+   1795536660,
+   1795536675
+  ],
+  "bars": 319,
+  "calibrate s": 12.04,
+  "cpu wait": 0.0,
+  "first s": 2.88,
+  "ms": 2.661,
+  "overflow": false,
+  "total": 11.507944859564304
+ },
+ "cloud/sphere/one cloud of 1024/H1/torch": {
+  "at": [
+   1795536544,
+   1795536544
+  ],
+  "bars": 319,
+  "cpu wait": 0.0,
+  "first s": 0.32,
+  "ms": 26.43,
+  "peak GB": 0.108,
+  "total": 11.507945097982883
+ },
+ "cloud/sphere/one cloud of 1024/H2/jax": {
+  "at": [
+   1795536601,
+   1795536650
+  ],
+  "bars": 7,
+  "cpu wait": 0.0,
+  "first s": 29.98,
+  "ms": 4581.396,
+  "total": 1.1684478223323822
+ },
+ "cloud/sphere/one cloud of 1024/H2/jax-jit": {
+  "at": [
+   1795536675,
+   1795536766
+  ],
+  "bars": 7,
+  "calibrate s": 8.69,
+  "cpu wait": 0.003,
+  "first s": 43.43,
+  "ms": 38778.452,
+  "overflow": false,
+  "total": 1.1684478223323822
+ },
+ "cloud/sphere/one cloud of 1024/H2/torch": {
+  "at": [
+   1795536544,
+   1795536578
+  ],
+  "bars": 7,
+  "cpu wait": 0.0,
+  "first s": 8.46,
+  "ms": 8317.849,
+  "peak GB": 11.537,
+  "total": 1.168447732925415
+ },
+ "cloud/sphere/one cloud of 4096/H0/jax": {
+  "at": [
+   1795536777,
+   1795536787
+  ],
+  "bars": 4095,
+  "cpu wait": 0.0,
+  "first s": 2.07,
+  "ms": 7.452,
+  "total": 227.14266400586348
+ },
+ "cloud/sphere/one cloud of 4096/H0/jax-jit": {
+  "at": [
+   1795536803,
+   1795536811
+  ],
+  "bars": 4095,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 1.29,
+  "ms": 1.093,
+  "overflow": false,
+  "total": 227.14266400586348
+ },
+ "cloud/sphere/one cloud of 4096/H0/torch": {
+  "at": [
+   1795536767,
+   1795536776
+  ],
+  "bars": 4095,
+  "cpu wait": 0.0,
+  "first s": 0.7,
+  "ms": 8.542,
+  "peak GB": 0.375,
+  "total": 227.1426668803906
+ },
+ "cloud/sphere/one cloud of 4096/H1/jax": {
+  "at": [
+   1795536787,
+   1795536802
+  ],
+  "bars": 1597,
+  "cpu wait": 0.0,
+  "first s": 14.52,
+  "ms": 32.405,
+  "total": 27.76541543379426
+ },
+ "cloud/sphere/one cloud of 4096/H1/jax-jit": {
+  "at": [
+   1795536811,
+   1795536836
+  ],
+  "bars": 1597,
+  "calibrate s": 14.49,
+  "cpu wait": 0.0,
+  "first s": 10.46,
+  "ms": 23.248,
+  "overflow": false,
+  "total": 27.76541543379426
+ },
+ "cloud/sphere/one cloud of 4096/H1/torch": {
+  "at": [
+   1795536776,
+   1795536777
+  ],
+  "bars": 1597,
+  "cpu wait": 0.0,
+  "first s": 0.39,
+  "ms": 43.108,
+  "peak GB": 0.978,
+  "total": 27.765416227281094
+ },
+ "cloud/square/batch 128 x 64/H0/jax": {
+  "at": [
+   1795536847,
+   1795536856
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 1.64,
+  "ms": 7.543,
+  "total": 696.30506274855
+ },
+ "cloud/square/batch 128 x 64/H0/jax-jit": {
+  "at": [
+   1795536874,
+   1795536882
+  ],
+  "bars": 8064,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 0.79,
+  "ms": 0.269,
+  "overflow": false,
+  "total": 696.30506274855
+ },
+ "cloud/square/batch 128 x 64/H0/torch": {
+  "at": [
+   1795536837,
+   1795536846
+  ],
+  "bars": 8064,
+  "cpu wait": 0.0,
+  "first s": 0.66,
+  "ms": 2.89,
+  "peak GB": 0.138,
+  "total": 696.3050713219563
+ },
+ "cloud/square/batch 128 x 64/H1/jax": {
+  "at": [
+   1795536856,
+   1795536867
+  ],
+  "bars": 1465,
+  "cpu wait": 0.0,
+  "first s": 10.89,
+  "ms": 11.083,
+  "total": 48.330199025571346
+ },
+ "cloud/square/batch 128 x 64/H1/jax-jit": {
+  "at": [
+   1795536882,
+   1795536894
+  ],
+  "bars": 1465,
+  "calibrate s": 10.06,
+  "cpu wait": 0.0,
+  "first s": 2.43,
+  "ms": 1.621,
+  "overflow": false,
+  "total": 48.330199025571346
+ },
+ "cloud/square/batch 128 x 64/H1/torch": {
+  "at": [
+   1795536846,
+   1795536846
+  ],
+  "bars": 1465,
+  "cpu wait": 0.0,
+  "first s": 0.29,
+  "ms": 11.567,
+  "peak GB": 0.18,
+  "total": 48.330199893563986
+ },
+ "cloud/square/batch 128 x 64/H2/jax": {
+  "at": [
+   1795536867,
+   1795536874
+  ],
+  "bars": 9,
+  "cpu wait": 0.0,
+  "first s": 6.2,
+  "ms": 37.741,
+  "total": 0.04801461100578308
+ },
+ "cloud/square/batch 128 x 64/H2/jax-jit": {
+  "at": [
+   1795536894,
+   1795536902
+  ],
+  "bars": 9,
+  "calibrate s": 3.61,
+  "cpu wait": 0.0,
+  "first s": 3.27,
+  "ms": 14.487,
+  "overflow": false,
+  "total": 0.04801461100578308
+ },
+ "cloud/square/batch 128 x 64/H2/torch": {
+  "at": [
+   1795536846,
+   1795536847
+  ],
+  "bars": 9,
+  "cpu wait": 0.0,
+  "first s": 0.05,
+  "ms": 19.426,
+  "peak GB": 0.315,
+  "total": 0.04801464080810547
+ },
+ "cloud/square/one cloud of 1024/H0/jax": {
+  "at": [
+   1795536914,
+   1795536923
+  ],
+  "bars": 1023,
+  "cpu wait": 0.0,
+  "first s": 2.49,
+  "ms": 7.47,
+  "total": 21.05877404968487
+ },
+ "cloud/square/one cloud of 1024/H0/jax-jit": {
+  "at": [
+   1795536959,
+   1795536968
+  ],
+  "bars": 1023,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 1.64,
+  "ms": 0.403,
+  "overflow": false,
+  "total": 21.05877404968487
+ },
+ "cloud/square/one cloud of 1024/H0/torch": {
+  "at": [
+   1795536902,
+   1795536911
+  ],
+  "bars": 1023,
+  "cpu wait": 0.0,
+  "first s": 0.68,
+  "ms": 6.866,
+  "peak GB": 0.022,
+  "total": 21.058774293982424
+ },
+ "cloud/square/one cloud of 1024/H1/jax": {
+  "at": [
+   1795536923,
+   1795536949
+  ],
+  "bars": 254,
+  "cpu wait": 0.0,
+  "first s": 25.23,
+  "ms": 11.617,
+  "total": 2.7234972920268774
+ },
+ "cloud/square/one cloud of 1024/H1/jax-jit": {
+  "at": [
+   1795536968,
+   1795536996
+  ],
+  "bars": 254,
+  "calibrate s": 24.87,
+  "cpu wait": 0.0,
+  "first s": 3.16,
+  "ms": 2.531,
+  "overflow": false,
+  "total": 2.7234972920268774
+ },
+ "cloud/square/one cloud of 1024/H1/torch": {
+  "at": [
+   1795536911,
+   1795536912
+  ],
+  "bars": 254,
+  "cpu wait": 0.0,
+  "first s": 0.33,
+  "ms": 35.064,
+  "peak GB": 0.086,
+  "total": 2.7234973702579737
+ },
+ "cloud/square/one cloud of 1024/H2/jax": {
+  "at": [
+   1795536949,
+   1795536958
+  ],
+  "bars": 5,
+  "cpu wait": 0.0,
+  "first s": 8.3,
+  "ms": 246.311,
+  "total": 0.01563316583633423
+ },
+ "cloud/square/one cloud of 1024/H2/jax-jit": {
+  "at": [
+   1795536996,
+   1795537006
+  ],
+  "bars": 5,
+  "calibrate s": 3.9,
+  "cpu wait": 0.0,
+  "first s": 4.31,
+  "ms": 308.972,
+  "overflow": false,
+  "total": 0.01563316583633423
+ },
+ "cloud/square/one cloud of 1024/H2/torch": {
+  "at": [
+   1795536912,
+   1795536913
+  ],
+  "bars": 5,
+  "cpu wait": 0.0,
+  "first s": 0.17,
+  "ms": 142.494,
+  "peak GB": 0.549,
+  "total": 0.01563316583633423
+ },
+ "cloud/square/one cloud of 4096/H0/jax": {
+  "at": [
+   1795537017,
+   1795537026
+  ],
+  "bars": 4095,
+  "cpu wait": 0.0,
+  "first s": 2.08,
+  "ms": 7.405,
+  "total": 41.55035562653211
+ },
+ "cloud/square/one cloud of 4096/H0/jax-jit": {
+  "at": [
+   1795537053,
+   1795537060
+  ],
+  "bars": 4095,
+  "calibrate s": 0.0,
+  "cpu wait": 0.0,
+  "first s": 0.9,
+  "ms": 1.133,
+  "overflow": false,
+  "total": 41.55035562653211
+ },
+ "cloud/square/one cloud of 4096/H0/torch": {
+  "at": [
+   1795537007,
+   1795537015
+  ],
+  "bars": 4095,
+  "cpu wait": 0.0,
+  "first s": 0.67,
+  "ms": 9.359,
+  "peak GB": 0.344,
+  "total": 41.550356163294055
+ },
+ "cloud/square/one cloud of 4096/H1/jax": {
+  "at": [
+   1795537026,
+   1795537052
+  ],
+  "bars": 1048,
+  "cpu wait": 0.0,
+  "first s": 25.2,
+  "ms": 22.766,
+  "total": 5.760888098739088
+ },
+ "cloud/square/one cloud of 4096/H1/jax-jit": {
+  "at": [
+   1795537060,
+   1795537088
+  ],
+  "bars": 1048,
+  "calibrate s": 24.45,
+  "cpu wait": 0.0,
+  "first s": 3.45,
+  "ms": 13.888,
+  "overflow": false,
+  "total": 5.760888098739088
+ },
+ "cloud/square/one cloud of 4096/H1/torch": {
+  "at": [
+   1795537015,
+   1795537016
+  ],
+  "bars": 1048,
+  "cpu wait": 0.0,
+  "first s": 0.33,
+  "ms": 44.635,
+  "peak GB": 0.875,
+  "total": 5.760888098273426
+ },
+ "environment": {
+  "commit": "4e8e6d3",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu index": "0",
+  "limit s": 600.0,
+  "time": "2026-11-24 16:03",
+  "torch": "2.15.0+cu132"
+ }
+}

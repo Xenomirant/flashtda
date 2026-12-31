@@ -1,0 +1,1873 @@
+{
+ "clouds/batch/1 x 64": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 63,
+    "equal": true,
+    "ms": 1.8568076193332672
+   },
+   "H1": {
+    "bars": 38,
+    "equal": true,
+    "ms": 7.215719670057297
+   },
+   "H2": {
+    "bars": 5,
+    "equal": true,
+    "ms": 8.629973977804184
+   }
+  },
+  "ms": 17.702501267194748,
+  "peak GB": 0.008759498596191406,
+  "points": 64,
+  "reference ms": 19.025683403015137
+ },
+ "clouds/batch/128 x 64": {
+  "batch": 128,
+  "degrees": {
+   "H0": {
+    "bars": 8064,
+    "equal": true,
+    "ms": 2.17229500412941
+   },
+   "H1": {
+    "bars": 4533,
+    "equal": true,
+    "ms": 8.770272135734558
+   },
+   "H2": {
+    "bars": 1372,
+    "equal": true,
+    "ms": 27.045462280511856
+   }
+  },
+  "ms": 37.988029420375824,
+  "peak GB": 1.2137656211853027,
+  "points": 64,
+  "reference ms": 2405.3455479443073
+ },
+ "clouds/batch/16 x 64": {
+  "batch": 16,
+  "degrees": {
+   "H0": {
+    "bars": 1008,
+    "equal": true,
+    "ms": 1.8684901297092438
+   },
+   "H1": {
+    "bars": 595,
+    "equal": true,
+    "ms": 7.737975567579269
+   },
+   "H2": {
+    "bars": 190,
+    "equal": true,
+    "ms": 10.520793497562408
+   }
+  },
+  "ms": 20.12725919485092,
+  "peak GB": 0.16647672653198242,
+  "points": 64,
+  "reference ms": 295.72897404432297
+ },
+ "clouds/dimension/2": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "ms": 2.3524686694145203
+   },
+   "H1": {
+    "bars": 259,
+    "equal": true,
+    "ms": 9.371548891067505
+   }
+  },
+  "ms": 11.724017560482025,
+  "peak GB": 0.37397241592407227,
+  "points": 256,
+  "reference ms": 136.90798357129097
+ },
+ "clouds/dimension/3": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "ms": 2.1205246448516846
+   },
+   "H1": {
+    "bars": 452,
+    "equal": true,
+    "ms": 9.31890681385994
+   }
+  },
+  "ms": 11.439431458711624,
+  "peak GB": 0.3676571846008301,
+  "points": 256,
+  "reference ms": 148.34992587566376
+ },
+ "clouds/dimension/512": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "ms": 2.14415043592453
+   },
+   "H1": {
+    "bars": 1981,
+    "equal": true,
+    "ms": 10.138291865587234
+   }
+  },
+  "ms": 12.282442301511765,
+  "peak GB": 0.3429093360900879,
+  "points": 256,
+  "reference ms": 241.4698414504528
+ },
+ "clouds/dimension/64": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "ms": 2.1260716021060944
+   },
+   "H1": {
+    "bars": 1668,
+    "equal": true,
+    "ms": 9.840648621320724
+   }
+  },
+  "ms": 11.966720223426819,
+  "peak GB": 0.3350801467895508,
+  "points": 256,
+  "reference ms": 218.35945546627045
+ },
+ "clouds/dimension/8": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "ms": 2.120755612850189
+   },
+   "H1": {
+    "bars": 953,
+    "equal": true,
+    "ms": 9.380850940942764
+   }
+  },
+  "ms": 11.501606553792953,
+  "peak GB": 0.3499126434326172,
+  "points": 256,
+  "reference ms": 177.42104455828667
+ },
+ "clouds/kind/circle": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "ms": 2.3569464683532715
+   },
+   "H1": {
+    "bars": 280,
+    "equal": true,
+    "ms": 10.26330515742302
+   }
+  },
+  "ms": 12.620251625776291,
+  "peak GB": 0.38689088821411133,
+  "points": 256,
+  "reference ms": 646.2155021727085
+ },
+ "clouds/kind/clusters": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "ms": 2.330143004655838
+   },
+   "H1": {
+    "bars": 386,
+    "equal": true,
+    "ms": 9.211719036102295
+   }
+  },
+  "ms": 11.541862040758133,
+  "peak GB": 0.28122663497924805,
+  "points": 256,
+  "reference ms": 99.07453507184982
+ },
+ "clouds/kind/duplicates": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 508,
+    "equal": true,
+    "ms": 2.3367181420326233
+   },
+   "H1": {
+    "bars": 367,
+    "equal": true,
+    "ms": 9.508121758699417
+   }
+  },
+  "ms": 11.84483990073204,
+  "peak GB": 0.34389829635620117,
+  "points": 256,
+  "reference ms": 207.73708820343018
+ },
+ "clouds/kind/gaussian": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "ms": 2.0891837775707245
+   },
+   "H1": {
+    "bars": 953,
+    "equal": true,
+    "ms": 9.366236627101898
+   }
+  },
+  "ms": 11.455420404672623,
+  "peak GB": 0.3499126434326172,
+  "points": 256,
+  "reference ms": 179.74289879202843
+ },
+ "clouds/kind/grid": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1020,
+    "equal": true,
+    "ms": 1.4057829976081848
+   },
+   "H1": {
+    "bars": 900,
+    "equal": true,
+    "ms": 7.668405771255493
+   }
+  },
+  "ms": 9.074188768863678,
+  "peak GB": 0.29772186279296875,
+  "points": 256,
+  "reference ms": 262.5902630388737
+ },
+ "clouds/points, H0/2048": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 2047,
+    "equal": true,
+    "ms": 2.733927220106125
+   }
+  },
+  "ms": 2.733927220106125,
+  "peak GB": 0.2505373954772949,
+  "points": 2048,
+  "reference ms": 946.2363310158253
+ },
+ "clouds/points, H0/4096": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 4095,
+    "equal": true,
+    "ms": 6.571833044290543
+   }
+  },
+  "ms": 6.571833044290543,
+  "peak GB": 1.000598430633545,
+  "points": 4096,
+  "reference ms": 4382.813047617674
+ },
+ "clouds/points/1024": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 1023,
+    "equal": true,
+    "ms": 2.117116004228592
+   },
+   "H1": {
+    "bars": 1305,
+    "equal": true,
+    "ms": 21.429959684610367
+   }
+  },
+  "ms": 23.54707568883896,
+  "peak GB": 0.7252335548400879,
+  "points": 1024,
+  "reference ms": 1067.3155151307583
+ },
+ "clouds/points/128": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 127,
+    "equal": true,
+    "ms": 1.8324926495552063
+   },
+   "H1": {
+    "bars": 81,
+    "equal": true,
+    "ms": 7.479730993509293
+   }
+  },
+  "ms": 9.312223643064499,
+  "peak GB": 0.011189460754394531,
+  "points": 128,
+  "reference ms": 8.004304021596909
+ },
+ "clouds/points/256": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 255,
+    "equal": true,
+    "ms": 1.8465891480445862
+   },
+   "H1": {
+    "bars": 227,
+    "equal": true,
+    "ms": 8.109789341688156
+   }
+  },
+  "ms": 9.956378489732742,
+  "peak GB": 0.0871891975402832,
+  "points": 256,
+  "reference ms": 48.10887575149536
+ },
+ "clouds/points/32": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 31,
+    "equal": true,
+    "ms": 1.8470622599124908
+   },
+   "H1": {
+    "bars": 16,
+    "equal": true,
+    "ms": 7.144879549741745
+   }
+  },
+  "ms": 8.991941809654236,
+  "peak GB": 0.016173362731933594,
+  "points": 32,
+  "reference ms": 193.26982274651527
+ },
+ "clouds/points/512": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 511,
+    "equal": true,
+    "ms": 2.090543508529663
+   },
+   "H1": {
+    "bars": 542,
+    "equal": true,
+    "ms": 17.619553953409195
+   }
+  },
+  "ms": 19.710097461938858,
+  "peak GB": 0.19135713577270508,
+  "points": 512,
+  "reference ms": 208.80790427327156
+ },
+ "clouds/points/64": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 63,
+    "equal": true,
+    "ms": 1.841563731431961
+   },
+   "H1": {
+    "bars": 38,
+    "equal": true,
+    "ms": 7.225751876831055
+   }
+  },
+  "ms": 9.067315608263016,
+  "peak GB": 0.008524894714355469,
+  "points": 64,
+  "reference ms": 2.4444609880447388
+ },
+ "images/batch/1 x 64^2": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 232,
+    "equal": true,
+    "ms": 2.5170408189296722
+   },
+   "H1": {
+    "bars": 150,
+    "equal": true,
+    "ms": 3.0985698103904724
+   }
+  },
+  "ms": 5.615610629320145,
+  "peak GB": 0.0005092620849609375,
+  "reference ms": 0.7506720721721649,
+  "voxels": 4096
+ },
+ "images/batch/16 x 64^2": {
+  "batch": 16,
+  "degrees": {
+   "H0": {
+    "bars": 3550,
+    "equal": true,
+    "ms": 2.9368922114372253
+   },
+   "H1": {
+    "bars": 2240,
+    "equal": true,
+    "ms": 3.515489399433136
+   }
+  },
+  "ms": 6.452381610870361,
+  "peak GB": 0.00812530517578125,
+  "reference ms": 10.103840380907059,
+  "voxels": 4096
+ },
+ "images/batch/256 x 64^2": {
+  "batch": 256,
+  "degrees": {
+   "H0": {
+    "bars": 57397,
+    "equal": true,
+    "ms": 3.7802085280418396
+   },
+   "H1": {
+    "bars": 36005,
+    "equal": true,
+    "ms": 4.203040152788162
+   }
+  },
+  "ms": 7.983248680830002,
+  "peak GB": 0.1308751106262207,
+  "reference ms": 155.95094114542007,
+  "voxels": 4096
+ },
+ "images/batch/4 x 64^2": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 874,
+    "equal": true,
+    "ms": 2.7234144508838654
+   },
+   "H1": {
+    "bars": 557,
+    "equal": true,
+    "ms": 3.320753574371338
+   }
+  },
+  "ms": 6.044168025255203,
+  "peak GB": 0.0020723342895507812,
+  "reference ms": 2.594366669654846,
+  "voxels": 4096
+ },
+ "images/batch/64 x 64^2": {
+  "batch": 64,
+  "degrees": {
+   "H0": {
+    "bars": 14259,
+    "equal": true,
+    "ms": 3.4419968724250793
+   },
+   "H1": {
+    "bars": 9005,
+    "equal": true,
+    "ms": 3.763921558856964
+   }
+  },
+  "ms": 7.2059184312820435,
+  "peak GB": 0.03499937057495117,
+  "reference ms": 39.414942264556885,
+  "voxels": 4096
+ },
+ "images/equal values/16 levels": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 20583,
+    "equal": true,
+    "ms": 3.2554268836975098
+   },
+   "H1": {
+    "bars": 16070,
+    "equal": true,
+    "ms": 3.9265863597393036
+   }
+  },
+  "ms": 7.182013243436813,
+  "peak GB": 0.06606817245483398,
+  "reference ms": 73.41375201940536,
+  "voxels": 65536
+ },
+ "images/equal values/2 levels": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 10292,
+    "equal": true,
+    "ms": 3.133777529001236
+   },
+   "H1": {
+    "bars": 8768,
+    "equal": true,
+    "ms": 3.6557987332344055
+   }
+  },
+  "ms": 6.7895762622356415,
+  "peak GB": 0.0641627311706543,
+  "reference ms": 67.1609416604042,
+  "voxels": 65536
+ },
+ "images/equal values/256 levels": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 26711,
+    "equal": true,
+    "ms": 3.2293274998664856
+   },
+   "H1": {
+    "bars": 19082,
+    "equal": true,
+    "ms": 3.9268173277378082
+   }
+  },
+  "ms": 7.156144827604294,
+  "peak GB": 0.06610298156738281,
+  "reference ms": 79.50014248490334,
+  "voxels": 65536
+ },
+ "images/equal values/4 levels": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 12967,
+    "equal": true,
+    "ms": 3.2701343297958374
+   },
+   "H1": {
+    "bars": 10539,
+    "equal": true,
+    "ms": 3.7769824266433716
+   }
+  },
+  "ms": 7.047116756439209,
+  "peak GB": 0.0646204948425293,
+  "reference ms": 69.49856877326965,
+  "voxels": 65536
+ },
+ "images/inf/0.25": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 20830,
+    "equal": true,
+    "ms": 3.2881274819374084
+   },
+   "H1": {
+    "bars": 14534,
+    "equal": true,
+    "ms": 3.928523510694504
+   }
+  },
+  "ms": 7.216650992631912,
+  "peak GB": 0.05547761917114258,
+  "reference ms": 74.8073160648346,
+  "voxels": 65536
+ },
+ "images/inf/0.5": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 14059,
+    "equal": true,
+    "ms": 3.2615549862384796
+   },
+   "H1": {
+    "bars": 9683,
+    "equal": true,
+    "ms": 5.739055573940277
+   }
+  },
+  "ms": 9.000610560178757,
+  "peak GB": 0.04626893997192383,
+  "reference ms": 67.86852702498436,
+  "voxels": 65536
+ },
+ "images/inf/0.9": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 2965,
+    "equal": true,
+    "ms": 3.2804682850837708
+   },
+   "H1": {
+    "bars": 1850,
+    "equal": true,
+    "ms": 3.6988817155361176
+   }
+  },
+  "ms": 6.979350000619888,
+  "peak GB": 0.03324747085571289,
+  "reference ms": 58.00823122262955,
+  "voxels": 65536
+ },
+ "images/mixed/one rough of 16": {
+  "batch": 16,
+  "degrees": {
+   "H0": {
+    "bars": 17224,
+    "equal": true,
+    "ms": 3.441847860813141
+   },
+   "H1": {
+    "bars": 9731,
+    "equal": true,
+    "ms": 3.959905356168747
+   }
+  },
+  "ms": 7.401753216981888,
+  "peak GB": 0.0773172378540039,
+  "reference ms": 157.41511061787605,
+  "voxels": 65536
+ },
+ "images/mixed/one smooth of 16": {
+  "batch": 16,
+  "degrees": {
+   "H0": {
+    "bars": 197768,
+    "equal": true,
+    "ms": 3.9095692336559296
+   },
+   "H1": {
+    "bars": 107654,
+    "equal": true,
+    "ms": 4.690706729888916
+   }
+  },
+  "ms": 8.600275963544846,
+  "peak GB": 0.1881237030029297,
+  "reference ms": 182.83047154545784,
+  "voxels": 65536
+ },
+ "images/shape/16 x 4096": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 30405,
+    "equal": true,
+    "ms": 3.2525137066841125
+   },
+   "H1": {
+    "bars": 16097,
+    "equal": true,
+    "ms": 3.70696559548378
+   }
+  },
+  "ms": 6.9594793021678925,
+  "peak GB": 0.06408405303955078,
+  "reference ms": 81.42565935850143,
+  "voxels": 65536
+ },
+ "images/shape/2 x 32768": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 54911,
+    "equal": true,
+    "ms": 3.375604748725891
+   },
+   "H1": {
+    "bars": 0,
+    "equal": true,
+    "ms": 2.4172216653823853
+   }
+  },
+  "ms": 5.792826414108276,
+  "peak GB": 0.06543493270874023,
+  "reference ms": 65.23710489273071,
+  "voxels": 65536
+ },
+ "images/shape/256 x 256": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 27263,
+    "equal": true,
+    "ms": 3.2396838068962097
+   },
+   "H1": {
+    "bars": 19321,
+    "equal": true,
+    "ms": 3.9151012897491455
+   }
+  },
+  "ms": 7.154785096645355,
+  "peak GB": 0.06609869003295898,
+  "reference ms": 85.09337529540062,
+  "voxels": 65536
+ },
+ "images/shape/4 x 16384": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 40727,
+    "equal": true,
+    "ms": 3.3825449645519257
+   },
+   "H1": {
+    "bars": 5602,
+    "equal": true,
+    "ms": 3.9487332105636597
+   }
+  },
+  "ms": 7.331278175115585,
+  "peak GB": 0.04823875427246094,
+  "reference ms": 73.77821579575539,
+  "voxels": 65536
+ },
+ "images/shape/64 x 1024": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 27840,
+    "equal": true,
+    "ms": 3.38546559214592
+   },
+   "H1": {
+    "bars": 18740,
+    "equal": true,
+    "ms": 3.840602934360504
+   }
+  },
+  "ms": 7.226068526506424,
+  "peak GB": 0.06579256057739258,
+  "reference ms": 81.62376657128334,
+  "voxels": 65536
+ },
+ "images/size/1024^2 x 4": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 216857,
+    "equal": true,
+    "ms": 5.602799355983734
+   },
+   "H1": {
+    "bars": 156616,
+    "equal": true,
+    "ms": 6.84032216668129
+   }
+  },
+  "ms": 12.443121522665024,
+  "peak GB": 0.5264120101928711,
+  "reference ms": 1025.3513678908348,
+  "voxels": 1048576
+ },
+ "images/size/128^2 x 4": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 3472,
+    "equal": true,
+    "ms": 3.9145350456237793
+   },
+   "H1": {
+    "bars": 2328,
+    "equal": true,
+    "ms": 4.164431244134903
+   }
+  },
+  "ms": 8.078966289758682,
+  "peak GB": 0.0082244873046875,
+  "reference ms": 10.589469224214554,
+  "voxels": 16384
+ },
+ "images/size/2048^2 x 4": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 866157,
+    "equal": true,
+    "ms": 15.342619270086288
+   },
+   "H1": {
+    "bars": 627450,
+    "equal": true,
+    "ms": 18.818985670804977
+   }
+  },
+  "ms": 34.161604940891266,
+  "peak GB": 2.1017584800720215,
+  "reference ms": 5324.86567273736,
+  "voxels": 4194304
+ },
+ "images/size/256^2 x 4": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 13629,
+    "equal": true,
+    "ms": 3.2198652625083923
+   },
+   "H1": {
+    "bars": 9646,
+    "equal": true,
+    "ms": 3.8504712283611298
+   }
+  },
+  "ms": 7.070336490869522,
+  "peak GB": 0.034839630126953125,
+  "reference ms": 57.28603899478912,
+  "voxels": 65536
+ },
+ "images/size/32^2 x 4": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 223,
+    "equal": true,
+    "ms": 2.4445876479148865
+   },
+   "H1": {
+    "bars": 121,
+    "equal": true,
+    "ms": 2.9644742608070374
+   }
+  },
+  "ms": 5.409061908721924,
+  "peak GB": 0.0004668235778808594,
+  "reference ms": 1.2424290180206299,
+  "voxels": 1024
+ },
+ "images/size/512^2 x 4": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 54323,
+    "equal": true,
+    "ms": 3.5407431423664093
+   },
+   "H1": {
+    "bars": 39013,
+    "equal": true,
+    "ms": 4.264947026968002
+   }
+  },
+  "ms": 7.805690169334412,
+  "peak GB": 0.13422346115112305,
+  "reference ms": 198.46006110310555,
+  "voxels": 262144
+ },
+ "images/size/64^2 x 4": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 874,
+    "equal": true,
+    "ms": 2.756737172603607
+   },
+   "H1": {
+    "bars": 557,
+    "equal": true,
+    "ms": 3.3452697098255157
+   }
+  },
+  "ms": 6.102006882429123,
+  "peak GB": 0.0020723342895507812,
+  "reference ms": 2.920769155025482,
+  "voxels": 4096
+ },
+ "images/smoothness/sigma 0": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 105567,
+    "equal": true,
+    "ms": 3.4533217549324036
+   },
+   "H1": {
+    "bars": 57271,
+    "equal": true,
+    "ms": 4.21566516160965
+   }
+  },
+  "ms": 7.668986916542053,
+  "peak GB": 0.0973062515258789,
+  "reference ms": 96.4171551167965,
+  "voxels": 65536
+ },
+ "images/smoothness/sigma 0.5": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 83055,
+    "equal": true,
+    "ms": 3.4797638654708862
+   },
+   "H1": {
+    "bars": 50077,
+    "equal": true,
+    "ms": 4.056110978126526
+   }
+  },
+  "ms": 7.535874843597412,
+  "peak GB": 0.09227132797241211,
+  "reference ms": 89.39953148365021,
+  "voxels": 65536
+ },
+ "images/smoothness/sigma 1": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 27263,
+    "equal": true,
+    "ms": 3.247663378715515
+   },
+   "H1": {
+    "bars": 19321,
+    "equal": true,
+    "ms": 4.046812653541565
+   }
+  },
+  "ms": 7.29447603225708,
+  "peak GB": 0.06609869003295898,
+  "reference ms": 83.03948864340782,
+  "voxels": 65536
+ },
+ "images/smoothness/sigma 16": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 155,
+    "equal": true,
+    "ms": 2.585172653198242
+   },
+   "H1": {
+    "bars": 75,
+    "equal": true,
+    "ms": 3.18077951669693
+   }
+  },
+  "ms": 5.765952169895172,
+  "peak GB": 0.033204078674316406,
+  "reference ms": 68.29475983977318,
+  "voxels": 65536
+ },
+ "images/smoothness/sigma 2": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 7719,
+    "equal": true,
+    "ms": 4.363738000392914
+   },
+   "H1": {
+    "bars": 5466,
+    "equal": true,
+    "ms": 4.4787488877773285
+   }
+  },
+  "ms": 8.842486888170242,
+  "peak GB": 0.04584312438964844,
+  "reference ms": 76.03516429662704,
+  "voxels": 65536
+ },
+ "images/smoothness/sigma 4": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 2091,
+    "equal": true,
+    "ms": 3.1102411448955536
+   },
+   "H1": {
+    "bars": 1399,
+    "equal": true,
+    "ms": 3.6069676280021667
+   }
+  },
+  "ms": 6.71720877289772,
+  "peak GB": 0.03362703323364258,
+  "reference ms": 71.33561745285988,
+  "voxels": 65536
+ },
+ "images/smoothness/sigma 8": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 580,
+    "equal": true,
+    "ms": 2.705138176679611
+   },
+   "H1": {
+    "bars": 317,
+    "equal": true,
+    "ms": 3.258451819419861
+   }
+  },
+  "ms": 5.963589996099472,
+  "peak GB": 0.033209800720214844,
+  "reference ms": 68.92994046211243,
+  "voxels": 65536
+ },
+ "volumes/batch/1 x 32^3": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 692,
+    "equal": true,
+    "ms": 3.8798563182353973
+   },
+   "H1": {
+    "bars": 979,
+    "equal": true,
+    "ms": 13.584397733211517
+   },
+   "H2": {
+    "bars": 214,
+    "equal": true,
+    "ms": 3.6035142838954926
+   }
+  },
+  "ms": 21.067768335342407,
+  "peak GB": 0.009967327117919922,
+  "reference ms": 15.11949673295021,
+  "voxels": 32768
+ },
+ "volumes/batch/16 x 32^3": {
+  "batch": 16,
+  "degrees": {
+   "H0": {
+    "bars": 11296,
+    "equal": true,
+    "ms": 3.323804587125778
+   },
+   "H1": {
+    "bars": 15767,
+    "equal": true,
+    "ms": 15.559438616037369
+   },
+   "H2": {
+    "bars": 3242,
+    "equal": true,
+    "ms": 4.522141069173813
+   }
+  },
+  "ms": 23.40538427233696,
+  "peak GB": 0.1521906852722168,
+  "reference ms": 235.7652299106121,
+  "voxels": 32768
+ },
+ "volumes/batch/4 x 32^3": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 2832,
+    "equal": true,
+    "ms": 3.1993016600608826
+   },
+   "H1": {
+    "bars": 3943,
+    "equal": true,
+    "ms": 14.373764395713806
+   },
+   "H2": {
+    "bars": 822,
+    "equal": true,
+    "ms": 3.95309180021286
+   }
+  },
+  "ms": 21.52615785598755,
+  "peak GB": 0.03802061080932617,
+  "reference ms": 58.53675678372383,
+  "voxels": 32768
+ },
+ "volumes/batch/64 x 32^3": {
+  "batch": 64,
+  "degrees": {
+   "H0": {
+    "bars": 45454,
+    "equal": true,
+    "ms": 4.378918558359146
+   },
+   "H1": {
+    "bars": 63334,
+    "equal": true,
+    "ms": 19.731927663087845
+   },
+   "H2": {
+    "bars": 13222,
+    "equal": true,
+    "ms": 7.027864456176758
+   }
+  },
+  "ms": 31.13871067762375,
+  "peak GB": 0.5964879989624023,
+  "reference ms": 949.931662529707,
+  "voxels": 32768
+ },
+ "volumes/equal values/16 levels": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 6050,
+    "equal": true,
+    "ms": 3.329407423734665
+   },
+   "H1": {
+    "bars": 8771,
+    "equal": true,
+    "ms": 15.208903700113297
+   },
+   "H2": {
+    "bars": 2353,
+    "equal": true,
+    "ms": 4.103206098079681
+   }
+  },
+  "ms": 22.641517221927643,
+  "peak GB": 0.12693071365356445,
+  "reference ms": 254.96570765972137,
+  "voxels": 110592
+ },
+ "volumes/equal values/2 levels": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1900,
+    "equal": true,
+    "ms": 3.2223165035247803
+   },
+   "H1": {
+    "bars": 1252,
+    "equal": true,
+    "ms": 18.931731581687927
+   },
+   "H2": {
+    "bars": 536,
+    "equal": true,
+    "ms": 5.3566694259643555
+   }
+  },
+  "ms": 27.510717511177063,
+  "peak GB": 0.12554025650024414,
+  "reference ms": 300.81721022725105,
+  "voxels": 110592
+ },
+ "volumes/equal values/256 levels": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 8825,
+    "equal": true,
+    "ms": 3.323238343000412
+   },
+   "H1": {
+    "bars": 12966,
+    "equal": true,
+    "ms": 15.482459217309952
+   },
+   "H2": {
+    "bars": 3057,
+    "equal": true,
+    "ms": 4.106391221284866
+   }
+  },
+  "ms": 22.91208878159523,
+  "peak GB": 0.1274871826171875,
+  "reference ms": 232.78696089982986,
+  "voxels": 110592
+ },
+ "volumes/equal values/4 levels": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 3192,
+    "equal": true,
+    "ms": 3.2201968133449554
+   },
+   "H1": {
+    "bars": 4306,
+    "equal": true,
+    "ms": 17.819739878177643
+   },
+   "H2": {
+    "bars": 1317,
+    "equal": true,
+    "ms": 4.056867212057114
+   }
+  },
+  "ms": 25.096803903579712,
+  "peak GB": 0.1260967254638672,
+  "reference ms": 282.8536182641983,
+  "voxels": 110592
+ },
+ "volumes/inf/0.25": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 7776,
+    "equal": true,
+    "ms": 3.332246094942093
+   },
+   "H1": {
+    "bars": 10820,
+    "equal": true,
+    "ms": 16.52788743376732
+   },
+   "H2": {
+    "bars": 2390,
+    "equal": true,
+    "ms": 3.9644986391067505
+   }
+  },
+  "ms": 23.824632167816162,
+  "peak GB": 0.12682104110717773,
+  "reference ms": 171.07613384723663,
+  "voxels": 110592
+ },
+ "volumes/inf/0.5": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 5406,
+    "equal": true,
+    "ms": 3.170143812894821
+   },
+   "H1": {
+    "bars": 7377,
+    "equal": true,
+    "ms": 16.431130468845367
+   },
+   "H2": {
+    "bars": 1597,
+    "equal": true,
+    "ms": 4.734363406896591
+   }
+  },
+  "ms": 24.33563768863678,
+  "peak GB": 0.1260242462158203,
+  "reference ms": 114.60413411259651,
+  "voxels": 110592
+ },
+ "volumes/inf/0.9": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1340,
+    "equal": true,
+    "ms": 3.383178263902664
+   },
+   "H1": {
+    "bars": 1549,
+    "equal": true,
+    "ms": 13.725664466619492
+   },
+   "H2": {
+    "bars": 256,
+    "equal": true,
+    "ms": 3.4158118069171906
+   }
+  },
+  "ms": 20.524654537439346,
+  "peak GB": 0.12472963333129883,
+  "reference ms": 31.704537570476532,
+  "voxels": 110592
+ },
+ "volumes/mixed/one rough of 8": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 17132,
+    "equal": true,
+    "ms": 3.392387181520462
+   },
+   "H1": {
+    "bars": 20954,
+    "equal": true,
+    "ms": 18.005691468715668
+   },
+   "H2": {
+    "bars": 3895,
+    "equal": true,
+    "ms": 4.173088818788528
+   }
+  },
+  "ms": 25.571167469024658,
+  "peak GB": 0.25219249725341797,
+  "reference ms": 408.44933688640594,
+  "voxels": 110592
+ },
+ "volumes/mixed/one smooth of 8": {
+  "batch": 8,
+  "degrees": {
+   "H0": {
+    "bars": 112996,
+    "equal": true,
+    "ms": 4.338901489973068
+   },
+   "H1": {
+    "bars": 139939,
+    "equal": true,
+    "ms": 20.68518102169037
+   },
+   "H2": {
+    "bars": 25233,
+    "equal": true,
+    "ms": 5.461640655994415
+   }
+  },
+  "ms": 30.485723167657852,
+  "peak GB": 0.3047471046447754,
+  "reference ms": 917.4924306571484,
+  "voxels": 110592
+ },
+ "volumes/shape/12 x 96 x 96": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 9745,
+    "equal": true,
+    "ms": 3.3259317278862
+   },
+   "H1": {
+    "bars": 13470,
+    "equal": true,
+    "ms": 16.11771434545517
+   },
+   "H2": {
+    "bars": 2637,
+    "equal": true,
+    "ms": 5.473244935274124
+   }
+  },
+  "ms": 24.916891008615494,
+  "peak GB": 0.12743854522705078,
+  "reference ms": 215.75017645955086,
+  "voxels": 110592
+ },
+ "volumes/shape/2 x 2 x 27648": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 27718,
+    "equal": true,
+    "ms": 3.39692085981369
+   },
+   "H1": {
+    "bars": 2282,
+    "equal": true,
+    "ms": 12.661755084991455
+   },
+   "H2": {
+    "bars": 0,
+    "equal": true,
+    "ms": 2.5851763784885406
+   }
+  },
+  "ms": 18.643852323293686,
+  "peak GB": 0.1255474090576172,
+  "reference ms": 109.61363464593887,
+  "voxels": 110592
+ },
+ "volumes/shape/2 x 235 x 235": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 14658,
+    "equal": true,
+    "ms": 3.419242799282074
+   },
+   "H1": {
+    "bars": 12380,
+    "equal": true,
+    "ms": 15.549074858427048
+   },
+   "H2": {
+    "bars": 0,
+    "equal": true,
+    "ms": 2.3381151258945465
+   }
+  },
+  "ms": 21.306432783603668,
+  "peak GB": 0.1259007453918457,
+  "reference ms": 161.30056232213974,
+  "voxels": 110450
+ },
+ "volumes/shape/3 x 192 x 192": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 12775,
+    "equal": true,
+    "ms": 3.28759104013443
+   },
+   "H1": {
+    "bars": 12252,
+    "equal": true,
+    "ms": 15.40883257985115
+   },
+   "H2": {
+    "bars": 216,
+    "equal": true,
+    "ms": 3.2967664301395416
+   }
+  },
+  "ms": 21.993190050125122,
+  "peak GB": 0.12674617767333984,
+  "reference ms": 178.395364433527,
+  "voxels": 110592
+ },
+ "volumes/shape/48 x 48 x 48": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 9102,
+    "equal": true,
+    "ms": 3.318946808576584
+   },
+   "H1": {
+    "bars": 13385,
+    "equal": true,
+    "ms": 15.392318367958069
+   },
+   "H2": {
+    "bars": 3113,
+    "equal": true,
+    "ms": 4.115097224712372
+   }
+  },
+  "ms": 22.826362401247025,
+  "peak GB": 0.1275343894958496,
+  "reference ms": 225.06045177578926,
+  "voxels": 110592
+ },
+ "volumes/size, rough/128^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 302057,
+    "equal": true,
+    "ms": 7.90724903345108
+   },
+   "H1": {
+    "bars": 388489,
+    "equal": true,
+    "ms": 43.08954253792763
+   },
+   "H2": {
+    "bars": 74043,
+    "equal": true,
+    "ms": 9.830646216869354
+   }
+  },
+  "ms": 60.82743778824806,
+  "peak GB": 0.8147244453430176,
+  "reference ms": 4294.9759885668755,
+  "voxels": 2097152
+ },
+ "volumes/size, rough/192^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 1016370,
+    "equal": true,
+    "ms": 21.57854288816452
+   },
+   "H1": {
+    "bars": 1317296,
+    "equal": true,
+    "ms": 173.9431917667389
+   },
+   "H2": {
+    "bars": 254130,
+    "equal": true,
+    "ms": 26.95627138018608
+   }
+  },
+  "ms": 222.4780060350895,
+  "peak GB": 2.778369903564453,
+  "reference ms": 20777.963139116764,
+  "voxels": 7077888
+ },
+ "volumes/size, rough/32^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 4915,
+    "equal": true,
+    "ms": 3.1137727200984955
+   },
+   "H1": {
+    "bars": 5773,
+    "equal": true,
+    "ms": 14.339886605739594
+   },
+   "H2": {
+    "bars": 996,
+    "equal": true,
+    "ms": 3.697764128446579
+   }
+  },
+  "ms": 21.151423454284668,
+  "peak GB": 0.012012004852294922,
+  "reference ms": 32.99625590443611,
+  "voxels": 32768
+ },
+ "volumes/size, rough/64^3 x 1": {
+  "batch": 1,
+  "degrees": {
+   "H0": {
+    "bars": 37988,
+    "equal": true,
+    "ms": 3.417849540710449
+   },
+   "H1": {
+    "bars": 47967,
+    "equal": true,
+    "ms": 19.323844462633133
+   },
+   "H2": {
+    "bars": 8780,
+    "equal": true,
+    "ms": 4.1350871324539185
+   }
+  },
+  "ms": 26.8767811357975,
+  "peak GB": 0.09876203536987305,
+  "reference ms": 381.79900124669075,
+  "voxels": 262144
+ },
+ "volumes/size/128^3 x 2": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 82349,
+    "equal": true,
+    "ms": 6.823334842920303
+   },
+   "H1": {
+    "bars": 130699,
+    "equal": true,
+    "ms": 30.454639345407486
+   },
+   "H2": {
+    "bars": 33632,
+    "equal": true,
+    "ms": 10.274019092321396
+   }
+  },
+  "ms": 47.551993280649185,
+  "peak GB": 1.2039647102355957,
+  "reference ms": 3355.579350143671,
+  "voxels": 2097152
+ },
+ "volumes/size/16^3 x 2": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 183,
+    "equal": true,
+    "ms": 2.5874413549900055
+   },
+   "H1": {
+    "bars": 219,
+    "equal": true,
+    "ms": 11.749707162380219
+   },
+   "H2": {
+    "bars": 34,
+    "equal": true,
+    "ms": 3.145720809698105
+   }
+  },
+  "ms": 17.48286932706833,
+  "peak GB": 0.0028371810913085938,
+  "reference ms": 3.4946687519550323,
+  "voxels": 4096
+ },
+ "volumes/size/24^3 x 2": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 612,
+    "equal": true,
+    "ms": 3.1823553144931793
+   },
+   "H1": {
+    "bars": 836,
+    "equal": true,
+    "ms": 12.912631034851074
+   },
+   "H2": {
+    "bars": 139,
+    "equal": true,
+    "ms": 3.279414027929306
+   }
+  },
+  "ms": 19.37440037727356,
+  "peak GB": 0.008411884307861328,
+  "reference ms": 11.986255645751953,
+  "voxels": 13824
+ },
+ "volumes/size/32^3 x 2": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 1414,
+    "equal": true,
+    "ms": 3.217361867427826
+   },
+   "H1": {
+    "bars": 1915,
+    "equal": true,
+    "ms": 14.041546732187271
+   },
+   "H2": {
+    "bars": 413,
+    "equal": true,
+    "ms": 3.756403923034668
+   }
+  },
+  "ms": 21.015312522649765,
+  "peak GB": 0.019247055053710938,
+  "reference ms": 31.331196427345276,
+  "voxels": 32768
+ },
+ "volumes/size/48^3 x 2": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 4613,
+    "equal": true,
+    "ms": 3.2393597066402435
+   },
+   "H1": {
+    "bars": 6655,
+    "equal": true,
+    "ms": 15.079721808433533
+   },
+   "H2": {
+    "bars": 1550,
+    "equal": true,
+    "ms": 3.8835518062114716
+   }
+  },
+  "ms": 22.202633321285248,
+  "peak GB": 0.06543540954589844,
+  "reference ms": 115.61020463705063,
+  "voxels": 110592
+ },
+ "volumes/size/64^3 x 2": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 10698,
+    "equal": true,
+    "ms": 3.3549293875694275
+   },
+   "H1": {
+    "bars": 16214,
+    "equal": true,
+    "ms": 15.43029397726059
+   },
+   "H2": {
+    "bars": 3829,
+    "equal": true,
+    "ms": 4.206355661153793
+   }
+  },
+  "ms": 22.99157902598381,
+  "peak GB": 0.15377187728881836,
+  "reference ms": 309.92039293050766,
+  "voxels": 262144
+ },
+ "volumes/size/96^3 x 2": {
+  "batch": 2,
+  "degrees": {
+   "H0": {
+    "bars": 35263,
+    "equal": true,
+    "ms": 4.515472799539566
+   },
+   "H1": {
+    "bars": 55062,
+    "equal": true,
+    "ms": 20.62123641371727
+   },
+   "H2": {
+    "bars": 13835,
+    "equal": true,
+    "ms": 6.190158426761627
+   }
+  },
+  "ms": 31.326867640018463,
+  "peak GB": 0.5137577056884766,
+  "reference ms": 1261.5486085414886,
+  "voxels": 884736
+ },
+ "volumes/smoothness/sigma 0": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 64588,
+    "equal": true,
+    "ms": 3.6621801555156708
+   },
+   "H1": {
+    "bars": 79738,
+    "equal": true,
+    "ms": 17.5425224006176
+   },
+   "H2": {
+    "bars": 14403,
+    "equal": true,
+    "ms": 4.489012062549591
+   }
+  },
+  "ms": 25.69371461868286,
+  "peak GB": 0.16101980209350586,
+  "reference ms": 499.6001087129116,
+  "voxels": 110592
+ },
+ "volumes/smoothness/sigma 0.5": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 45222,
+    "equal": true,
+    "ms": 3.465607762336731
+   },
+   "H1": {
+    "bars": 60675,
+    "equal": true,
+    "ms": 16.507219523191452
+   },
+   "H2": {
+    "bars": 12209,
+    "equal": true,
+    "ms": 4.445556551218033
+   }
+  },
+  "ms": 24.418383836746216,
+  "peak GB": 0.1526656150817871,
+  "reference ms": 369.60384622216225,
+  "voxels": 110592
+ },
+ "volumes/smoothness/sigma 1": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 9102,
+    "equal": true,
+    "ms": 3.3663325011730194
+   },
+   "H1": {
+    "bars": 13385,
+    "equal": true,
+    "ms": 15.352610498666763
+   },
+   "H2": {
+    "bars": 3113,
+    "equal": true,
+    "ms": 4.113741219043732
+   }
+  },
+  "ms": 22.832684218883514,
+  "peak GB": 0.1275343894958496,
+  "reference ms": 225.0129021704197,
+  "voxels": 110592
+ },
+ "volumes/smoothness/sigma 2": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 1487,
+    "equal": true,
+    "ms": 3.7849582731723785
+   },
+   "H1": {
+    "bars": 2130,
+    "equal": true,
+    "ms": 14.541521668434143
+   },
+   "H2": {
+    "bars": 450,
+    "equal": true,
+    "ms": 3.7370435893535614
+   }
+  },
+  "ms": 22.063523530960083,
+  "peak GB": 0.12647485733032227,
+  "reference ms": 174.3541918694973,
+  "voxels": 110592
+ },
+ "volumes/smoothness/sigma 4": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 243,
+    "equal": true,
+    "ms": 2.7236007153987885
+   },
+   "H1": {
+    "bars": 265,
+    "equal": true,
+    "ms": 14.130469411611557
+   },
+   "H2": {
+    "bars": 39,
+    "equal": true,
+    "ms": 3.2995082437992096
+   }
+  },
+  "ms": 20.153578370809555,
+  "peak GB": 0.12628555297851562,
+  "reference ms": 149.6560201048851,
+  "voxels": 110592
+ },
+ "volumes/smoothness/sigma 8": {
+  "batch": 4,
+  "degrees": {
+   "H0": {
+    "bars": 40,
+    "equal": true,
+    "ms": 2.617746591567993
+   },
+   "H1": {
+    "bars": 42,
+    "equal": true,
+    "ms": 15.344619750976562
+   },
+   "H2": {
+    "bars": 2,
+    "equal": true,
+    "ms": 3.2596848905086517
+   }
+  },
+  "ms": 21.222051233053207,
+  "peak GB": 0.12591838836669922,
+  "reference ms": 140.064787119627,
+  "voxels": 110592
+ }
+}

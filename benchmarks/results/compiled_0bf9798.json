@@ -1,0 +1,52 @@
+{
+ "rough/16x128x128": {
+  "compiled ms": 13.650760054588318,
+  "edges of the largest graph": 8830,
+  "tensor ms": 14.635931700468063
+ },
+ "rough/16x256x256": {
+  "compiled ms": 53.83662134408951,
+  "edges of the largest graph": 35417,
+  "tensor ms": 15.732795000076294
+ },
+ "rough/16x32x32": {
+  "compiled ms": 2.63369083404541,
+  "edges of the largest graph": 554,
+  "tensor ms": 10.769914835691452
+ },
+ "rough/16x512x512": {
+  "compiled ms": 226.74307599663734,
+  "edges of the largest graph": 141138,
+  "tensor ms": 28.07268127799034
+ },
+ "rough/16x64x64": {
+  "compiled ms": 4.3289996683597565,
+  "edges of the largest graph": 2204,
+  "tensor ms": 12.515839189291
+ },
+ "smooth/16x128x128": {
+  "compiled ms": 2.3795701563358307,
+  "edges of the largest graph": 204,
+  "tensor ms": 9.494133293628693
+ },
+ "smooth/16x256x256": {
+  "compiled ms": 2.8489045798778534,
+  "edges of the largest graph": 764,
+  "tensor ms": 11.078838258981705
+ },
+ "smooth/16x32x32": {
+  "compiled ms": 2.1194741129875183,
+  "edges of the largest graph": 20,
+  "tensor ms": 6.489895284175873
+ },
+ "smooth/16x512x512": {
+  "compiled ms": 6.168391555547714,
+  "edges of the largest graph": 2884,
+  "tensor ms": 13.930153101682663
+ },
+ "smooth/16x64x64": {
+  "compiled ms": 2.2307150065898895,
+  "edges of the largest graph": 64,
+  "tensor ms": 7.919140160083771
+ }
+}

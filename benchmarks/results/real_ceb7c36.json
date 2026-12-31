@@ -1,0 +1,395 @@
+{
+ "CIFAR-10 grey, 256 images of 32 x 32, H0": {
+  "bars": 11724,
+  "jax bars": 11724,
+  "jax compiled ms": 2.58,
+  "torch ms": 14.58
+ },
+ "CIFAR-10 grey, 256 images of 32 x 32, H1": {
+  "bars": 14190,
+  "jax bars": 14190,
+  "jax compiled ms": 2.1,
+  "torch ms": 16.22
+ },
+ "CIFAR-10 pixels, 128 batches of 64, H0": {
+  "Boruvka stop check": {
+   "always (default)": 2.89,
+   "never": 4.36,
+   "same pairs": true
+  },
+  "bars": 8064,
+  "jax bars": 8064,
+  "jax compiled bars": 8064,
+  "jax compiled ms": 1.13,
+  "jax compiled overflow": false,
+  "jax eager ms": 1.14,
+  "torch ms": 4.66
+ },
+ "CIFAR-10 pixels, 128 batches of 64, H1": {
+  "bars": 1260,
+  "births per cloud": 20,
+  "dense H1 algebra": {
+   "packed bits": 9.68,
+   "rows modulo the dead": 25.33,
+   "same pairs": true
+  },
+  "jax bars": 1260,
+  "jax compiled bars": 1260,
+  "jax compiled ms": 2.63,
+  "jax compiled overflow": false,
+  "jax eager ms": 3.71,
+  "torch ms": 12.11
+ },
+ "CIFAR-10 pixels, 128 batches of 64, H2": {
+  "bars": 125,
+  "jax bars": 125,
+  "jax compiled bars": 125,
+  "jax compiled ms": 15.89,
+  "jax compiled overflow": false,
+  "jax eager ms": 30.09,
+  "torch ms": 21.8
+ },
+ "CIFAR-10 pixels, 64 batches of 128, H0": {
+  "Boruvka stop check": {
+   "always (default)": 2.85,
+   "never": 5.06,
+   "same pairs": true
+  },
+  "bars": 8128,
+  "jax bars": 8128,
+  "jax compiled bars": 8128,
+  "jax compiled ms": 1.61,
+  "jax compiled overflow": false,
+  "jax eager ms": 1.69,
+  "torch ms": 7.66
+ },
+ "CIFAR-10 pixels, 64 batches of 128, H1": {
+  "bars": 1421,
+  "births per cloud": 37,
+  "dense H1 algebra": {
+   "packed bits": 15.83,
+   "rows modulo the dead": 38.21,
+   "same pairs": true
+  },
+  "jax bars": 1421,
+  "jax compiled bars": 1421,
+  "jax compiled ms": 3.66,
+  "jax compiled overflow": false,
+  "jax eager ms": 4.75,
+  "torch ms": 19.57
+ },
+ "CIFAR-10 pixels, one cloud of 1024, H0": {
+  "Boruvka stop check": {
+   "always (default)": 2.99,
+   "never": 7.36,
+   "same pairs": true
+  },
+  "bars": 1023,
+  "jax bars": 1023,
+  "jax compiled bars": 1023,
+  "jax compiled ms": 2.1,
+  "jax compiled overflow": false,
+  "jax eager ms": 2.05,
+  "torch ms": 6.85
+ },
+ "CIFAR-10 pixels, one cloud of 1024, H1": {
+  "bars": 197,
+  "births per cloud": 194,
+  "dense H1 algebra": {
+   "packed bits": 23.08,
+   "rows modulo the dead": 43.13,
+   "same pairs": true
+  },
+  "jax bars": 197,
+  "jax compiled bars": 197,
+  "jax compiled ms": 8.06,
+  "jax compiled overflow": false,
+  "jax eager ms": 8.95,
+  "torch ms": 26.25
+ },
+ "CIFAR-10 pixels, one cloud of 1024, H2": {
+  "H2 early stop": {
+   "early": 197.95,
+   "same pairs": true,
+   "whole": 189.6
+  },
+  "bars": 25,
+  "jax bars": 25,
+  "jax eager ms": 289.02,
+  "torch ms": 202.08
+ },
+ "CIFAR-10 pixels, one cloud of 1024, graph routes": {
+  "clique algebra": {
+   "packed bits": 17.2,
+   "rows modulo the dead": 28.25,
+   "same pairs": true
+  },
+  "edges per point": 25.3,
+  "radius": 12.4896,
+  "sparse Rips edges per point, eps 0.5": [
+   511.5,
+   511.5
+  ]
+ },
+ "CIFAR-10 pixels, one cloud of 4096, H0": {
+  "Boruvka stop check": {
+   "always (default)": 3.55,
+   "never": 9.07,
+   "same pairs": true
+  },
+  "bars": 4095,
+  "jax bars": 4095,
+  "jax eager ms": 24.75,
+  "torch ms": 77.98
+ },
+ "CIFAR-10 pixels, one cloud of 4096, H1": {
+  "bars": 868,
+  "births per cloud": 872,
+  "dense H1 algebra": {
+   "packed bits": 628.92,
+   "rows modulo the dead": 652.41,
+   "same pairs": true
+  },
+  "jax bars": 868,
+  "jax eager ms": 399.95,
+  "torch ms": 703.32
+ },
+ "CIFAR-10 pixels, one cloud of 4096, graph routes": {
+  "clique algebra": {
+   "packed bits": 51.71,
+   "rows modulo the dead": 69.31,
+   "same pairs": true
+  },
+  "edges per point": 56.2,
+  "radius": 11.566,
+  "sparse Rips edges per point, eps 0.5": [
+   2047.1,
+   2047.5
+  ]
+ },
+ "MNIST activations, 128 batches of 64, H0": {
+  "Boruvka stop check": {
+   "always (default)": 3.51,
+   "never": 4.29,
+   "same pairs": true
+  },
+  "bars": 8064,
+  "jax bars": 8064,
+  "jax compiled bars": 8064,
+  "jax compiled ms": 0.88,
+  "jax compiled overflow": false,
+  "jax eager ms": 0.92,
+  "torch ms": 2.49
+ },
+ "MNIST activations, 128 batches of 64, H1": {
+  "bars": 1717,
+  "births per cloud": 22,
+  "dense H1 algebra": {
+   "packed bits": 10.2,
+   "rows modulo the dead": 28.81,
+   "same pairs": true
+  },
+  "jax bars": 1717,
+  "jax compiled bars": 1717,
+  "jax compiled ms": 2.53,
+  "jax compiled overflow": false,
+  "jax eager ms": 3.61,
+  "torch ms": 11.22
+ },
+ "MNIST activations, 128 batches of 64, H2": {
+  "bars": 265,
+  "jax bars": 265,
+  "jax compiled bars": 265,
+  "jax compiled ms": 16.75,
+  "jax compiled overflow": false,
+  "jax eager ms": 31.52,
+  "torch ms": 24.74
+ },
+ "MNIST activations, 64 batches of 128, H0": {
+  "Boruvka stop check": {
+   "always (default)": 4.57,
+   "never": 5.1,
+   "same pairs": true
+  },
+  "bars": 8128,
+  "jax bars": 8128,
+  "jax compiled bars": 8128,
+  "jax compiled ms": 0.84,
+  "jax compiled overflow": false,
+  "jax eager ms": 0.85,
+  "torch ms": 6.07
+ },
+ "MNIST activations, 64 batches of 128, H1": {
+  "bars": 2103,
+  "births per cloud": 45,
+  "dense H1 algebra": {
+   "packed bits": 17.21,
+   "rows modulo the dead": 45.46,
+   "same pairs": true
+  },
+  "jax bars": 2103,
+  "jax compiled bars": 2103,
+  "jax compiled ms": 3.6,
+  "jax compiled overflow": false,
+  "jax eager ms": 4.62,
+  "torch ms": 18.92
+ },
+ "MNIST activations, one cloud of 1024, H0": {
+  "Boruvka stop check": {
+   "always (default)": 4.55,
+   "never": 7.42,
+   "same pairs": true
+  },
+  "bars": 1023,
+  "jax bars": 1023,
+  "jax compiled bars": 1023,
+  "jax compiled ms": 0.94,
+  "jax compiled overflow": false,
+  "jax eager ms": 0.92,
+  "torch ms": 6.21
+ },
+ "MNIST activations, one cloud of 1024, H1": {
+  "bars": 529,
+  "births per cloud": 527,
+  "dense H1 algebra": {
+   "packed bits": 21.3,
+   "rows modulo the dead": 45.29,
+   "same pairs": true
+  },
+  "jax bars": 529,
+  "jax compiled bars": 529,
+  "jax compiled ms": 4.12,
+  "jax compiled overflow": false,
+  "jax eager ms": 4.98,
+  "torch ms": 22.6
+ },
+ "MNIST activations, one cloud of 1024, H2": {
+  "H2 early stop": {
+   "early": 428.14,
+   "same pairs": true,
+   "whole": 471.39
+  },
+  "bars": 138,
+  "jax bars": 138,
+  "jax compiled bars": 138,
+  "jax compiled ms": 5191.5,
+  "jax compiled overflow": false,
+  "jax eager ms": 583.81,
+  "torch ms": 425.51
+ },
+ "MNIST activations, one cloud of 1024, graph routes": {
+  "clique algebra": {
+   "packed bits": 15.36,
+   "rows modulo the dead": 29.94,
+   "same pairs": true
+  },
+  "edges per point": 13.8,
+  "radius": 3.0911,
+  "sparse Rips edges per point, eps 0.5": [
+   171.7,
+   511.5
+  ]
+ },
+ "MNIST activations, one cloud of 4096, H0": {
+  "Boruvka stop check": {
+   "always (default)": 6.26,
+   "never": 9.14,
+   "same pairs": true
+  },
+  "bars": 4095,
+  "jax bars": 4095,
+  "jax compiled bars": 4095,
+  "jax compiled ms": 3.32,
+  "jax compiled overflow": false,
+  "jax eager ms": 3.36,
+  "torch ms": 30.03
+ },
+ "MNIST activations, one cloud of 4096, H1": {
+  "bars": 2841,
+  "births per cloud": 2828,
+  "dense H1 algebra": {
+   "packed bits": 69.4,
+   "rows modulo the dead": 99.97,
+   "same pairs": true
+  },
+  "jax bars": 2841,
+  "jax compiled bars": 2841,
+  "jax compiled ms": 64.03,
+  "jax compiled overflow": false,
+  "jax eager ms": 64.58,
+  "torch ms": 93.43
+ },
+ "MNIST activations, one cloud of 4096, graph routes": {
+  "clique algebra": {
+   "packed bits": 28.58,
+   "rows modulo the dead": 46.58,
+   "same pairs": true
+  },
+  "edges per point": 20.7,
+  "radius": 2.23,
+  "sparse Rips edges per point, eps 0.5": [
+   409.7,
+   2047.5
+  ]
+ },
+ "MNIST activations, one cloud of 8192, H0": {
+  "Boruvka stop check": {
+   "always (default)": 13.3,
+   "never": 20.54,
+   "same pairs": true
+  },
+  "bars": 8191,
+  "jax bars": 8191,
+  "jax eager ms": 11.2,
+  "torch ms": 105.85
+ },
+ "MNIST activations, one cloud of 8192, H1": {
+  "bars": 6584,
+  "births per cloud": 6559,
+  "dense H1 algebra": {
+   "packed bits": 467.54,
+   "rows modulo the dead": 440.0,
+   "same pairs": true
+  },
+  "jax bars": 6584,
+  "jax eager ms": 551.21,
+  "torch ms": 558.31
+ },
+ "MNIST activations, one cloud of 8192, graph routes": {
+  "clique algebra": {
+   "packed bits": 55.4,
+   "rows modulo the dead": 72.34,
+   "same pairs": true
+  },
+  "edges per point": 25.1,
+  "radius": 1.9474,
+  "sparse Rips edges per point, eps 0.5": [
+   384.9,
+   2047.5
+  ]
+ },
+ "MNIST digits, 256 images of 28 x 28, H0": {
+  "bars": 126,
+  "jax bars": 126,
+  "jax compiled ms": 2.14,
+  "torch ms": 14.77
+ },
+ "MNIST digits, 256 images of 28 x 28, H1": {
+  "bars": 2262,
+  "jax bars": 2262,
+  "jax compiled ms": 1.89,
+  "torch ms": 14.88
+ },
+ "Tiny-ImageNet grey, 64 images of 64 x 64, H0": {
+  "bars": 17584,
+  "jax bars": 17584,
+  "jax compiled ms": 3.36,
+  "torch ms": 17.99
+ },
+ "Tiny-ImageNet grey, 64 images of 64 x 64, H1": {
+  "bars": 26664,
+  "jax bars": 26664,
+  "jax compiled ms": 2.85,
+  "torch ms": 19.98
+ }
+}

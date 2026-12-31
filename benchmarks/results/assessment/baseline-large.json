@@ -1,0 +1,173 @@
+{
+ "cells": {
+  "attention/jax": {
+   "first_ms": 11993.984841999918,
+   "median_ms": 23.47310549885151,
+   "p95_ms": 28.86046899975554,
+   "route": "jax",
+   "shape": [
+    512,
+    512
+   ],
+   "value": [
+    0.9827592372894287,
+    0.0
+   ]
+  },
+  "attention/torch": {
+   "first_ms": 11.101956999482354,
+   "median_ms": 8.812750499600952,
+   "p95_ms": 8.886832600728667,
+   "peak_bytes": 5723136,
+   "reserved_bytes": 547356672,
+   "route": "torch",
+   "shape": [
+    512,
+    512
+   ],
+   "value": [
+    0.9827592372894287,
+    0.0
+   ]
+  },
+  "embedding/jax": {
+   "first_ms": 2737.762668999494,
+   "median_ms": 0.628808999863395,
+   "p95_ms": 0.6483157983893761,
+   "route": "jax-jit",
+   "shape": [
+    512,
+    128
+   ],
+   "value": 3154.999755859375
+  },
+  "embedding/torch": {
+   "first_ms": 467.77880499939783,
+   "median_ms": 2.3367365001831786,
+   "p95_ms": 3.3238953499676445,
+   "peak_bytes": 538720256,
+   "reserved_bytes": 547356672,
+   "route": "torch",
+   "shape": [
+    512,
+    128
+   ],
+   "value": 3154.99951171875
+  },
+  "field/jax": {
+   "first_ms": 182.95399099952192,
+   "median_ms": 14.289513499534223,
+   "p95_ms": 15.226498300489766,
+   "route": "torch pairs + jax-jit",
+   "shape": [
+    64,
+    64,
+    64
+   ],
+   "value": 0.39539283514022827
+  },
+  "field/torch": {
+   "first_ms": 28.687930000160122,
+   "median_ms": 13.5983704985847,
+   "p95_ms": 13.706388900027378,
+   "peak_bytes": 69705728,
+   "reserved_bytes": 568328192,
+   "route": "torch",
+   "shape": [
+    64,
+    64,
+    64
+   ],
+   "value": 0.39539286494255066
+  },
+  "geometry/jax": {
+   "first_ms": 222.65055400021083,
+   "median_ms": 52.14455150053254,
+   "p95_ms": 54.57064604952393,
+   "route": "torch pairs + jax-jit",
+   "shape": [
+    1024,
+    2
+   ],
+   "value": 1.9526890516281128
+  },
+  "geometry/torch": {
+   "first_ms": 222.07687300033285,
+   "median_ms": 52.06825349978317,
+   "p95_ms": 54.521921798459516,
+   "peak_bytes": 37712896,
+   "reserved_bytes": 547356672,
+   "route": "torch",
+   "shape": [
+    1024,
+    2
+   ],
+   "value": 1.9526891708374023
+  },
+  "image/jax": {
+   "first_ms": 465.44238200112886,
+   "median_ms": 9.522256999844103,
+   "p95_ms": 10.788928449983361,
+   "route": "torch pairs + jax-jit",
+   "shape": [
+    4,
+    128,
+    128
+   ],
+   "value": 548.064697265625
+  },
+  "image/torch": {
+   "first_ms": 37.830782999662915,
+   "median_ms": 9.740180999870063,
+   "p95_ms": 12.583143650226704,
+   "peak_bytes": 54403584,
+   "reserved_bytes": 547356672,
+   "route": "torch",
+   "shape": [
+    4,
+    128,
+    128
+   ],
+   "value": 548.064697265625
+  },
+  "volume/jax": {
+   "first_ms": 605.396416000076,
+   "median_ms": 41.7030734997752,
+   "p95_ms": 45.652906699433515,
+   "route": "torch pairs + jax-jit",
+   "shape": [
+    1,
+    24,
+    64,
+    64
+   ],
+   "value": 2301.82080078125
+  },
+  "volume/torch": {
+   "first_ms": 76.48007800162304,
+   "median_ms": 42.498502499256574,
+   "p95_ms": 43.19387410014315,
+   "peak_bytes": 125376000,
+   "reserved_bytes": 568328192,
+   "route": "torch",
+   "shape": [
+    1,
+    24,
+    64,
+    64
+   ],
+   "value": 2301.82080078125
+  }
+ },
+ "commit": "1eedd2f",
+ "device": "cuda",
+ "gpu": "NVIDIA H100 80GB HBM3",
+ "large": true,
+ "runs": 20,
+ "seed": 17,
+ "steps": 1,
+ "versions": {
+  "jax": "0.12.0.1",
+  "torch": "2.15.0+cu132"
+ }
+}

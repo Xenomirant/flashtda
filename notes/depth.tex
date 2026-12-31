@@ -1,0 +1,524 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.7cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[round]{natbib}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\F}{\mathbb{F}_2}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Exp}{\mathbb{E}}
+\newcommand{\one}{\mathbf{1}}
+
+\title{Depth of the witness recursion for degree-1 Vietoris--Rips persistence}
+\author{Working note for the \texttt{flashtda} package}
+\date{17 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The algorithm in \texttt{flashtda.h1\_morse} labels every edge of a point cloud by a recursion over witnesses in lunes.
+This note studies the number of iterations of that recursion.
+No bound better than linear in the number of points holds in the worst case, for any choice of witnesses.
+This is shown for point sets close to a regular simplex and for point sets in the plane whose spread is linear in the number of points.
+For a uniformly random order of the pairwise distances the depth of the minimax rule is logarithmic with high probability.
+For point sets that are dense at a scale $\rho$ the minimax rule halves the edge length at every step down to the scale $\rho$.
+\end{abstract}
+
+\section{Setting}
+
+Let $X$ be a finite set with $n \geq 4$ elements, $E$ be the set of two-element subsets of $X$, and $U \colon E \to \R$ be an injective function.
+We write $uv$ for $\{u, v\} \in E$.
+In the application $X \subset \R^D$, $U(uv) = |u - v|$, and the pairwise distances are assumed to be distinct.
+All objects below depend on $U$ only through the order that it induces on $E$.
+
+\begin{definition}
+The \emph{lune} of $e = uv \in E$ is
+\[
+L(e) = \{ w \in X \setminus e : \max(U(uw), U(wv)) < U(e) \}.
+\]
+Let $G = \{ e \in E : L(e) = \emptyset \}$ be the edge set of the relative neighbourhood graph and $T$ be the edge set of the minimum spanning tree of the complete graph on $X$ with weights $U$.
+The edges of $C = G \setminus T$ are called \emph{critical}.
+\end{definition}
+
+We have $T \subseteq G$.
+Indeed, if $w \in L(uv)$, then $uv$ is the longest edge of the cycle $u, w, v$, and the longest edge of a cycle does not belong to $T$.
+
+\begin{definition}
+A \emph{witness rule} is a map $\omega$ that assigns to every $e \in E \setminus G$ an element $\omega(e) \in L(e)$.
+The \emph{children} of $e = uv \in E \setminus G$ are the edges $uw$ and $wv$ with $w = \omega(e)$.
+The \emph{derivation depth} is defined by $\delta_\omega(e) = 0$ for $e \in G$ and
+\[
+\delta_\omega(uv) = 1 + \max(\delta_\omega(uw), \delta_\omega(wv)), \qquad w = \omega(uv),
+\]
+for $uv \in E \setminus G$.
+Let $\Delta_\omega = \max_{e \in E} \delta_\omega(e)$.
+The \emph{minimax rule} is
+\[
+\omega^*(uv) = \operatorname*{arg\,min}_{w \in X \setminus \{u, v\}} \max(U(uw), U(wv)).
+\]
+\end{definition}
+
+The depth is well defined since both children $e'$ of $e$ satisfy $U(e') < U(e)$.
+The minimum in the definition of $\omega^*$ is attained at a unique $w$ since $U$ is injective, and this $w$ belongs to $L(uv)$ whenever $L(uv) \neq \emptyset$.
+
+\begin{definition}
+Let $\F^C$ be the space of functions $C \to \F$ and $\one_e \in \F^C$ be the indicator of $e \in C$.
+Let $P^{(0)}(e) = \one_e$ for $e \in C$ and $P^{(0)}(e) = 0$ for $e \in E \setminus C$.
+For $i \geq 0$ let $P^{(i+1)}(e) = P^{(i)}(e)$ for $e \in G$ and
+\[
+P^{(i+1)}(uv) = P^{(i)}(uw) + P^{(i)}(wv), \qquad w = \omega(uv),
+\]
+for $uv \in E \setminus G$.
+Let $N_\omega = \min \{ i \geq 0 : P^{(i+1)} = P^{(i)} \}$.
+\end{definition}
+
+The limit of $P^{(i)}(e)$ is the label of $e$ used by the algorithm, and $N_\omega$ is the number of iterations that it performs.
+Lunes, the relative neighbourhood graph and matchings of an edge with a vertex of its lune are due to \citet{koyama2023} and \citet{koyama2024}, and the role of apparent pairs is due to \citet{bauer2021}.
+The labels are an annotation of the edges in the sense of \citet{busaryev2012}, whose persistent version is due to \citet{dey2014}.
+
+\begin{lemma}\label{lem:depth}
+Let $e \in E$ and $i \geq \delta_\omega(e)$.
+Then $P^{(i)}(e) = P^{(\delta_\omega(e))}(e)$.
+Hence $N_\omega \leq \Delta_\omega$.
+\end{lemma}
+
+\begin{proof}
+We use induction on $d = \delta_\omega(e)$.
+If $d = 0$, then $e \in G$ and $P^{(i)}(e) = P^{(0)}(e)$ for all $i$.
+Let $d \geq 1$ and $e', e''$ be the children of $e$.
+Since $\delta_\omega(e'), \delta_\omega(e'') \leq d - 1 \leq i - 1$, the induction hypothesis gives
+\[
+P^{(i)}(e) = P^{(i-1)}(e') + P^{(i-1)}(e'') = P^{(d-1)}(e') + P^{(d-1)}(e'') = P^{(d)}(e).
+\]
+Thus $P^{(i)} = P^{(\Delta_\omega)}$ for all $i \geq \Delta_\omega$.
+\end{proof}
+
+\section{Lower bounds}
+
+\begin{lemma}\label{lem:simplex}
+Let $(d_{ij})$ be a symmetric real $n \times n$ matrix with $d_{ii} = 0$ and $|d_{ij}^2 - 1| \leq 1/(n-1)$ for $i \neq j$.
+Then there exist $x_1, \dots, x_n \in \R^{n-1}$ such that $|x_i - x_j| = d_{ij}$ for all $i, j$.
+\end{lemma}
+
+\begin{proof}
+Let $\one$ be the all-ones vector, $J = I - \one \one^\top / n$, $S = (d_{ij}^2)$, and $B = -J S J / 2$.
+By the criterion of \citet{schoenberg1935} the required points exist in $\R^{n-1}$ if and only if $B$ is positive semidefinite of rank at most $n - 1$.
+Since $B \one = 0$, the rank condition holds.
+Let $F = S - \one \one^\top + I$.
+Then $F$ is symmetric with zero diagonal and $|F_{ij}| \leq 1/(n-1)$, hence its operator norm is at most its largest absolute row sum, which is at most $1$.
+Since $J \one = 0$, we have $B = J/2 - J F J/2$.
+Thus $x^\top B x = (|x|^2 - x^\top F x)/2 \geq 0$ for every $x$ orthogonal to $\one$.
+Together with $B \one = 0$ this shows that $B$ is positive semidefinite.
+\end{proof}
+
+\begin{theorem}\label{thm:simplex}
+Let $m \geq 2$ and $n = m + 3$.
+There exists $X \subset \R^{n-1}$ with $n$ points and distinct pairwise distances such that $N_\omega \geq m - 1 = n - 4$ for every witness rule $\omega$.
+\end{theorem}
+
+\begin{proof}
+Let $\gamma = 1/(8n)$ and $\eta = \gamma / n^2$, so that $m \eta < \gamma$.
+Let $X = \{a, c_1, c_2, b_1, \dots, b_m\}$ and define the distances as follows.
+\begin{enumerate}
+\item $d(a, c_1) = 1 - 2\gamma$, $d(c_1, c_2) = 1 - 2\gamma + \eta$, and $d(c_2, b_1) = 1 - 2\gamma + 2\eta$.
+\item $d(b_{k-1}, b_k) = 1 - \gamma + k\eta$ for $2 \leq k \leq m$.
+\item $d(a, b_k) = 1 + k\eta$ for $1 \leq k \leq m$.
+\item The remaining pairs receive pairwise distinct values in $[1 + \gamma, 1 + 2\gamma]$.
+\end{enumerate}
+The values of group 1 are smaller than $1 - \gamma$, those of group 2 lie in $(1 - \gamma, 1)$, and those of group 3 lie in $(1, 1 + \gamma)$.
+Hence all distances are distinct.
+Every distance $d$ satisfies $|d - 1| \leq 2\gamma$, hence $|d^2 - 1| \leq 5\gamma < 1/(n-1)$, and Lemma~\ref{lem:simplex} realises $X$ in $\R^{n-1}$.
+We call the pairs of group 4 long.
+
+\emph{Claim 1.}
+The edge $e^* = a b_1$ is critical.
+A vertex $w \in L(e^*)$ satisfies $d(a, w) < 1 + \eta$, which holds only for $w = c_1$.
+Since $c_1 b_1$ is long, $L(e^*) = \emptyset$.
+The other edges of the cycle $a, c_1, c_2, b_1$ belong to group 1, hence $e^*$ is the longest edge of a cycle and $e^* \notin T$.
+
+\emph{Claim 2.}
+Let $2 \leq k \leq m$.
+Then $L(a b_k) = \{b_{k-1}\}$.
+The inequality $d(a, w) < 1 + k\eta$ holds exactly for $w \in \{c_1, b_1, \dots, b_{k-1}\}$.
+The pairs $c_1 b_k$ and $b_j b_k$ with $j \leq k - 2$ are long, and $d(b_{k-1}, b_k) < 1 < d(a, b_k)$.
+
+\emph{Claim 3.}
+Let $2 \leq k \leq m$.
+Then $b_{k-1} b_k \in G$.
+A vertex $w \in L(b_{k-1} b_k)$ satisfies $d(w, b_k) < 1 - \gamma + k\eta$ and $w \neq b_{k-1}$.
+All pairs that contain $b_k$ and differ from $b_{k-1} b_k$ are long, or equal to $a b_k$, or equal to $b_k b_{k+1}$, and their values exceed $1 - \gamma + k\eta$.
+
+Let $\omega$ be a witness rule and $p_k^{(i)} \in \F$ be the value of $P^{(i)}(a b_k)$ at $e^*$.
+By Claim 1, $p_1^{(i)} = 1$ for all $i$.
+By Claim 2, $\omega(a b_k) = b_{k-1}$ and $a b_k \notin C$ for $k \geq 2$, hence $p_k^{(0)} = 0$.
+By Claim 3, $P^{(i)}(b_{k-1} b_k) = P^{(0)}(b_{k-1} b_k)$ vanishes at $e^*$.
+Thus $p_k^{(i+1)} = p_{k-1}^{(i)}$ for $k \geq 2$, and by induction $p_k^{(i)} = 1$ if and only if $i \geq k - 1$.
+Hence $P^{(m-2)} \neq P^{(m-1)}$ and $N_\omega \geq m - 1$.
+\end{proof}
+
+\begin{remark}
+All distances in Theorem~\ref{thm:simplex} lie in $[1 - 1/(4n), 1 + 1/(4n)]$.
+Concentration of the distances alone therefore does not bound the depth.
+\end{remark}
+
+\begin{theorem}\label{thm:plane}
+Let $k \geq 1$, $n = 2k + 4$, $L \geq 10$ with $L^2 \geq 100 k$, $\sigma = 9/(10 L)$, $\beta = 1/(4L)$, $\lambda = L - k(\sigma - \beta)$, and
+\[
+a_i = (i \sigma, i), \quad b_i = (L + i \beta, i) \quad (0 \leq i \leq k), \qquad p = a_k + \frac{\lambda}{30} (1, 25), \quad q = a_k + \frac{\lambda}{30} (28, 25).
+\]
+Let $X_0 = \{a_0, \dots, a_k, b_0, \dots, b_k, p, q\} \subset \R^2$.
+There exists $\varepsilon > 0$ with the following property.
+If $X$ is obtained from $X_0$ by moving every point by less than $\varepsilon$ and the pairwise distances of $X$ are distinct, then $N_\omega \geq 2k = n - 4$ for every witness rule $\omega$.
+\end{theorem}
+
+Sets $X$ as in the theorem exist for every $\varepsilon > 0$, since the configurations with two equal distances form a finite union of proper algebraic subsets of $\R^{2n}$.
+
+\begin{proof}
+We first consider $X_0$.
+Let $\ell_i = |a_i - b_i| = L - i(\sigma - \beta)$, so that $\lambda = \ell_k$.
+Since $k(\sigma - \beta) \leq 13 k / (20 L) \leq L / 100$, we have $99 L / 100 \leq \ell_i \leq L$, hence
+\begin{equation}\label{eq:facts}
+2 \ell_i \sigma > \sigma^2 + 1, \qquad \ell_i \sigma \leq 9/10, \qquad 2 \ell_i \beta \leq 1/2.
+\end{equation}
+Let $g_i = a_{i+1} b_i$ for $0 \leq i < k$, so that $|g_i|^2 = (\ell_i - \sigma)^2 + 1 = (\ell_{i+1} - \beta)^2 + 1$.
+For integers $r$ we have the identities
+\begin{align}
+|a_{i+r} - b_i|^2 - \ell_i^2 &= r \left( r (\sigma^2 + 1) - 2 \ell_i \sigma \right), \label{eq:id1} \\
+|b_{i+r} - a_i|^2 - \ell_i^2 &= r \left( r (\beta^2 + 1) + 2 \ell_i \beta \right), \label{eq:id2} \\
+|a_{i+r} - b_i|^2 - |g_i|^2 &= (r - 1) \left( (r + 1)(\sigma^2 + 1) - 2 \ell_i \sigma \right), \label{eq:id3} \\
+|b_{i+1+r} - a_{i+1}|^2 - |g_i|^2 &= (r + 1) \left( (r - 1)(\beta^2 + 1) + 2 \ell_{i+1} \beta \right). \label{eq:id4}
+\end{align}
+The points $p$ and $q$ satisfy
+\begin{equation}\label{eq:arch}
+|p - b_i| > L, \qquad |q - a_i| > L \qquad (0 \leq i \leq k).
+\end{equation}
+Indeed, the vertical distance from $p$ or $q$ to any $a_i$ or $b_i$ is at least $25 \lambda / 30 > 0.82 L$, the horizontal distance from $p$ to $b_i$ is at least $L - k \sigma - \lambda/30 > 0.95 L$, and the horizontal distance from $q$ to $a_i$ is at least $28 \lambda / 30 > 0.92 L$.
+
+\emph{Claim 1.}
+We have $L(a_i b_i) = \{a_{i+1}\}$ for $0 \leq i < k$ and $L(a_k b_k) = \emptyset$.
+By Eq.~\eqref{eq:id1} and Eq.~\eqref{eq:facts}, $|a_{i+r} - b_i| < \ell_i$ holds for $r = 1$ and fails for $r \geq 2$ and for $r \leq -1$.
+Moreover $|a_{i+1} - a_i|^2 = \sigma^2 + 1 < \ell_i^2$.
+By Eq.~\eqref{eq:id2} and Eq.~\eqref{eq:facts}, $|b_{i+r} - a_i| > \ell_i$ for all $r \neq 0$.
+By Eq.~\eqref{eq:arch}, $p, q \notin L(a_i b_i)$.
+
+\emph{Claim 2.}
+We have $L(g_i) = \{b_{i+1}\}$ for $0 \leq i < k$.
+By Eq.~\eqref{eq:id4} and Eq.~\eqref{eq:facts}, $|b_{i+1+r} - a_{i+1}| < |g_i|$ holds for $r = 0$ and fails for $r \geq 1$ and for $r \leq -2$.
+Moreover $|b_{i+1} - b_i|^2 = \beta^2 + 1 < |g_i|^2$.
+By Eq.~\eqref{eq:id3} and Eq.~\eqref{eq:facts}, $|a_{i+r} - b_i| > |g_i|$ for all $r \neq 1$.
+Since $|g_i| < \ell_i \leq L$, Eq.~\eqref{eq:arch} gives $p, q \notin L(g_i)$.
+
+\emph{Claim 3.}
+The edges $a_i a_{i+1}$ and $b_i b_{i+1}$ belong to $G$.
+Their lengths are smaller than $2$, and every other point of $X_0$ has distance at least $2$ from one of their endpoints.
+
+\emph{Claim 4.}
+The edge $e^* = a_k b_k$ is critical.
+By Claim 1, $L(e^*) = \emptyset$.
+The squared lengths of $a_k p$, $pq$ and $q b_k$ are $626 \lambda^2 / 900$, $729 \lambda^2 / 900$ and $629 \lambda^2 / 900$, hence $e^*$ is the longest edge of the cycle $a_k, p, q, b_k$ and $e^* \notin T$.
+
+All inequalities used in Claims 1--4 are strict inequalities between distances of $X_0$.
+Hence there exists $\varepsilon > 0$ such that the claims hold for every $X$ as in the theorem.
+Let $\omega$ be a witness rule for such $X$, and $x_i^{(j)}, y_i^{(j)} \in \F$ be the values of $P^{(j)}(a_i b_i)$ and $P^{(j)}(g_i)$ at $e^*$.
+By Claim 4, $x_k^{(j)} = 1$ for all $j$.
+By Claims 1 and 2, the children of $a_i b_i$ are $a_i a_{i+1}$ and $g_i$, the children of $g_i$ are $b_i b_{i+1}$ and $a_{i+1} b_{i+1}$, and $x_i^{(0)} = y_i^{(0)} = 0$ for $i < k$.
+By Claim 3, the labels of $a_i a_{i+1}$ and $b_i b_{i+1}$ vanish at $e^*$.
+Thus $x_i^{(j+1)} = y_i^{(j)}$ and $y_i^{(j+1)} = x_{i+1}^{(j)}$ for $i < k$, and by induction $x_i^{(j)} = 1$ if and only if $j \geq 2(k - i)$.
+Hence $P^{(2k-1)} \neq P^{(2k)}$ and $N_\omega \geq 2k$.
+\end{proof}
+
+\begin{remark}
+The largest distance of $X_0$ is at most $2L + k + 1$ and the smallest is at least $1$.
+With $L = \lceil 10 k^{1/2} \rceil$ the ratio of the largest to the smallest distance is $O(n)$.
+Thus neither the dimension nor this ratio bounds the depth, for any witness rule.
+The set $X_0$ consists of two parallel strands, and the recursion advances by one rung in two iterations.
+\end{remark}
+
+\begin{remark}
+The minimax rule is not optimal.
+For collinear points the lune of $uv$ is the set of points strictly between $u$ and $v$.
+The rule that selects the median of these points has $\Delta_\omega \leq \lceil \log_2 n \rceil$, since the number of points strictly between the endpoints is at least halved at every step.
+For the points $3^1, \dots, 3^n$ the minimax rule has $\Delta_{\omega^*} = n - 2$.
+\end{remark}
+
+\section{Random order}
+
+In this section $(U_e)_{e \in E}$ are independent and uniformly distributed on $[0, 1]$.
+Almost surely $U$ is injective and induces a uniformly random order on $E$.
+This model was studied by \citet{giunti2022} for the fill-in of the matrix reduction.
+
+\begin{theorem}\label{thm:random}
+Let $c > 2$, $\alpha = c \log n$, $\tau = (\alpha / n)^{1/2}$ and $k = \lceil 144 e^2 \alpha \rceil$.
+Assume that $\tau \leq 1$ and $k \leq n$.
+Then
+\[
+\Prob(\Delta_{\omega^*} > k) \leq \frac{1}{2}\, n^{2 - c(1 - 2/n)} + \frac{1}{2}\, n^2 (k + 1)\, 2^{-k}.
+\]
+By Lemma~\ref{lem:depth} the same bound holds for $N_{\omega^*}$.
+\end{theorem}
+
+\begin{lemma}\label{lem:first}
+Let $A$ be the event that for every $uv \in E$ there exists $w \in X \setminus \{u, v\}$ such that
+\[
+\max(U(uw), U(wv)) \leq \tau.
+\]
+Then $\Prob(A^c) \leq n^{2 - c(1 - 2/n)} / 2$.
+\end{lemma}
+
+\begin{proof}
+Let $uv \in E$.
+For distinct $w \in X \setminus \{u, v\}$ the events $\{U(uw) \leq \tau,\ U(wv) \leq \tau\}$ involve disjoint sets of edges, hence they are independent, and each has probability $\tau^2$.
+Thus no such $w$ exists with probability $(1 - \tau^2)^{n-2} \leq \exp(-\tau^2 (n - 2)) = n^{-c(1 - 2/n)}$.
+The claim follows from the union bound over at most $n^2/2$ pairs.
+\end{proof}
+
+\begin{definition}
+A \emph{descending chain} of length $k$ from $e_0 \in E$ is a sequence
+\[
+(e_0, w_0, e_1, w_1, \dots, w_{k-1}, e_k), \qquad e_j = z_j z_j' \in E, \qquad w_j \in X \setminus e_j,
+\]
+such that $e_{j+1} = z_j w_j$ for $0 \leq j < k$ and
+\[
+U(e_{j+1}) < U(e_j), \qquad U(f_{j+1}) < U(e_j), \qquad f_{j+1} = z_j' w_j.
+\]
+Let $Z_k(e_0)$ be the number of descending chains of length $k$ from $e_0$.
+\end{definition}
+
+If $\delta_\omega(e_0) \geq k$ for some witness rule $\omega$, then $Z_k(e_0) \geq 1$.
+Indeed, let $w_j = \omega(e_j)$ and $e_{j+1}$ be a child of $e_j$ of the largest depth.
+
+\begin{lemma}\label{lem:chains}
+Let $e_0 \in E$ and $t \in (0, \tau]$.
+Under the assumptions of Theorem~\ref{thm:random},
+\[
+\Exp\left[ Z_k(e_0) \mid U(e_0) = t \right] \leq (k + 1)\, 2^{-k}.
+\]
+\end{lemma}
+
+\begin{proof}
+A chain is determined by the choice, for every step $j$, of the vertex $w_j$ and of the endpoint $z_j$ of $e_j$.
+We call step $j$ \emph{new} if $w_j \notin e_0 \cup \{w_0, \dots, w_{j-1}\}$ and \emph{old} otherwise.
+A new step admits at most $2n$ choices and an old step admits at most $2(k + 1)$ choices.
+Hence the number of sequences of choices with exactly $s$ new steps is at most $\binom{k}{s} (2n)^s (2(k+1))^{k-s}$.
+
+Fix a sequence of choices with $s$ new steps and condition on $U(e_0) = t$.
+If the edges $e_0, \dots, e_k$ are not pairwise distinct, the chain is descending with probability $0$.
+Otherwise, let $F$ be the set of the edges $f_{j+1}$ over the new steps $j$ that do not belong to $\{e_1, \dots, e_k\}$.
+The edge $f_{j+1}$ of a new step contains $w_j$, hence it differs from $e_0$, from $f_{i+1}$ for every other new step $i$, and from $e_{i+1}$ for every $i \leq j$ and every new step $i > j$.
+Thus $f_{j+1} \in \{e_1, \dots, e_k\}$ only if $f_{j+1} = e_{i+1}$ for an old step $i$, and $|F| \geq \max(0, s - (k - s))$.
+The chain is descending only if $t > U(e_1) > \dots > U(e_k)$ and $U(f) < t$ for all $f \in F$.
+These events concern distinct edges that differ from $e_0$, hence the probability is at most $t^{k + |F|} / k!$.
+Since $t \leq \tau \leq 1$, we obtain
+\[
+\Exp\left[ Z_k(e_0) \mid U(e_0) = t \right] \leq \sum_{s=0}^{k} R_s, \qquad R_s = \binom{k}{s} (2n)^s (2(k+1))^{k-s}\, \frac{\tau^{k + \max(0, 2s - k)}}{k!}.
+\]
+We use $\binom{k}{s} \leq 2^k$, $k! \geq (k/e)^k$, $2(k+1) \leq 3k$, $n \tau^2 = \alpha$ and $\alpha / k \leq 1/(144 e^2)$.
+
+Let $2s \geq k$.
+Then
+\[
+R_s \leq (2e)^k \left( \frac{2\alpha}{k} \right)^{s} 3^{k-s} \leq (2e)^k \left( \frac{6\alpha}{k} \right)^{k/2} \leq \left( \frac{2e \sqrt{6}}{12 e} \right)^{k} \leq 2^{-k},
+\]
+where the second inequality holds since $2\alpha/k \leq 1$ and $s \geq k/2 \geq k - s$.
+
+Let $2s < k$.
+Then, using $k \leq n$,
+\[
+R_s \leq (6e)^k \left( \frac{n}{k} \right)^{s} \left( \frac{\alpha}{n} \right)^{k/2} = (6e)^k \left( \frac{\alpha}{k} \right)^{s} \left( \frac{\alpha}{n} \right)^{k/2 - s} \leq (6e)^k \left( \frac{\alpha}{k} \right)^{k/2} \leq 2^{-k}.
+\]
+Summation over $s$ gives the claim.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:random}]
+Let $B$ be the event that $Z_k(e_0) = 0$ for every $e_0 \in E$ with $U(e_0) \leq \tau$.
+By Lemma~\ref{lem:chains} and the Markov inequality, $\Prob(B^c) \leq n^2 (k+1)\, 2^{-k} / 2$.
+Assume that $A$ and $B$ hold and let $e = uv \in E \setminus G$.
+The children $e', e''$ of $e$ under $\omega^*$ satisfy
+\[
+\max(U(e'), U(e'')) = \min_{w \in X \setminus \{u, v\}} \max(U(uw), U(wv)) \leq \tau.
+\]
+Since $B$ holds, $\delta_{\omega^*}(e'), \delta_{\omega^*}(e'') \leq k - 1$, hence $\delta_{\omega^*}(e) \leq k$.
+Thus $\Delta_{\omega^*} \leq k$ on $A \cap B$, and the bound follows from Lemma~\ref{lem:first}.
+\end{proof}
+
+\begin{remark}
+Lemma~\ref{lem:chains} does not use the minimax rule.
+The rule is needed only for the first step, which by Lemma~\ref{lem:first} moves every edge below the level $\tau$.
+\end{remark}
+
+\begin{remark}
+The constant $144 e^2$ is not optimised, and the assumption $k \leq n$ holds only for $n$ above about $2 \cdot 10^4$.
+For chains without old steps the expected number is at most $(2\alpha)^k / (2k - 1)!!$, which decays once $k > e \alpha$.
+In the experiments of Section~\ref{sec:numerics} the depth is close to $1.5 \log n$.
+\end{remark}
+
+\begin{remark}
+Let $x_1, \dots, x_n$ be independent and uniformly distributed on the unit sphere of $\R^D$.
+For fixed $n$ the vector $(D^{1/2} \langle x_i, x_j \rangle)_{i < j}$ converges in distribution to a standard Gaussian vector as $D \to \infty$, hence the order of the pairwise distances converges to the uniformly random order.
+We do not prove this convergence here.
+The level $\tau$ has the order $(\log n / n)^{1/2}$ of the threshold above which the first rational cohomology of the random flag complex vanishes \citep{kahle2014}.
+Theorem~\ref{thm:random} does not cover Gaussian points without normalisation, where the norms of the points correlate the distances.
+\end{remark}
+
+\section{Dense samples}
+
+\begin{theorem}\label{thm:dense}
+Let $X \subset \R^d$ be a finite set with distinct pairwise distances and $\rho > 0$.
+Assume that for all distinct $u, v \in X$ there exists $w \in X \setminus \{u, v\}$ with $|w - (u + v)/2| \leq \rho$.
+Let $\Delta_{\mathrm{loc}}$ be the maximum of $\delta_{\omega^*}(e)$ over the edges $e$ with $|e| \leq 3\rho$.
+Then
+\[
+\delta_{\omega^*}(e) \leq \max\left(0, \lceil \log_2 (|e| / \rho) \rceil \right) + \Delta_{\mathrm{loc}}
+\]
+for every $e \in E$.
+\end{theorem}
+
+\begin{proof}
+Let $e = uv \in E \setminus G$ and $w$ be as in the assumption.
+Then $\max(|u - w|, |w - v|) \leq |e|/2 + \rho$, hence both children $e'$ of $e$ under $\omega^*$ satisfy $|e'| \leq |e|/2 + \rho$.
+By induction, every edge $e_j$ at depth $j$ of the derivation tree of $e_0$ satisfies $|e_j| \leq 2^{-j} |e_0| + 2\rho$.
+Let $J = \max(0, \lceil \log_2(|e_0|/\rho) \rceil)$.
+Every edge at depth $J$ of the tree has length at most $3\rho$, hence its depth is at most $\Delta_{\mathrm{loc}}$.
+Thus $\delta_{\omega^*}(e_0) \leq J + \Delta_{\mathrm{loc}}$.
+\end{proof}
+
+\begin{theorem}\label{thm:uniform}
+Let $X$ consist of $n$ independent points uniformly distributed in $[0, 1]^d$, $c > 2$, $\kappa_d$ be the volume of the unit ball of $\R^d$, and
+\[
+\rho = 2 \left( \frac{c \log n}{\kappa_d\, n} \right)^{1/d}.
+\]
+Assume that $\rho \leq 1/2$.
+Then with probability at least $1 - n^{2 - c(1 - 2/n)}/2$ the assumption of Theorem~\ref{thm:dense} holds, and
+\[
+\Delta_{\omega^*} \leq \left\lceil \log_2 (d^{1/2} / \rho) \right\rceil + \Delta_{\mathrm{loc}} \leq \frac{1}{d} \log_2 n + \log_2 (d^{1/2}) + 1 + \Delta_{\mathrm{loc}}
+\]
+whenever $c \log n \geq \kappa_d$.
+\end{theorem}
+
+\begin{proof}
+Almost surely the pairwise distances are distinct.
+Let $u, v \in X$ be distinct and $y = (u + v)/2 \in [0, 1]^d$.
+Since $\rho \leq 1/2$, the set of $z$ with $|z - y| \leq \rho$ whose coordinates satisfy $z_i \geq y_i$ if $y_i \leq 1/2$ and $z_i \leq y_i$ otherwise is contained in $[0, 1]^d$, and its volume is $\kappa_d \rho^d / 2^d = c \log n / n$.
+The remaining $n - 2$ points are independent of $u$ and $v$.
+Hence none of them lies within $\rho$ of $y$ with probability at most $(1 - c \log n / n)^{n-2} \leq n^{-c(1 - 2/n)}$.
+The union bound over at most $n^2/2$ pairs gives the first claim.
+The second claim follows from Theorem~\ref{thm:dense}, since $|e| \leq d^{1/2}$ and $\rho \geq 2 n^{-1/d}$ when $c \log n \geq \kappa_d$.
+\end{proof}
+
+\begin{remark}
+Theorems~\ref{thm:dense} and \ref{thm:uniform} reduce the depth to its local part $\Delta_{\mathrm{loc}}$, which concerns edges at the sampling scale.
+Theorem~\ref{thm:plane} shows that $\Delta_{\mathrm{loc}}$ is not bounded for arbitrary sets.
+We do not have a bound on $\Delta_{\mathrm{loc}}$ for uniform points.
+A ball of radius $3\rho$ contains $O(\log n)$ points with high probability, but a descending chain is not confined to such a ball.
+\end{remark}
+
+\section{Numerical checks}\label{sec:numerics}
+
+The script \texttt{benchmarks/depth\_checks.py} evaluates the recursion on rank matrices, with exact rational arithmetic for Theorem~\ref{thm:plane}.
+Table~\ref{tab:lower} confirms the lower bounds and Table~\ref{tab:random} reports the random order.
+
+\begin{table}[h]
+\centering
+\caption{Iterations $N_{\omega^*}$ and depth $\Delta_{\omega^*}$ for the constructions of Section 2.}
+\label{tab:lower}
+\begin{tabular}{lrrrr}
+\toprule
+Construction & $n$ & $|C|$ & $N_{\omega^*}$ & $\Delta_{\omega^*}$ \\
+\midrule
+Theorem~\ref{thm:simplex} & 23 & 1 & 20 & 20 \\
+Theorem~\ref{thm:simplex} & 123 & 1 & 120 & 120 \\
+Theorem~\ref{thm:plane}, $k = 20$ & 44 & 1 & 40 & 40 \\
+Theorem~\ref{thm:plane}, $k = 100$ & 204 & 1 & 200 & 200 \\
+Collinear $3^1, \dots, 3^n$ & 128 & 0 & 0 & 126 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Uniformly random order, minimax rule, maximum over 5 samples.}
+\label{tab:random}
+\begin{tabular}{rrrrr}
+\toprule
+$n$ & $\Delta_{\omega^*}$ & $\log n$ & Largest child level & $(\log n / n)^{1/2}$ \\
+\midrule
+32 & 5 & 3.47 & 0.417 & 0.329 \\
+64 & 7 & 4.16 & 0.379 & 0.255 \\
+128 & 8 & 4.85 & 0.276 & 0.195 \\
+256 & 9 & 5.55 & 0.211 & 0.147 \\
+400 & 8 & 5.99 & 0.178 & 0.122 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For $128$ points uniform on a sphere the depth was $9$, $8$, $7$, $7$ and $7$ in dimensions $2$, $8$, $64$, $1024$ and $16384$.
+For $64$, $128$, $256$ and $400$ points uniform in the unit square the depth was $10$, $12$, $12$ and $12$, and in the unit cube it was $8$, $9$, $9$ and $11$.
+In Theorem~\ref{thm:plane} with $k = 100$ and $L = 100$ the ratio of the largest to the smallest distance is $206$.
+
+\section{Open questions}
+
+\begin{enumerate}
+\item A bound on $\Delta_{\mathrm{loc}}$ for uniform points in a fixed dimension, which together with Theorem~\ref{thm:uniform} would give a logarithmic depth.
+\item A deterministic bound for samples that are both dense and separated at the scale $\rho$.
+\item The sharp constant in Theorem~\ref{thm:random}, and its extension to Gaussian points.
+\end{enumerate}
+
+We did not find Theorems~\ref{thm:simplex}--\ref{thm:uniform}, nor any analysis of the depth of this recursion, in the literature that we checked.
+The search was not exhaustive.
+
+\begin{thebibliography}{99}
+
+\bibitem[Bauer(2021)]{bauer2021}
+U.~Bauer.
+\newblock Ripser: efficient computation of {V}ietoris--{R}ips persistence barcodes.
+\newblock \emph{Journal of Applied and Computational Topology}, 5:391--423, 2021.
+
+\bibitem[Busaryev et~al.(2012)Busaryev, Cabello, Chen, Dey, and Wang]{busaryev2012}
+O.~Busaryev, S.~Cabello, C.~Chen, T.~K. Dey, and Y.~Wang.
+\newblock Annotating simplices with a homology basis and its applications.
+\newblock In \emph{Scandinavian Symposium and Workshops on Algorithm Theory}, 2012. arXiv:1107.3793.
+
+\bibitem[Dey et~al.(2014)Dey, Fan, and Wang]{dey2014}
+T.~K. Dey, F.~Fan, and Y.~Wang.
+\newblock Computing topological persistence for simplicial maps.
+\newblock In \emph{Symposium on Computational Geometry}, 2014. arXiv:1208.5018.
+
+\bibitem[Giunti et~al.(2022)Giunti, Houry, and Kerber]{giunti2022}
+B.~Giunti, G.~Houry, and M.~Kerber.
+\newblock Average complexity of matrix reduction for clique filtrations.
+\newblock In \emph{International Symposium on Symbolic and Algebraic Computation}, 2022. arXiv:2111.02125.
+
+\bibitem[Kahle(2014)]{kahle2014}
+M.~Kahle.
+\newblock Sharp vanishing thresholds for cohomology of random flag complexes.
+\newblock \emph{Annals of Mathematics}, 179(3):1085--1107, 2014.
+
+\bibitem[Koyama et~al.(2023)Koyama, M{\'e}moli, Robins, and Turner]{koyama2023}
+M.~A. Koyama, F.~M{\'e}moli, V.~Robins, and K.~Turner.
+\newblock Computation of degree-1 persistent homology on larger point-clouds using the reduced {V}ietoris--{R}ips filtration.
+\newblock arXiv:2307.16333, 2023.
+
+\bibitem[Koyama et~al.(2024)Koyama, Robins, and Turner]{koyama2024}
+M.~A. Koyama, V.~Robins, and K.~Turner.
+\newblock The distilled {V}ietoris--{R}ips filtration for persistent homology and a new memory-efficient algorithm.
+\newblock arXiv:2412.07805, 2024.
+
+\bibitem[Schoenberg(1935)]{schoenberg1935}
+I.~J. Schoenberg.
+\newblock Remarks to {M}aurice {F}r{\'e}chet's article ``{S}ur la d{\'e}finition axiomatique d'une classe d'espace distanci{\'e}s vectoriellement applicable sur l'espace de {H}ilbert''.
+\newblock \emph{Annals of Mathematics}, 36(3):724--732, 1935.
+
+\end{thebibliography}
+
+\end{document}

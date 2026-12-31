@@ -1,0 +1,1338 @@
+{
+ "d10/n1000/r2.5/flash-ph": {
+  "H0": 941,
+  "H0 essential": 59,
+  "H1": 1041,
+  "H1 essential": 156,
+  "H2": 544,
+  "H2 essential": 171,
+  "at": [
+   1795546438,
+   1795546455
+  ],
+  "ms": 113.57765644788742,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n1000/r2.5/gph": {
+  "H0": 941,
+  "H0 essential": 59,
+  "H1": 1041,
+  "H1 essential": 156,
+  "H2": 544,
+  "H2 essential": 171,
+  "at": [
+   1795548049,
+   1795548055
+  ],
+  "ms": 49.196552485227585,
+  "others cpus": 0.39,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n1000/r2.5/jax-graph": {
+  "H0": 941,
+  "H0 essential": 58,
+  "H1": 1041,
+  "H1 essential": 156,
+  "at": [
+   1795546942,
+   1795546997
+  ],
+  "edges": 10798,
+  "ms": 165.28892889618874,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n1000/r2.5/ripser++": {
+  "H0": 941,
+  "H0 essential": 0,
+  "H1": 1041,
+  "H1 essential": 0,
+  "H2": 544,
+  "H2 essential": 0,
+  "at": [
+   1795548453,
+   1795548458
+  ],
+  "ms": 648.3628936111927,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n1000/r2.5/torch-dense": {
+  "H0": 941,
+  "H0 essential": 58,
+  "H1": 1041,
+  "H1 essential": 156,
+  "H2": 544,
+  "H2 essential": 171,
+  "at": [
+   1795547572,
+   1795547582
+  ],
+  "ms": 81.32211118936539,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n1000/r2.5/torch-graph": {
+  "H0": 941,
+  "H0 essential": 58,
+  "H1": 1041,
+  "H1 essential": 156,
+  "at": [
+   1795546723,
+   1795546734
+  ],
+  "edges": 10798,
+  "ms": 31.23825415968895,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n10000/r1.6/flash-ph": {
+  "H0": 7008,
+  "H0 essential": 2992,
+  "H1": 3018,
+  "H1 essential": 3958,
+  "H2": 149,
+  "H2 essential": 428,
+  "at": [
+   1795546487,
+   1795546504
+  ],
+  "ms": 128.92016023397446,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n10000/r1.6/gph": {
+  "H0": 7008,
+  "H0 essential": 2992,
+  "H1": 3018,
+  "H1 essential": 3958,
+  "H2": 149,
+  "H2 essential": 428,
+  "at": [
+   1795548063,
+   1795548070
+  ],
+  "ms": 250.8792206645012,
+  "others cpus": 0.16,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n10000/r1.6/jax-graph": {
+  "H0": 7008,
+  "H0 essential": 2991,
+  "H1": 3018,
+  "H1 essential": 3958,
+  "at": [
+   1795547089,
+   1795547125
+  ],
+  "edges": 27019,
+  "ms": 136.19038835167885,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.54,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n10000/r1.6/ripser++": {
+  "at": [
+   1795549051,
+   1795549352
+  ],
+  "others cpus": 0.34,
+  "status": "stopped after 300 s"
+ },
+ "d10/n10000/r1.6/torch-dense": {
+  "H0": 7008,
+  "H0 essential": 2991,
+  "H1": 3018,
+  "H1 essential": 3958,
+  "H2": 149,
+  "H2 essential": 428,
+  "at": [
+   1795547620,
+   1795547701
+  ],
+  "ms": 17440.37615507841,
+  "others cpus": 0.35,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n10000/r1.6/torch-graph": {
+  "H0": 7008,
+  "H0 essential": 2991,
+  "H1": 3018,
+  "H1 essential": 3958,
+  "at": [
+   1795546756,
+   1795546770
+  ],
+  "edges": 27019,
+  "ms": 47.691959887742996,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n100000/r1.1/flash-ph": {
+  "H0": 43871,
+  "H0 essential": 56129,
+  "H1": 2549,
+  "H1 essential": 17540,
+  "at": [
+   1795546554,
+   1795546570
+  ],
+  "ms": 51.56539008021355,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n100000/r1.1/gph": {
+  "H0": 43871,
+  "H0 essential": 56129,
+  "H1": 2549,
+  "H1 essential": 17540,
+  "at": [
+   1795548086,
+   1795548116
+  ],
+  "ms": 3813.2242411375046,
+  "others cpus": 0.29,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n100000/r1.1/jax-graph": {
+  "H0": 43871,
+  "H0 essential": 56128,
+  "H1": 2549,
+  "H1 essential": 17540,
+  "at": [
+   1795547243,
+   1795547277
+  ],
+  "edges": 81707,
+  "ms": 150.89251846075058,
+  "others cpus": 0.31,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n100000/r1.1/ripser++": {
+  "at": [
+   1795549658,
+   1795549960
+  ],
+  "others cpus": 0.29,
+  "status": "stopped after 300 s"
+ },
+ "d10/n100000/r1.1/torch-dense": {
+  "at": [
+   1795547981,
+   1795547989
+  ],
+  "others cpus": 0.28,
+  "status": "skipped: the dense route forms the n x n distance matrix (n <= 20000 here)"
+ },
+ "d10/n100000/r1.1/torch-graph": {
+  "H0": 43871,
+  "H0 essential": 56128,
+  "H1": 2549,
+  "H1 essential": 17540,
+  "at": [
+   1795546801,
+   1795546813
+  ],
+  "edges": 81707,
+  "ms": 81.01784810423851,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n2000/r2.2/flash-ph": {
+  "H0": 1809,
+  "H0 essential": 191,
+  "H1": 1898,
+  "H1 essential": 478,
+  "H2": 850,
+  "H2 essential": 367,
+  "at": [
+   1795546454,
+   1795546471
+  ],
+  "ms": 154.2978510260582,
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n2000/r2.2/gph": {
+  "H0": 1809,
+  "H0 essential": 191,
+  "H1": 1898,
+  "H1 essential": 478,
+  "H2": 850,
+  "H2 essential": 367,
+  "at": [
+   1795548054,
+   1795548059
+  ],
+  "ms": 90.93275293707848,
+  "others cpus": 0.17,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n2000/r2.2/jax-graph": {
+  "H0": 1809,
+  "H0 essential": 190,
+  "H1": 1898,
+  "H1 essential": 478,
+  "at": [
+   1795546996,
+   1795547044
+  ],
+  "edges": 16639,
+  "ms": 149.88716319203377,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n2000/r2.2/ripser++": {
+  "H0": 1809,
+  "H0 essential": 0,
+  "H1": 1898,
+  "H1 essential": 0,
+  "H2": 850,
+  "H2 essential": 0,
+  "at": [
+   1795548457,
+   1795548751
+  ],
+  "ms": 146205.5597268045,
+  "others cpus": 0.33,
+  "runs": 1,
+  "status": "ok"
+ },
+ "d10/n2000/r2.2/torch-dense": {
+  "H0": 1809,
+  "H0 essential": 190,
+  "H1": 1898,
+  "H1 essential": 478,
+  "H2": 850,
+  "H2 essential": 367,
+  "at": [
+   1795547581,
+   1795547597
+  ],
+  "ms": 265.70379361510277,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n2000/r2.2/torch-graph": {
+  "H0": 1809,
+  "H0 essential": 190,
+  "H1": 1898,
+  "H1 essential": 478,
+  "at": [
+   1795546733,
+   1795546747
+  ],
+  "edges": 16639,
+  "ms": 37.87771984934807,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n20000/r1.4/flash-ph": {
+  "H0": 11700,
+  "H0 essential": 8300,
+  "H1": 2309,
+  "H1 essential": 6209,
+  "H2": 49,
+  "H2 essential": 108,
+  "at": [
+   1795546503,
+   1795546520
+  ],
+  "ms": 111.79334670305252,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n20000/r1.4/gph": {
+  "H0": 11700,
+  "H0 essential": 8300,
+  "H1": 2309,
+  "H1 essential": 6209,
+  "H2": 49,
+  "H2 essential": 108,
+  "at": [
+   1795548069,
+   1795548078
+  ],
+  "ms": 1055.8316297829151,
+  "others cpus": 0.32,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n20000/r1.4/jax-graph": {
+  "H0": 11700,
+  "H0 essential": 8299,
+  "H1": 2309,
+  "H1 essential": 6209,
+  "at": [
+   1795547124,
+   1795547161
+  ],
+  "edges": 31250,
+  "ms": 133.16989317536354,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.43,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n20000/r1.4/ripser++": {
+  "at": [
+   1795549351,
+   1795549653
+  ],
+  "others cpus": 0.31,
+  "status": "stopped after 300 s"
+ },
+ "d10/n20000/r1.4/torch-dense": {
+  "H0": 11700,
+  "H0 essential": 8299,
+  "H1": 2309,
+  "H1 essential": 6209,
+  "H2": 49,
+  "H2 essential": 108,
+  "at": [
+   1795547700,
+   1795547961
+  ],
+  "ms": 125639.72122967243,
+  "others cpus": 0.26,
+  "runs": 1,
+  "status": "ok"
+ },
+ "d10/n20000/r1.4/torch-graph": {
+  "H0": 11700,
+  "H0 essential": 8299,
+  "H1": 2309,
+  "H1 essential": 6209,
+  "at": [
+   1795546769,
+   1795546783
+  ],
+  "edges": 31250,
+  "ms": 48.60086366534233,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500/r2.8/flash-ph": {
+  "H0": 482,
+  "H0 essential": 18,
+  "H1": 431,
+  "H1 essential": 62,
+  "H2": 248,
+  "H2 essential": 26,
+  "at": [
+   1795546420,
+   1795546439
+  ],
+  "ms": 71.13781571388245,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500/r2.8/gph": {
+  "H0": 482,
+  "H0 essential": 18,
+  "H1": 431,
+  "H1 essential": 62,
+  "H2": 248,
+  "H2 essential": 26,
+  "at": [
+   1795548045,
+   1795548050
+  ],
+  "ms": 32.46168792247772,
+  "others cpus": 0.24,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500/r2.8/jax-graph": {
+  "H0": 482,
+  "H0 essential": 17,
+  "H1": 431,
+  "H1 essential": 62,
+  "at": [
+   1795546890,
+   1795546943
+  ],
+  "edges": 6273,
+  "ms": 157.85977244377136,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500/r2.8/ripser++": {
+  "H0": 482,
+  "H0 essential": 0,
+  "H1": 431,
+  "H1 essential": 0,
+  "H2": 248,
+  "H2 essential": 0,
+  "at": [
+   1795548451,
+   1795548454
+  ],
+  "ms": 110.19366607069969,
+  "others cpus": 0.21,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500/r2.8/torch-dense": {
+  "H0": 482,
+  "H0 essential": 17,
+  "H1": 431,
+  "H1 essential": 62,
+  "H2": 248,
+  "H2 essential": 26,
+  "at": [
+   1795547562,
+   1795547573
+  ],
+  "ms": 45.25245726108551,
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500/r2.8/torch-graph": {
+  "H0": 482,
+  "H0 essential": 17,
+  "H1": 431,
+  "H1 essential": 62,
+  "at": [
+   1795546714,
+   1795546724
+  ],
+  "edges": 6273,
+  "ms": 29.019083827733994,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.22,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n5000/r1.8/flash-ph": {
+  "H0": 3892,
+  "H0 essential": 1108,
+  "H1": 2330,
+  "H1 essential": 2041,
+  "H2": 152,
+  "H2 essential": 392,
+  "at": [
+   1795546470,
+   1795546487
+  ],
+  "ms": 88.48241344094276,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n5000/r1.8/gph": {
+  "H0": 3892,
+  "H0 essential": 1108,
+  "H1": 2330,
+  "H1 essential": 2041,
+  "H2": 152,
+  "H2 essential": 392,
+  "at": [
+   1795548058,
+   1795548064
+  ],
+  "ms": 197.4918469786644,
+  "others cpus": 0.37,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n5000/r1.8/jax-graph": {
+  "H0": 3892,
+  "H0 essential": 1107,
+  "H1": 2330,
+  "H1 essential": 2041,
+  "at": [
+   1795547043,
+   1795547090
+  ],
+  "edges": 17758,
+  "ms": 132.0529393851757,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n5000/r1.8/ripser++": {
+  "at": [
+   1795548750,
+   1795549052
+  ],
+  "others cpus": 0.32,
+  "status": "stopped after 300 s"
+ },
+ "d10/n5000/r1.8/torch-dense": {
+  "H0": 3892,
+  "H0 essential": 1107,
+  "H1": 2330,
+  "H1 essential": 2041,
+  "H2": 152,
+  "H2 essential": 392,
+  "at": [
+   1795547596,
+   1795547621
+  ],
+  "ms": 2865.6689785420895,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n5000/r1.8/torch-graph": {
+  "H0": 3892,
+  "H0 essential": 1107,
+  "H1": 2330,
+  "H1 essential": 2041,
+  "at": [
+   1795546746,
+   1795546757
+  ],
+  "edges": 17758,
+  "ms": 42.21535101532936,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500000/r0.9/flash-ph": {
+  "H0": 182194,
+  "H0 essential": 317806,
+  "H1": 5684,
+  "H1 essential": 61610,
+  "at": [
+   1795546569,
+   1795546589
+  ],
+  "ms": 1034.5777571201324,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500000/r0.9/gph": {
+  "H0": 182194,
+  "H0 essential": 317806,
+  "H1": 5684,
+  "H1 essential": 61610,
+  "at": [
+   1795548116,
+   1795548239
+  ],
+  "ms": 29117.469519376755,
+  "others cpus": 0.28,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500000/r0.9/jax-graph": {
+  "H0": 182194,
+  "H0 essential": 317805,
+  "H1": 5684,
+  "H1 essential": 61610,
+  "at": [
+   1795547276,
+   1795547315
+  ],
+  "edges": 300396,
+  "ms": 840.9109599888325,
+  "others cpus": 0.3,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d10/n500000/r0.9/ripser++": {
+  "at": [
+   1795549959,
+   1795550269
+  ],
+  "others cpus": 0.29,
+  "status": "stopped after 300 s"
+ },
+ "d10/n500000/r0.9/torch-dense": {
+  "at": [
+   1795547989,
+   1795547997
+  ],
+  "others cpus": 0.37,
+  "status": "skipped: the dense route forms the n x n distance matrix (n <= 20000 here)"
+ },
+ "d10/n500000/r0.9/torch-graph": {
+  "H0": 182194,
+  "H0 essential": 317805,
+  "H1": 5684,
+  "H1 essential": 61610,
+  "at": [
+   1795546812,
+   1795546827
+  ],
+  "edges": 300396,
+  "ms": 796.0673309862614,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n1000000/r0.11/flash-ph": {
+  "H0": 754388,
+  "H0 essential": 245612,
+  "H1": 133746,
+  "H1 essential": 184045,
+  "at": [
+   1795546688,
+   1795546715
+  ],
+  "ms": 2784.713763743639,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n1000000/r0.11/gph": {
+  "H0": 754388,
+  "H0 essential": 245612,
+  "H1": 133746,
+  "H1 essential": 184045,
+  "at": [
+   1795548411,
+   1795548452
+  ],
+  "ms": 7644.849609583616,
+  "others cpus": 0.32,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n1000000/r0.11/jax-graph": {
+  "H0": 754388,
+  "H0 essential": 245611,
+  "H1": 133746,
+  "H1 essential": 184045,
+  "at": [
+   1795547528,
+   1795547563
+  ],
+  "edges": 2283245,
+  "ms": 427.422359585762,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n1000000/r0.11/ripser++": {
+  "at": [
+   1795551424,
+   1795551659
+  ],
+  "others cpus": 0.33,
+  "status": "crashed (exit code -9)"
+ },
+ "d4/n1000000/r0.11/torch-dense": {
+  "at": [
+   1795548036,
+   1795548046
+  ],
+  "others cpus": 0.3,
+  "status": "skipped: the dense route forms the n x n distance matrix (n <= 20000 here)"
+ },
+ "d4/n1000000/r0.11/torch-graph": {
+  "H0": 754388,
+  "H0 essential": 245611,
+  "H1": 133746,
+  "H1 essential": 184045,
+  "at": [
+   1795546879,
+   1795546891
+  ],
+  "edges": 2283245,
+  "ms": 261.8772052228451,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n200000/r0.23/flash-ph": {
+  "H0": 182660,
+  "H0 essential": 17340,
+  "H1": 107303,
+  "H1 essential": 27281,
+  "at": [
+   1795546639,
+   1795546664
+  ],
+  "ms": 2350.9066589176655,
+  "others cpus": 0.63,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n200000/r0.23/gph": {
+  "H0": 182660,
+  "H0 essential": 17340,
+  "H1": 107302,
+  "H1 essential": 27281,
+  "at": [
+   1795548352,
+   1795548374
+  ],
+  "ms": 3602.312885224819,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n200000/r0.23/jax-graph": {
+  "H0": 182660,
+  "H0 essential": 17339,
+  "H1": 107303,
+  "H1 essential": 27281,
+  "at": [
+   1795547422,
+   1795547478
+  ],
+  "edges": 1740203,
+  "ms": 5040.695119649172,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n200000/r0.23/ripser++": {
+  "at": [
+   1795550880,
+   1795551183
+  ],
+  "others cpus": 0.29,
+  "status": "stopped after 300 s"
+ },
+ "d4/n200000/r0.23/torch-dense": {
+  "at": [
+   1795548021,
+   1795548029
+  ],
+  "others cpus": 0.27,
+  "status": "skipped: the dense route forms the n x n distance matrix (n <= 20000 here)"
+ },
+ "d4/n200000/r0.23/torch-graph": {
+  "H0": 182660,
+  "H0 essential": 17339,
+  "H1": 107303,
+  "H1 essential": 27281,
+  "at": [
+   1795546858,
+   1795546869
+  ],
+  "edges": 1740203,
+  "ms": 291.1277115345001,
+  "others cpus": 0.3,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n50000/r0.35/flash-ph": {
+  "H0": 46685,
+  "H0 essential": 3315,
+  "H1": 30609,
+  "H1 essential": 5450,
+  "at": [
+   1795546621,
+   1795546640
+  ],
+  "ms": 633.795652538538,
+  "others cpus": 0.66,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n50000/r0.35/gph": {
+  "H0": 46685,
+  "H0 essential": 3315,
+  "H1": 30609,
+  "H1 essential": 5450,
+  "at": [
+   1795548342,
+   1795548353
+  ],
+  "ms": 1073.8947242498398,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n50000/r0.35/jax-graph": {
+  "H0": 46685,
+  "H0 essential": 3314,
+  "H1": 30609,
+  "H1 essential": 5450,
+  "at": [
+   1795547383,
+   1795547423
+  ],
+  "edges": 576412,
+  "ms": 395.48149704933167,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n50000/r0.35/ripser++": {
+  "at": [
+   1795550735,
+   1795550881
+  ],
+  "others cpus": 0.29,
+  "status": "crashed (exit code -11)"
+ },
+ "d4/n50000/r0.35/torch-dense": {
+  "at": [
+   1795548013,
+   1795548022
+  ],
+  "others cpus": 0.29,
+  "status": "skipped: the dense route forms the n x n distance matrix (n <= 20000 here)"
+ },
+ "d4/n50000/r0.35/torch-graph": {
+  "H0": 46685,
+  "H0 essential": 3314,
+  "H1": 30609,
+  "H1 essential": 5450,
+  "at": [
+   1795546847,
+   1795546859
+  ],
+  "edges": 576412,
+  "ms": 139.7351622581482,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n500000/r0.15/flash-ph": {
+  "H0": 418119,
+  "H0 essential": 81881,
+  "H1": 145569,
+  "H1 essential": 94348,
+  "at": [
+   1795546663,
+   1795546689
+  ],
+  "ms": 2226.8154695630074,
+  "others cpus": 0.47,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n500000/r0.15/gph": {
+  "H0": 418119,
+  "H0 essential": 81881,
+  "H1": 145569,
+  "H1 essential": 94348,
+  "at": [
+   1795548375,
+   1795548412
+  ],
+  "ms": 6947.891972959042,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n500000/r0.15/jax-graph": {
+  "H0": 418119,
+  "H0 essential": 81880,
+  "H1": 145569,
+  "H1 essential": 94348,
+  "at": [
+   1795547477,
+   1795547529
+  ],
+  "edges": 1975802,
+  "ms": 3870.792880654335,
+  "others cpus": 0.39,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d4/n500000/r0.15/ripser++": {
+  "at": [
+   1795551182,
+   1795551425
+  ],
+  "others cpus": 0.33,
+  "status": "crashed (exit code -9)"
+ },
+ "d4/n500000/r0.15/torch-dense": {
+  "at": [
+   1795548028,
+   1795548037
+  ],
+  "others cpus": 0.19,
+  "status": "skipped: the dense route forms the n x n distance matrix (n <= 20000 here)"
+ },
+ "d4/n500000/r0.15/torch-graph": {
+  "H0": 418119,
+  "H0 essential": 81880,
+  "H1": 145569,
+  "H1 essential": 94348,
+  "at": [
+   1795546868,
+   1795546880
+  ],
+  "edges": 1975802,
+  "ms": 310.52291020751,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n1000/r7.5/flash-ph": {
+  "H0": 682,
+  "H0 essential": 318,
+  "H1": 412,
+  "H1 essential": 475,
+  "H2": 27,
+  "H2 essential": 57,
+  "at": [
+   1795546538,
+   1795546555
+  ],
+  "ms": 22.866185754537582,
+  "others cpus": 0.23,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n1000/r7.5/gph": {
+  "H0": 682,
+  "H0 essential": 318,
+  "H1": 412,
+  "H1 essential": 475,
+  "H2": 27,
+  "H2 essential": 57,
+  "at": [
+   1795548082,
+   1795548087
+  ],
+  "ms": 13.279590755701065,
+  "others cpus": 0.15,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n1000/r7.5/jax-graph": {
+  "H0": 682,
+  "H0 essential": 317,
+  "H1": 412,
+  "H1 essential": 475,
+  "at": [
+   1795547202,
+   1795547244
+  ],
+  "edges": 2789,
+  "ms": 143.69258284568787,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n1000/r7.5/ripser++": {
+  "H0": 682,
+  "H0 essential": 0,
+  "H1": 412,
+  "H1 essential": 0,
+  "H2": 27,
+  "H2 essential": 0,
+  "at": [
+   1795549654,
+   1795549659
+  ],
+  "ms": 581.2666639685631,
+  "others cpus": 0.17,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n1000/r7.5/torch-dense": {
+  "H0": 682,
+  "H0 essential": 317,
+  "H1": 412,
+  "H1 essential": 475,
+  "H2": 27,
+  "H2 essential": 57,
+  "at": [
+   1795547971,
+   1795547982
+  ],
+  "ms": 69.5405900478363,
+  "others cpus": 0.38,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n1000/r7.5/torch-graph": {
+  "H0": 682,
+  "H0 essential": 317,
+  "H1": 412,
+  "H1 essential": 475,
+  "at": [
+   1795546792,
+   1795546802
+  ],
+  "edges": 2789,
+  "ms": 28.98777648806572,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n200000/r6.0/flash-ph": {
+  "H0": 64312,
+  "H0 essential": 135688,
+  "H1": 7727,
+  "H1 essential": 72010,
+  "at": [
+   1795546604,
+   1795546622
+  ],
+  "ms": 636.7664039134979,
+  "others cpus": 0.25,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n200000/r6.0/gph": {
+  "H0": 64312,
+  "H0 essential": 135688,
+  "H1": 7727,
+  "H1 essential": 72010,
+  "at": [
+   1795548248,
+   1795548342
+  ],
+  "ms": 24052.932735532522,
+  "others cpus": 0.28,
+  "runs": 2,
+  "status": "ok"
+ },
+ "d50/n200000/r6.0/jax-graph": {
+  "H0": 64312,
+  "H0 essential": 135687,
+  "H1": 7727,
+  "H1 essential": 72010,
+  "at": [
+   1795547347,
+   1795547384
+  ],
+  "edges": 169308,
+  "ms": 334.60355922579765,
+  "others cpus": 0.29,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n200000/r6.0/ripser++": {
+  "at": [
+   1795550434,
+   1795550736
+  ],
+  "others cpus": 0.32,
+  "status": "stopped after 300 s"
+ },
+ "d50/n200000/r6.0/torch-dense": {
+  "at": [
+   1795548005,
+   1795548014
+  ],
+  "others cpus": 0.31,
+  "status": "skipped: the dense route forms the n x n distance matrix (n <= 20000 here)"
+ },
+ "d50/n200000/r6.0/torch-graph": {
+  "H0": 64312,
+  "H0 essential": 135687,
+  "H1": 7727,
+  "H1 essential": 72010,
+  "at": [
+   1795546836,
+   1795546848
+  ],
+  "edges": 169308,
+  "ms": 266.64869114756584,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n500/r8.0/flash-ph": {
+  "H0": 439,
+  "H0 essential": 61,
+  "H1": 583,
+  "H1 essential": 192,
+  "H2": 290,
+  "H2 essential": 246,
+  "at": [
+   1795546522,
+   1795546539
+  ],
+  "ms": 48.78558591008186,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n500/r8.0/gph": {
+  "H0": 439,
+  "H0 essential": 61,
+  "H1": 583,
+  "H1 essential": 192,
+  "H2": 290,
+  "H2 essential": 246,
+  "at": [
+   1795548078,
+   1795548083
+  ],
+  "ms": 23.169279098510742,
+  "others cpus": 0.35,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n500/r8.0/jax-graph": {
+  "H0": 439,
+  "H0 essential": 60,
+  "H1": 583,
+  "H1 essential": 192,
+  "at": [
+   1795547160,
+   1795547203
+  ],
+  "edges": 3382,
+  "ms": 142.6534727215767,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.42,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n500/r8.0/ripser++": {
+  "H0": 439,
+  "H0 essential": 0,
+  "H1": 583,
+  "H1 essential": 0,
+  "H2": 290,
+  "H2 essential": 0,
+  "at": [
+   1795549652,
+   1795549655
+  ],
+  "ms": 128.68253886699677,
+  "others cpus": 0.2,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n500/r8.0/torch-dense": {
+  "H0": 439,
+  "H0 essential": 60,
+  "H1": 583,
+  "H1 essential": 192,
+  "H2": 290,
+  "H2 essential": 246,
+  "at": [
+   1795547961,
+   1795547972
+  ],
+  "ms": 51.25555768609047,
+  "others cpus": 0.26,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n500/r8.0/torch-graph": {
+  "H0": 439,
+  "H0 essential": 60,
+  "H1": 583,
+  "H1 essential": 192,
+  "at": [
+   1795546782,
+   1795546793
+  ],
+  "edges": 3382,
+  "ms": 30.077114701271057,
+  "note": "no H2: no kernel for H2 of sparse graphs",
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n50000/r6.2/flash-ph": {
+  "H0": 14769,
+  "H0 essential": 35231,
+  "H1": 987,
+  "H1 essential": 12041,
+  "at": [
+   1795546589,
+   1795546605
+  ],
+  "ms": 47.16552048921585,
+  "others cpus": 0.32,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n50000/r6.2/gph": {
+  "H0": 14769,
+  "H0 essential": 35231,
+  "H1": 987,
+  "H1 essential": 12041,
+  "at": [
+   1795548238,
+   1795548249
+  ],
+  "ms": 1349.5361916720867,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n50000/r6.2/jax-graph": {
+  "H0": 14769,
+  "H0 essential": 35230,
+  "H1": 987,
+  "H1 essential": 12041,
+  "at": [
+   1795547314,
+   1795547348
+  ],
+  "edges": 32017,
+  "ms": 129.55400720238686,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ },
+ "d50/n50000/r6.2/ripser++": {
+  "at": [
+   1795550268,
+   1795550435
+  ],
+  "others cpus": 0.32,
+  "status": "crashed (exit code -11)"
+ },
+ "d50/n50000/r6.2/torch-dense": {
+  "at": [
+   1795547996,
+   1795548006
+  ],
+  "others cpus": 0.18,
+  "status": "skipped: the dense route forms the n x n distance matrix (n <= 20000 here)"
+ },
+ "d50/n50000/r6.2/torch-graph": {
+  "H0": 14769,
+  "H0 essential": 35230,
+  "H1": 987,
+  "H1 essential": 12041,
+  "at": [
+   1795546826,
+   1795546837
+  ],
+  "edges": 32017,
+  "ms": 55.976804345846176,
+  "others cpus": 0.27,
+  "runs": 3,
+  "status": "ok"
+ }
+}

@@ -1,0 +1,558 @@
+{
+ "CIFAR-10 grey, 256 images of 32 x 32, H0": {
+  "bars": 11724,
+  "jax bars": 11724,
+  "jax compiled ms": 2.69,
+  "torch ms": 14.54
+ },
+ "CIFAR-10 grey, 256 images of 32 x 32, H1": {
+  "bars": 14190,
+  "jax bars": 14190,
+  "jax compiled ms": 2.1,
+  "torch ms": 16.33
+ },
+ "CIFAR-10 pixels, 128 batches of 64, H0": {
+  "Boruvka stop check": {
+   "always (default)": 2.91,
+   "never": 4.36,
+   "same pairs": true
+  },
+  "bars": 8064,
+  "jax bars": 8064,
+  "jax compiled bars": 8064,
+  "jax compiled ms": 0.94,
+  "jax compiled overflow": false,
+  "jax eager ms": 0.94,
+  "torch ms": 3.38
+ },
+ "CIFAR-10 pixels, 128 batches of 64, H1": {
+  "bars": 1260,
+  "births per cloud": 20,
+  "dense H1 algebra": {
+   "packed bits": 9.7,
+   "rows modulo the dead": 25.3,
+   "same pairs": true
+  },
+  "jax bars": 1260,
+  "jax compiled bars": 1260,
+  "jax compiled ms": 2.36,
+  "jax compiled overflow": false,
+  "jax eager ms": 3.38,
+  "torch ms": 10.98
+ },
+ "CIFAR-10 pixels, 128 batches of 64, H2": {
+  "bars": 125,
+  "jax bars": 125,
+  "jax compiled bars": 125,
+  "jax compiled ms": 15.57,
+  "jax compiled overflow": false,
+  "jax eager ms": 29.44,
+  "torch ms": 20.47
+ },
+ "CIFAR-10 pixels, 64 batches of 128, H0": {
+  "Boruvka stop check": {
+   "always (default)": 2.94,
+   "never": 5.12,
+   "same pairs": true
+  },
+  "bars": 8128,
+  "jax bars": 8128,
+  "jax compiled bars": 8128,
+  "jax compiled ms": 1.14,
+  "jax compiled overflow": false,
+  "jax eager ms": 1.14,
+  "torch ms": 4.82
+ },
+ "CIFAR-10 pixels, 64 batches of 128, H1": {
+  "bars": 1421,
+  "births per cloud": 37,
+  "dense H1 algebra": {
+   "packed bits": 16.8,
+   "rows modulo the dead": 38.15,
+   "same pairs": true
+  },
+  "jax bars": 1421,
+  "jax compiled bars": 1421,
+  "jax compiled ms": 3.15,
+  "jax compiled overflow": false,
+  "jax eager ms": 4.16,
+  "torch ms": 16.99
+ },
+ "CIFAR-10 pixels, one cloud of 1024, H0": {
+  "Boruvka stop check": {
+   "always (default)": 2.97,
+   "never": 7.57,
+   "same pairs": true
+  },
+  "bars": 1023,
+  "jax bars": 1023,
+  "jax compiled bars": 1023,
+  "jax compiled ms": 0.95,
+  "jax compiled overflow": false,
+  "jax eager ms": 0.96,
+  "torch ms": 4.06
+ },
+ "CIFAR-10 pixels, one cloud of 1024, H1": {
+  "bars": 197,
+  "births per cloud": 194,
+  "dense H1 algebra": {
+   "packed bits": 23.17,
+   "rows modulo the dead": 43.11,
+   "same pairs": true
+  },
+  "jax bars": 197,
+  "jax compiled bars": 197,
+  "jax compiled ms": 6.63,
+  "jax compiled overflow": false,
+  "jax eager ms": 7.38,
+  "torch ms": 23.67
+ },
+ "CIFAR-10 pixels, one cloud of 1024, H2": {
+  "H2 early stop": {
+   "early": 199.66,
+   "same pairs": true,
+   "whole": 190.25
+  },
+  "bars": 25,
+  "jax bars": 25,
+  "jax eager ms": 287.3,
+  "torch ms": 200.0
+ },
+ "CIFAR-10 pixels, one cloud of 1024, graph routes": {
+  "clique algebra": {
+   "packed bits": 17.43,
+   "rows modulo the dead": 28.69,
+   "same pairs": true
+  },
+  "edges per point": 25.3,
+  "radius": 12.4896,
+  "sparse Rips edges per point, eps 0.5": [
+   511.5,
+   511.5
+  ]
+ },
+ "CIFAR-10 pixels, one cloud of 4096, H0": {
+  "Boruvka stop check": {
+   "always (default)": 3.59,
+   "never": 9.32,
+   "same pairs": true
+  },
+  "bars": 4095,
+  "jax bars": 4095,
+  "jax eager ms": 3.65,
+  "torch ms": 7.11
+ },
+ "CIFAR-10 pixels, one cloud of 4096, H1": {
+  "bars": 868,
+  "births per cloud": 872,
+  "dense H1 algebra": {
+   "packed bits": 627.27,
+   "rows modulo the dead": 650.99,
+   "same pairs": true
+  },
+  "jax bars": 868,
+  "jax eager ms": 358.74,
+  "torch ms": 632.61
+ },
+ "CIFAR-10 pixels, one cloud of 4096, graph routes": {
+  "clique algebra": {
+   "packed bits": 52.03,
+   "rows modulo the dead": 69.84,
+   "same pairs": true
+  },
+  "edges per point": 56.2,
+  "radius": 11.566,
+  "sparse Rips edges per point, eps 0.5": [
+   2047.1,
+   2047.5
+  ]
+ },
+ "MNIST activations, 128 batches of 64, H0": {
+  "Boruvka stop check": {
+   "always (default)": 3.62,
+   "never": 4.38,
+   "same pairs": true
+  },
+  "bars": 8064,
+  "jax bars": 8064,
+  "jax compiled bars": 8064,
+  "jax compiled ms": 0.66,
+  "jax compiled overflow": false,
+  "jax eager ms": 0.83,
+  "torch ms": 2.26
+ },
+ "MNIST activations, 128 batches of 64, H1": {
+  "bars": 1717,
+  "births per cloud": 22,
+  "dense H1 algebra": {
+   "packed bits": 10.25,
+   "rows modulo the dead": 28.92,
+   "same pairs": true
+  },
+  "jax bars": 1717,
+  "jax compiled bars": 1717,
+  "jax compiled ms": 2.4,
+  "jax compiled overflow": false,
+  "jax eager ms": 3.49,
+  "torch ms": 11.25
+ },
+ "MNIST activations, 128 batches of 64, H2": {
+  "bars": 265,
+  "jax bars": 265,
+  "jax compiled bars": 265,
+  "jax compiled ms": 16.56,
+  "jax compiled overflow": false,
+  "jax eager ms": 30.74,
+  "torch ms": 24.54
+ },
+ "MNIST activations, 64 batches of 128, H0": {
+  "Boruvka stop check": {
+   "always (default)": 4.39,
+   "never": 5.17,
+   "same pairs": true
+  },
+  "bars": 8128,
+  "jax bars": 8128,
+  "jax compiled bars": 8128,
+  "jax compiled ms": 0.75,
+  "jax compiled overflow": false,
+  "jax eager ms": 0.84,
+  "torch ms": 5.45
+ },
+ "MNIST activations, 64 batches of 128, H1": {
+  "bars": 2103,
+  "births per cloud": 45,
+  "dense H1 algebra": {
+   "packed bits": 17.79,
+   "rows modulo the dead": 46.26,
+   "same pairs": true
+  },
+  "jax bars": 2103,
+  "jax compiled bars": 2103,
+  "jax compiled ms": 3.73,
+  "jax compiled overflow": false,
+  "jax eager ms": 4.77,
+  "torch ms": 18.51
+ },
+ "MNIST activations, one cloud of 1024, H0": {
+  "Boruvka stop check": {
+   "always (default)": 4.5,
+   "never": 7.63,
+   "same pairs": true
+  },
+  "bars": 1023,
+  "jax bars": 1023,
+  "jax compiled bars": 1023,
+  "jax compiled ms": 0.76,
+  "jax compiled overflow": false,
+  "jax eager ms": 0.89,
+  "torch ms": 5.67
+ },
+ "MNIST activations, one cloud of 1024, H1": {
+  "bars": 529,
+  "births per cloud": 527,
+  "dense H1 algebra": {
+   "packed bits": 21.23,
+   "rows modulo the dead": 45.58,
+   "same pairs": true
+  },
+  "jax bars": 529,
+  "jax compiled bars": 529,
+  "jax compiled ms": 3.81,
+  "jax compiled overflow": false,
+  "jax eager ms": 4.76,
+  "torch ms": 22.49
+ },
+ "MNIST activations, one cloud of 1024, H2": {
+  "H2 early stop": {
+   "early": 423.56,
+   "same pairs": true,
+   "whole": 466.52
+  },
+  "bars": 138,
+  "jax bars": 138,
+  "jax eager ms": 504.52,
+  "torch ms": 425.68
+ },
+ "MNIST activations, one cloud of 1024, graph routes": {
+  "clique algebra": {
+   "packed bits": 15.23,
+   "rows modulo the dead": 29.9,
+   "same pairs": true
+  },
+  "edges per point": 13.8,
+  "radius": 3.0911,
+  "sparse Rips edges per point, eps 0.5": [
+   171.7,
+   511.5
+  ]
+ },
+ "MNIST activations, one cloud of 4096, H0": {
+  "Boruvka stop check": {
+   "always (default)": 6.32,
+   "never": 9.34,
+   "same pairs": true
+  },
+  "bars": 4095,
+  "jax bars": 4095,
+  "jax eager ms": 1.88,
+  "torch ms": 7.79
+ },
+ "MNIST activations, one cloud of 4096, H1": {
+  "bars": 2841,
+  "births per cloud": 2828,
+  "dense H1 algebra": {
+   "packed bits": 68.84,
+   "rows modulo the dead": 95.67,
+   "same pairs": true
+  },
+  "jax bars": 2841,
+  "jax eager ms": 59.32,
+  "torch ms": 71.14
+ },
+ "MNIST activations, one cloud of 4096, graph routes": {
+  "clique algebra": {
+   "packed bits": 27.15,
+   "rows modulo the dead": 44.94,
+   "same pairs": true
+  },
+  "edges per point": 20.7,
+  "radius": 2.23,
+  "sparse Rips edges per point, eps 0.5": [
+   409.7,
+   2047.5
+  ]
+ },
+ "MNIST activations, one cloud of 8192, H0": {
+  "Boruvka stop check": {
+   "always (default)": 13.34,
+   "never": 20.78,
+   "same pairs": true
+  },
+  "bars": 8191,
+  "jax": "RuntimeError: not run: compile time (measured on commit ceb7c36, benchmarks/results/real_ceb7c36.json)",
+  "torch ms": 16.74
+ },
+ "MNIST activations, one cloud of 8192, H1": {
+  "bars": 6584,
+  "births per cloud": 6559,
+  "dense H1 algebra": {
+   "packed bits": 466.43,
+   "rows modulo the dead": 438.75,
+   "same pairs": true
+  },
+  "jax": "RuntimeError: not run: compile time (measured on commit ceb7c36, benchmarks/results/real_ceb7c36.json)",
+  "torch ms": 467.22
+ },
+ "MNIST activations, one cloud of 8192, graph routes": {
+  "clique algebra": {
+   "packed bits": 55.3,
+   "rows modulo the dead": 70.25,
+   "same pairs": true
+  },
+  "edges per point": 25.1,
+  "radius": 1.9474,
+  "sparse Rips edges per point, eps 0.5": [
+   384.9,
+   2047.5
+  ]
+ },
+ "MNIST digits, 256 images of 28 x 28, H0": {
+  "bars": 126,
+  "jax bars": 126,
+  "jax compiled ms": 2.14,
+  "torch ms": 14.6
+ },
+ "MNIST digits, 256 images of 28 x 28, H1": {
+  "bars": 2262,
+  "jax bars": 2262,
+  "jax compiled ms": 1.93,
+  "torch ms": 14.82
+ },
+ "MedMNIST nodulemnist3d, 64 of 28^3, H0": {
+  "bars": 23854,
+  "cripser bars": 23854,
+  "cripser ms": 258.7,
+  "cripser others cpus": 0.01,
+  "jax bars": 23854,
+  "jax compiled ms": 41.89,
+  "torch ms": 130.18
+ },
+ "MedMNIST nodulemnist3d, 64 of 28^3, H1": {
+  "bars": 68986,
+  "cripser bars": 68986,
+  "cripser ms": 889.3,
+  "cripser others cpus": 0.4,
+  "jax bars": 68986,
+  "jax bounds": {
+   "max_generators": 7168,
+   "max_pairs": 2912,
+   "max_rows": 98304
+  },
+  "jax compiled ms": 1268.2,
+  "jax overflow": false,
+  "segment": {
+   "2^15": 773.98,
+   "2^18 (default)": 455.18,
+   "same pairs": true
+  },
+  "torch ms": 454.15
+ },
+ "MedMNIST nodulemnist3d, 64 of 28^3, H2": {
+  "bars": 35399,
+  "cripser bars": 35399,
+  "cripser ms": 1050.9,
+  "cripser others cpus": 0.4,
+  "jax bars": 35399,
+  "jax compiled ms": 14.6,
+  "torch ms": 50.74
+ },
+ "MedMNIST organmnist3d, 64 of 28^3, H0": {
+  "bars": 26580,
+  "cripser bars": 26580,
+  "cripser ms": 254.0,
+  "cripser others cpus": 0.02,
+  "jax bars": 26580,
+  "jax compiled ms": 42.09,
+  "torch ms": 130.38
+ },
+ "MedMNIST organmnist3d, 64 of 28^3, H1": {
+  "bars": 104587,
+  "cripser bars": 104587,
+  "cripser ms": 919.8,
+  "cripser others cpus": 0.03,
+  "jax bars": 104587,
+  "jax bounds": {
+   "max_generators": 7168,
+   "max_pairs": 2944,
+   "max_rows": 98304
+  },
+  "jax compiled ms": 995.55,
+  "jax overflow": false,
+  "segment": {
+   "2^15": 967.75,
+   "2^18 (default)": 482.6,
+   "same pairs": true
+  },
+  "torch ms": 483.49
+ },
+ "MedMNIST organmnist3d, 64 of 28^3, H2": {
+  "bars": 67975,
+  "cripser bars": 67975,
+  "cripser ms": 1077.7,
+  "cripser others cpus": 0.07,
+  "jax bars": 67975,
+  "jax compiled ms": 14.73,
+  "torch ms": 50.78
+ },
+ "Tiny-ImageNet grey, 64 images of 64 x 64, H0": {
+  "bars": 17584,
+  "jax bars": 17584,
+  "jax compiled ms": 3.38,
+  "torch ms": 17.9
+ },
+ "Tiny-ImageNet grey, 64 images of 64 x 64, H1": {
+  "bars": 26664,
+  "jax bars": 26664,
+  "jax compiled ms": 3.02,
+  "torch ms": 20.14
+ },
+ "video clips, 16 of 17 x 64 x 64, H0": {
+  "bars": 5454,
+  "cripser bars": 5454,
+  "cripser ms": 188.8,
+  "cripser others cpus": 0,
+  "jax bars": 5454,
+  "jax compiled ms": 46.25,
+  "torch ms": 123.84
+ },
+ "video clips, 16 of 17 x 64 x 64, H1": {
+  "bars": 8257,
+  "cripser bars": 8257,
+  "cripser ms": 460.3,
+  "cripser others cpus": 0.83,
+  "segment": {
+   "2^15": 412.19,
+   "2^18 (default)": 412.32,
+   "same pairs": true
+  },
+  "torch ms": 411.87
+ },
+ "video clips, 16 of 17 x 64 x 64, H2": {
+  "bars": 3460,
+  "cripser bars": 3460,
+  "cripser ms": 563.7,
+  "cripser others cpus": 0.05,
+  "jax bars": 3460,
+  "jax compiled ms": 13.82,
+  "torch ms": 46.59
+ },
+ "video clips, 4 of 17 x 128 x 128, H0": {
+  "bars": 1844,
+  "cripser bars": 1844,
+  "cripser ms": 202.0,
+  "cripser others cpus": 0.06,
+  "jax bars": 1844,
+  "jax compiled ms": 52.16,
+  "torch ms": 150.25
+ },
+ "video clips, 4 of 17 x 128 x 128, H1": {
+  "bars": 745,
+  "cripser bars": 745,
+  "cripser ms": 418.5,
+  "cripser others cpus": 0.3,
+  "segment": {
+   "2^15": 376.82,
+   "2^18 (default)": 376.51,
+   "same pairs": true
+  },
+  "torch ms": 377.14
+ },
+ "video clips, 4 of 17 x 128 x 128, H2": {
+  "bars": 298,
+  "cripser bars": 298,
+  "cripser ms": 529.5,
+  "cripser others cpus": 0.01,
+  "jax bars": 298,
+  "jax compiled ms": 15.8,
+  "torch ms": 53.16
+ },
+ "video clips, 64 of 16 x 32 x 32, H0": {
+  "bars": 11440,
+  "cripser bars": 11440,
+  "cripser ms": 181.4,
+  "cripser others cpus": 0.05,
+  "jax bars": 11440,
+  "jax compiled ms": 29.1,
+  "torch ms": 90.88
+ },
+ "video clips, 64 of 16 x 32 x 32, H1": {
+  "bars": 30608,
+  "cripser bars": 30608,
+  "cripser ms": 479.0,
+  "cripser others cpus": 0.49,
+  "jax bars": 30608,
+  "jax bounds": {
+   "max_generators": 2560,
+   "max_pairs": 960,
+   "max_rows": 57344
+  },
+  "jax compiled ms": 280.29,
+  "jax overflow": false,
+  "segment": {
+   "2^15": 488.59,
+   "2^18 (default)": 351.5,
+   "same pairs": true
+  },
+  "torch ms": 351.66
+ },
+ "video clips, 64 of 16 x 32 x 32, H2": {
+  "bars": 15575,
+  "cripser bars": 15575,
+  "cripser ms": 582.4,
+  "cripser others cpus": 0.71,
+  "jax bars": 15575,
+  "jax compiled ms": 11.31,
+  "torch ms": 39.59
+ }
+}

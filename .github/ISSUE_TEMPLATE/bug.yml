@@ -1,0 +1,25 @@
+name: Bug or numerical discrepancy
+description: Report an exception, incorrect endpoint, loss or gradient.
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Environment and execution path
+      description: Include the version or commit, Python, OS, framework, accelerator, driver, precision and kernel setting.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal reproducer
+      description: Use synthetic data. Include the shape, seed and full error. Remove private paths, tokens and training data.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+      description: Include reference values or gradients, ties, thresholds and tolerances if relevant.
+    validations:
+      required: true
