@@ -37,7 +37,7 @@ would not fit (`_f2.packed_fits`), as a row of its set coordinates modulo the cl
 '''
 import torch
 
-from . import _compiled, _tuning
+from . import _compiled, _npu, _tuning
 from ._f2 import Alive, Packed, packed_fits
 from .mst import mst_edges
 
@@ -90,7 +90,7 @@ def rips_h1_pairs(D: torch.Tensor, components: bool = True, threshold: float | N
     # when one of the 16 nearest vertices of one of its ends is in its lune, and the edges that
     # pass this are tested on all vertices.
     # The tree is taken from the ranks, so that equal distances are ordered in it as in R
-    mst = mst_edges(R.double())                                    # float32 is exact only up to 2^24 ranks
+    mst = mst_edges(R if dev.type == "npu" else R.double())                                    # float32 is exact only up to 2^24 ranks
     tree = torch.zeros((B, m + 1), dtype=torch.bool, device=dev)
     tree[bar, R[bar, mst[..., 0], mst[..., 1]]] = True
     near = (R + torch.eye(n, dtype=R.dtype, device=dev) * (n * n)).topk(min(_tuning.NEAREST, n - 1), largest=False)
@@ -123,7 +123,10 @@ def rips_h1_pairs(D: torch.Tensor, components: bool = True, threshold: float | N
     def lune_ranks(b, e):
         return torch.maximum(R[b, eu[b, e]], R[b, ev[b, e]])
 
-    if components:
+    # Ascend MinDim accepts float32 and int64 but not int32.
+    rank_dtype = torch.float32 if m <= 2**24 else torch.int64
+    npu_lunes = 3 <= n <= 1024 and _npu.available(dev)
+    if components and not npu_lunes:
         # First test of the rule of step 2, on the 16 nearest vertices x < w of every vertex w
         # instead of all x: it drops about 99% of the candidates before they are stored
         near = R.masked_fill(torch.ones((n, n), dtype=torch.bool, device=dev).triu(), n * n).topk(min(_tuning.NEAREST, n), largest=False)
@@ -137,10 +140,11 @@ def rips_h1_pairs(D: torch.Tensor, components: bool = True, threshold: float | N
                                     & (R[c[:, None], ev[c, k][:, None], y] < rank)).any(dim=1)
         return out
 
-    nearest_rank, nearest = torch.sort(R, dim=2)                   # the vertices by distance from every vertex (itself first)
-    # place is read by single lookups, so int32 (4 bytes less per entry); nearest is an index of
-    # every table block and stays int64 (int32 indices cost a conversion per use: 8192 points 3.0 -> 3.2 s)
-    place = torch.empty_like(nearest, dtype=torch.int32).scatter_(2, nearest, torch.arange(n, dtype=torch.int32, device=dev).expand(B, n, n))
+    if not npu_lunes:
+        nearest_rank, nearest = torch.sort(R, dim=2)                   # the vertices by distance from every vertex (itself first)
+        # place is read by single lookups, so int32 (4 bytes less per entry); nearest is an index of
+        # every table block and stays int64 (int32 indices cost a conversion per use: 8192 points 3.0 -> 3.2 s)
+        place = torch.empty_like(nearest, dtype=torch.int32).scatter_(2, nearest, torch.arange(n, dtype=torch.int32, device=dev).expand(B, n, n))
 
     # The deaths usually end long before the last edge. So the steps 1 to 3 advance through the
     # ranks in segments and stop when every birth of every cloud has its death (as proposed by
@@ -170,6 +174,9 @@ def rips_h1_pairs(D: torch.Tensor, components: bool = True, threshold: float | N
                     keep = _compiled.lune_keep(R, nearest, nearest_rank, place, eu, ev, b, k, x, w[b, k - lo])
                     b, k, x = b[keep], k[keep], x[keep]
                 sb.append(b), sr.append(k), sw.append(x)
+        elif npu_lunes:
+            small, w, (b, k, x) = _npu.lunes(R, eu, ev, lo, hi, count, done)
+            best, w1, sb, sr, sw = [small], [w], [b], [k], [x]
         else:
             # ranks per block of the table: larger blocks are fewer operations, which is the cost
             # on CUDA (8192 points: 12 -> 7 s), and are slower on the CPU
@@ -192,13 +199,13 @@ def rips_h1_pairs(D: torch.Tensor, components: bool = True, threshold: float | N
                 live = (e + 1 <= count[:, None]) & ~done[:, None]
                 if 2 * width > n:
                     X = lune_ranks(bar, e)
-                    small, w = X.min(dim=2)
+                    small, w = (X.to(rank_dtype) if dev.type == "npu" else X).min(dim=2)
                     # witnesses that give a generator: w in the lune of uv, not joined to w0 by an edge shorter than uv
                     b, k, x = torch.nonzero((X < rank) & (R[bar, w] >= rank) & live[:, :, None], as_tuple=True)
                 else:
                     W = nearest[:, :, :width][bar, a]                  # (B, block, width) vertices
                     X = torch.maximum(nearest_rank[:, :, :width][bar, a], R[bar[:, :, None], o[:, :, None], W])
-                    small, w = X.min(dim=2)
+                    small, w = (X.to(rank_dtype) if dev.type == "npu" else X).min(dim=2)
                     w = W.gather(2, w[:, :, None])[:, :, 0]
                     b, k, x = torch.nonzero((X < rank) & (R[bar[:, :, None], w[:, :, None], W] >= rank) & live[:, :, None], as_tuple=True)
                     x = W[b, k, x]

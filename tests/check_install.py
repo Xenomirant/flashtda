@@ -12,6 +12,8 @@ assert Path(flashtda.__file__).resolve().is_relative_to(Path(sys.prefix).resolve
 assert flashtda.__version__ == metadata.version("flashtda")
 assert root.joinpath("lower_stars.npz").is_file() and root.joinpath("py.typed").is_file()
 assert all(root.joinpath("cuda", name).is_file() for name in ("h1_counts.cu", "h1_counts_ffi.cc", "h2_counts.cu", "h2_counts_ffi.cc"))
+for source in ("_npu.py", "_npu_kernels.py"):
+    assert root.joinpath("torch", source).is_file()
 backends = set(sys.argv[1].split(","))
 assert backends == {b for b in ("torch", "jax") if importlib.util.find_spec(b)}
 print(flashtda.__file__, {b: metadata.version(b) for b in backends})

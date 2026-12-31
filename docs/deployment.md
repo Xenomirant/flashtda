@@ -10,6 +10,7 @@ If FlashTDA only regularizes training, **the deployed model needs no FlashTDA in
 | Linux x86-64, CPU | Installed package checks on Python 3.12–3.15. Both frameworks passed FP32 inference checks on Python 3.12–3.15. |
 | Windows x86-64 | Both frameworks passed installed-wheel CPU inference on Python 3.12. PyTorch has an NVIDIA driver loader for Windows. Windows CUDA remains unverified. No Windows JAX CUDA wheel. |
 | macOS, Apple Silicon | Both frameworks passed installed-wheel CPU inference on Python 3.12. PyTorch MPS has a separate probe and remains unverified. No custom Metal kernels. |
+| Linux ARM64, Ascend 910C (Atlas A3) | PyTorch Vietoris–Rips kernels compiled on first use. See [Ascend setup and hardware results](ascend.md). |
 | Linux ARM64 | Both frameworks passed installed-wheel CPU inference on Python 3.12. CUDA hardware has not been tested. The JAX binaries in this preview are x86-64 only. |
 | AMD ROCm | Outside the scope of this preview. No HIP kernels or AMD hardware validation. |
 | WSL2, Intel Macs, Intel GPUs, TPUs and embedded GPUs | Unverified. This distribution includes no dedicated accelerator binaries for these environments. |

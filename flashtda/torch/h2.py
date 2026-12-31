@@ -45,6 +45,8 @@ def _forests(G: torch.Tensor, lune: torch.Tensor):
     '''
     n = lune.shape[-1]
     dtype = torch.uint8 if n < 255 else torch.int16
+    if G.device.type == "npu":                                      # MinDim does not accept the narrow integer dtypes
+        dtype = torch.int64
     label = torch.where(lune, torch.arange(n, device=G.device), n).to(dtype)
     parent = torch.zeros_like(label)
     while True:
@@ -270,7 +272,7 @@ def _h2_pairs(D: torch.Tensor, threshold: float | None = None, limit: torch.Tens
         # reduction by the triangles before it
         present = r <= count[:, None]                              # (B, m)
         empty = ~lune.any(dim=2) & present
-        mst = mst_edges(R.double())
+        mst = mst_edges(R if dev.type == "npu" else R.double())
         tree = torch.zeros((B, n * (n - 1) // 2 + 1), dtype=torch.bool, device=dev)
         tree[bar, R[bar, mst[..., 0], mst[..., 1]].long()] = True
         eb, er = torch.nonzero(empty & ~tree[:, 1:m + 1], as_tuple=True)

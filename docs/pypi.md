@@ -16,7 +16,8 @@ Choose the extra for your framework. For GPU training, start with a CUDA-enabled
 python -m pip install "flashtda[torch]"
 ```
 
-The wheel includes precompiled PyTorch CUDA kernels.
+The wheel includes precompiled PyTorch CUDA kernels and PyTorch kernel sources for Ascend.
+For NPU setup and measured coverage, see the [Ascend guide](https://github.com/Xenomirant/flashtda/blob/main/docs/ascend.md).
 
 **JAX**
 

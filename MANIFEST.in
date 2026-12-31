@@ -1,0 +1,3 @@
+include docs/ascend.md
+include benchmarks/bench_npu.py
+include benchmarks/results/ascend-910c.json

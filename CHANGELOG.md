@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added PyTorch Vietoris–Rips kernels for Ascend with Triton-Ascend. The main wheel includes
+  the kernel sources for just-in-time compilation. See the [Ascend installation and benchmarks](docs/ascend.md).
+
 ## 0.1.0 · 2026-12-31
 
 - Added `geometry.h1_loss` and `geometry.h2_loss` for PyTorch and JAX, with BF16 inputs, a frozen reference,
