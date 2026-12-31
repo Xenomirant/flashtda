@@ -5,8 +5,7 @@
 <h1 align="center">FlashTDA</h1>
 
 <p align="center">
-  Preserve the geometry of embeddings during training.<br>
-  GPU-accelerated topological losses for PyTorch and JAX, with BF16 support.
+  A kernel library for batched differentiable topology in PyTorch and JAX
 </p>
 
 <p align="center">
@@ -15,22 +14,18 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
 </p>
 
-A teacher model might represent each token with 768 features and a student with just 128.
-FlashTDA lets the student learn how the tokens are arranged in the teacher’s embedding space.
-It uses persistent homology to find the distances at which loops or cavities appear and disappear,
-then penalizes changes in those distances.
+**FlashTDA** provides GPU kernels for learning and preserving structure in latent spaces.
+PyTorch and JAX share the same API for differentiable persistence barcodes and topological losses.
+Inspect how embeddings change across layers, build your own loss from barcode intervals,
+or add a geometry-preserving regularizer to a BF16 training loop.
 
-## Applications
+## Why FlashTDA?
 
-- **Distill a model** while preserving relationships between tokens or image patches.
-- **Compress embeddings** with a projection that preserves the shape of a point cloud.
-- **Analyze a network** by comparing [persistence diagrams](docs/api-guide.md) across layers.
-- **Study spatial data** by measuring connected components and holes in images and volumes.
-
-## Performance
+FlashTDA processes thousands of point clouds in parallel. Its CUDA loss kernels count the edges
+that create and fill loops or cavities, avoiding the cost of building a full barcode for every cloud.
 
 <!-- highlight -->
-**Up to 99× faster in JAX and 60× in PyTorch** than [GUDHI CPU pairing](docs/library-comparison.md#gpu-comparison) on batches of 64-point clouds.
+On batches of 64-point clouds, the loop loss and gradient ran **up to 99× faster in JAX and 60× in PyTorch** than the same loss with [GUDHI CPU pairing](docs/library-comparison.md#gpu-comparison).
 
 <a href="docs/library-comparison.md#gpu-comparison">
 <picture>
@@ -40,10 +35,19 @@ then penalizes changes in those distances.
 </picture>
 </a>
 
-On an H100, the BF16 loop loss and gradient for 4,096 clouds took **7.15 ms in JAX** and **12.99 ms in PyTorch**, compared with 704.60 ms using GUDHI. [Full benchmark results](docs/library-comparison.md#gpu-comparison)
+On an NVIDIA H100, a batch of 4,096 BF16 clouds took **7.15 ms in JAX** and **12.99 ms in PyTorch**, compared with 704.60 ms using GUDHI. [Full benchmark results](docs/library-comparison.md#gpu-comparison)
 <!-- /highlight -->
 
-## Installation
+## Core features
+
+- **Batched persistence** returns barcodes for connected components (H0), loops (H1) and cavities (H2) from point clouds or distance matrices.
+- **[Topological losses](docs/endpoint-kernels.md)** help preserve geometry during distillation and compression, even when embedding dimensions differ.
+- **Mixed-precision training** uses FP32 distance calculations for BF16 inputs, with optional [CUDA Graph replay](docs/prepared.md) in PyTorch and JIT-compiled losses in JAX.
+- **[Graph and cubical kernels](docs/api-guide.md#modules)** extend persistence to attention maps, images and volumes. Betti matching supports topology-aware segmentation.
+
+## Getting started
+
+### Installation
 
 Install FlashTDA from [PyPI](https://pypi.org/project/flashtda/) for your framework.
 
@@ -54,23 +58,45 @@ For GPU training, start with a CUDA-enabled build of your framework. FlashTDA sh
 PyTorch kernels. For JAX on Linux x86-64, install the [matching CUDA add-on](docs/deployment.md#jax-cuda)
 from [GitHub Releases](https://github.com/Xenomirant/flashtda/releases/tag/v0.1.0).
 
-## Getting started
+### Compute barcodes
 
-Pass embeddings shaped `(groups, points, features)` with the same points in the same order.
-The specialized GPU kernels process groups in parallel, with 64 points per group for loops (H1)
-or 32 for cavities (H2).
+Both examples use PyTorch. For JAX, replace `flashtda.torch` with `flashtda.jax`.
 
-In a PyTorch training step, add the loop loss to your usual objective.
+Given point clouds `x` shaped `(batch, points, features)`, compute the total lifetime of loops in each cloud.
 
 ```python
-from flashtda.torch import geometry
+from flashtda.torch import bars
 
-topology = geometry.h1_loss(teacher, student)
-loss = task_loss + weight * topology
-loss.backward()
+intervals, valid = bars.persistence(x, dim=1)
+birth, death = intervals[..., 0], intervals[..., 1]
+total = ((death - birth) * valid).sum(axis=-1)
 ```
 
-The topological loss sends gradients only to the student. When you use it for training alone,
-you can deploy the model without FlashTDA.
+Each valid interval holds a birth and death distance. The mask excludes padding, so each cloud
+can have a different number of bars. Gradients flow through the interval values. For barcodes inside
+`jax.jit`, use the [static API](docs/api-guide.md#jax-diagrams-inside-jit).
+
+### Add a training loss
+
+Pass two batches with the same points in the same order. The specialized CUDA kernels use
+64 points per cloud for `h1_loss` and 32 for `h2_loss`. Only `features` receives gradients from this loss.
+
+```python
+from flashtda.torch.geometry import h1_loss
+
+loss = task_loss + weight * h1_loss(reference, features)
+```
 
 [PyTorch and JAX examples](docs/quick-start.md) · [API guide](docs/api-guide.md) · [Platform support](docs/deployment.md) · [Contributing](CONTRIBUTING.md)
+
+## Acknowledgements
+
+Our [persistence algorithms](docs/algorithms.md) build on [Ripser’s apparent pairs](https://github.com/Ripser/ripser),
+[reduced Vietoris–Rips filtrations](https://arxiv.org/abs/2307.16333) and [homology annotations](https://arxiv.org/abs/1107.3793).
+[RTD-AE](https://github.com/danchern97/RTD_AE) and [Betti Matching](https://github.com/nstucki/Betti-Matching-3D)
+provided reference implementations for the corresponding losses.
+
+We thank the maintainers of [GUDHI](https://github.com/GUDHI/gudhi-devel),
+[giotto-ph](https://github.com/giotto-ai/giotto-ph), [Ripser++](https://github.com/simonzhang00/ripser-plusplus)
+and [pytorch-topological](https://github.com/aidos-lab/pytorch-topological) for the tools we used to
+[check correctness and benchmark performance](docs/library-comparison.md).
