@@ -4,6 +4,8 @@ Median wall time in **milliseconds per batch**. Percentages compare FlashTDA wit
 
 ## CIFAR-10
 
+![H1 and H2 wall times for 512 groups](figures/library-wall.svg)
+
 | Loss | Groups | giotto-ph | GUDHI | torch-topological | FlashTDA PyTorch | FlashTDA JAX |
 |:--|--:|--:|--:|--:|--:|--:|
 | H1 | 128 | 26.63 | 24.70 | 30.95 | **1.13** (-95.4%) | **1.11** (-95.5%) |

@@ -41,12 +41,18 @@ python -m pip install "dist/flashtda-0.1.0-py3-none-any.whl[jax]"
 python -I tests/check_inference.py jax --device cpu
 ```
 
+## JAX CUDA
+
 For precompiled H1 and H2 endpoint losses on Linux x86-64, use the JAX add-on matching the installed `jaxlib` (0.12.2 or 0.12.0.1). The optional wheels require a compatible NVIDIA driver, GPU-enabled JAX, glibc with GLIBC_2.34 and libstdc++ with GLIBCXX_3.4.32. The test host used glibc 2.39. These are Linux wheels with host dependencies. They carry no manylinux compatibility claim.
+
+After installing the main wheel, install the add-on directly from GitHub.
 
 ```sh
 version=$(python -c 'import jaxlib; print(jaxlib.__version__)')
-python -m pip install "dist/flashtda_jax_cuda-0.1.0+jaxlib.${version}-py3-none-linux_x86_64.whl"
+python -m pip install "https://github.com/Xenomirant/flashtda/releases/download/v0.1.0/flashtda_jax_cuda-0.1.0%2Bjaxlib.${version}-py3-none-linux_x86_64.whl"
 ```
+
+If you already downloaded the assets, use `python -m pip install "dist/flashtda_jax_cuda-0.1.0+jaxlib.${version}-py3-none-linux_x86_64.whl"` instead.
 
 Install only the matching file. The two wheels are alternatives. For other compatible Linux JAX environments, use the main wheel and build once with `python -I -m flashtda.build_histogram` using nvcc and a C++17 compiler. Rebuild local kernels after changing GPU architecture, kernel sources or `jaxlib`. A matching local build takes precedence over the optional wheel. Restart the interpreter after installation.
 

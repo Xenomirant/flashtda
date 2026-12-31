@@ -76,6 +76,52 @@ def library_csv(cases):
     return "\n".join(lines)+"\n"
 
 
+def highlight(cases):
+    """Show the best measured H1 speedup over the fastest external pairing."""
+    times = cases["mnist", 1, 512]
+    peaks = {}
+    for backend in GPU:
+        peaks[backend] = max(min(t[m] for m in CPU) / t[backend]
+                             for (_, dim, _), t in cases.items() if dim == 1)
+        assert peaks[backend] == times["GUDHI"] / times[backend]
+    return (f"**Up to {peaks['JAX']:.0f}× faster in JAX and {peaks['PyTorch']:.0f}× faster in PyTorch** "
+            "for batched BF16 H1 loss and gradients compared with "
+            "[GUDHI CPU pairing](docs/library-comparison.md#mnist).\n\n"
+            f"[![BF16 H1 loss and gradient for 512 groups. GUDHI took {times['GUDHI']:.2f} ms, "
+            f"FlashTDA PyTorch {times['PyTorch']:.2f} ms and FlashTDA JAX {times['JAX']:.2f} ms.]"
+            "(docs/figures/h1-benchmark.svg)](docs/library-comparison.md#mnist)")
+
+
+def highlight_chart(cases):
+    times = cases["mnist", 1, 512]
+    scale = 415 / max(times.values())
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="860" height="244" viewBox="0 0 860 244" '
+        'font-family="DejaVu Sans,Arial,sans-serif" fill="#24292f" role="img">',
+        '<title>BF16 H1 loss and gradient on MNIST features, 512 groups</title>',
+        '<desc>Median wall time per batch. Percentages show time saved relative to GUDHI.</desc>',
+        '<rect width="100%" height="100%" fill="white"/>',
+        '<g font-size="17" font-weight="bold">',
+        '<text x="20" y="31">H1 loss + gradient · 512 groups</text>',
+        '<text x="728" y="31" text-anchor="end">Time</text>',
+        '<text x="838" y="31" text-anchor="end">vs GUDHI</text></g>',
+        '<path d="M20 45H840" stroke="#d0d7de"/>',
+    ]
+    for i, key in enumerate(sorted(times, key=times.get, reverse=True)):
+        y = 68 + i*38
+        label = f"FlashTDA ({key})" if key in GPU else key
+        color = "#245886" if key in GPU else "#929ca6"
+        parts.append(f'<g font-size="17" fill="{color if key in GPU else "#24292f"}">')
+        parts.append(f'<text x="20" y="{y+6}">{escape(label)}</text>')
+        parts.append(f'<rect x="205" y="{y-10}" width="{times[key]*scale:.3f}" height="20" fill="{color}"/>')
+        parts.append(f'<text x="728" y="{y+6}" text-anchor="end">{times[key]:.2f} ms</text>')
+        if key in GPU:
+            saved = 100 * (1 - times[key] / times["GUDHI"])
+            parts.append(f'<text x="838" y="{y+6}" text-anchor="end">−{saved:.1f}%</text>')
+        parts.append("</g>")
+    return "\n".join(parts+["</svg>", ""])
+
+
 def library_chart(cases):
     """Measured wall times, with the same zero and scale in both panels."""
     values = [cases["cifar10", dim, 512] for dim in (1, 2)]
@@ -118,7 +164,8 @@ def library_report(cases):
         "",
         "Median wall time in **milliseconds per batch**. Percentages compare FlashTDA with GUDHI, the fastest external route in every row. H1 uses 64 points per group and H2 uses 32.",
         "",
-        "## CIFAR-10", "", library_table(cases, "cifar10"), "",
+        "## CIFAR-10", "", "![H1 and H2 wall times for 512 groups](figures/library-wall.svg)", "",
+        library_table(cases, "cifar10"), "",
         "## MNIST", "", library_table(cases, "mnist"), "",
         "[All pairwise comparisons](../benchmarks/results/assessment/library-wall.csv) · [Raw times and numerical checks](../benchmarks/results/assessment/library-wall.json)",
         "",
@@ -276,6 +323,7 @@ def main():
     cases = feature_cases()
     wall = library_cases()
     plots = {
+        "figures/h1-benchmark.svg": highlight_chart(wall),
         "figures/library-wall.svg": library_chart(wall),
         "library-comparison.md": library_report(wall),
         "timings.md": report(cases),
@@ -283,11 +331,11 @@ def main():
         "figures/recovery-speedups.svg": recovery_chart(),
     }
     readme = ROOT / "README.md"
-    before, tables = readme.read_text(encoding="utf-8").split("<!-- timing-table -->")
-    _, after = tables.split("<!-- /timing-table -->")
+    before, section = readme.read_text(encoding="utf-8").split("<!-- highlight -->")
+    _, after = section.split("<!-- /highlight -->")
     outputs = {ROOT / "docs" / name: content for name, content in plots.items()}
     outputs[DATA / "library-wall.csv"] = library_csv(wall)
-    outputs[readme] = before+"<!-- timing-table -->\n"+library_table(wall, "cifar10")+"\n<!-- /timing-table -->"+after
+    outputs[readme] = before+"<!-- highlight -->\n"+highlight(wall)+"\n<!-- /highlight -->"+after
     for dest, content in outputs.items():
         if args.check:
             if dest.read_bytes() != content.encode():
