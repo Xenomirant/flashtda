@@ -1,78 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="462" viewBox="0 0 1080 462" font-family="DejaVu Sans,Arial,sans-serif" role="img">
-<title>BF16 feature loss and gradient</title><desc>Speedup over 12 giotto-ph CPU workers with GPU normalization and backward pass</desc>
-<rect x="0" y="0" width="1080" height="462" rx="16" fill="#0d192d"/>
-<text x="30" y="43" fill="#f1f5ff" font-size="28" font-weight="700" text-anchor="start">BF16 feature loss and gradient</text>
-<text x="30" y="76" fill="#b2c3dd" font-size="18" font-weight="400" text-anchor="start">Speedup over 12 giotto-ph CPU workers with GPU normalization and backward pass</text>
-<rect x="718" y="29" width="14" height="14" rx="3" fill="#59e1c1"/>
-<text x="740" y="42" fill="#f1f5ff" font-size="16" font-weight="400" text-anchor="start">PyTorch · CUDA Graph</text>
-<rect x="943" y="29" width="14" height="14" rx="3" fill="#aaa3ff"/>
-<text x="965" y="42" fill="#f1f5ff" font-size="16" font-weight="400" text-anchor="start">JAX · JIT</text>
-<text x="30" y="160" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H1   MNIST</text>
-<text x="30" y="230" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H1   CIFAR-10</text>
-<text x="30" y="300" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H2   MNIST</text>
-<rect x="26" y="259" width="1020" height="1" rx="0" fill="#304360"/>
-<text x="30" y="370" fill="#f1f5ff" font-size="18" font-weight="700" text-anchor="start">H2   CIFAR-10</text>
-<text x="186" y="111" fill="#f1f5ff" font-size="17" font-weight="700" text-anchor="start">16 groups</text>
-<rect x="186" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="186" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">0×</text>
-<rect x="243.833" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="243.833" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">10×</text>
-<rect x="301.667" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="301.667" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">20×</text>
-<rect x="359.5" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="359.5" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">30×</text>
-<rect x="417.333" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="417.333" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">40×</text>
-<rect x="475.167" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="475.167" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">50×</text>
-<rect x="533" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="533" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">60×</text>
-<rect x="186" y="134" width="63.4154" height="16" rx="3" fill="#59e1c1"/>
-<text x="257.415" y="148" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">11.0×</text>
-<rect x="186" y="157" width="68.6154" height="16" rx="3" fill="#aaa3ff"/>
-<text x="262.615" y="171" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">11.9×</text>
-<rect x="186" y="204" width="79.1" height="16" rx="3" fill="#59e1c1"/>
-<text x="273.1" y="218" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">13.7×</text>
-<rect x="186" y="227" width="82.6146" height="16" rx="3" fill="#aaa3ff"/>
-<text x="276.615" y="241" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">14.3×</text>
-<rect x="186" y="274" width="58.8548" height="16" rx="3" fill="#59e1c1"/>
-<text x="252.855" y="288" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">10.2×</text>
-<rect x="186" y="297" width="62.9742" height="16" rx="3" fill="#aaa3ff"/>
-<text x="256.974" y="311" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">10.9×</text>
-<rect x="186" y="344" width="56.8563" height="16" rx="3" fill="#59e1c1"/>
-<text x="250.856" y="358" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">9.8×</text>
-<rect x="186" y="367" width="70.8333" height="16" rx="3" fill="#aaa3ff"/>
-<text x="264.833" y="381" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">12.2×</text>
-<text x="621" y="111" fill="#f1f5ff" font-size="17" font-weight="700" text-anchor="start">128 groups</text>
-<rect x="621" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="621" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">0×</text>
-<rect x="678.833" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="678.833" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">10×</text>
-<rect x="736.667" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="736.667" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">20×</text>
-<rect x="794.5" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="794.5" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">30×</text>
-<rect x="852.333" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="852.333" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">40×</text>
-<rect x="910.167" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="910.167" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">50×</text>
-<rect x="968" y="122" width="1" height="274" rx="0" fill="#304360"/>
-<text x="968" y="420" fill="#b2c3dd" font-size="14" font-weight="400" text-anchor="middle">60×</text>
-<rect x="621" y="134" width="303.073" height="16" rx="3" fill="#59e1c1"/>
-<text x="932.073" y="148" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">52.4×</text>
-<rect x="621" y="157" width="298.039" height="16" rx="3" fill="#aaa3ff"/>
-<text x="927.039" y="171" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">51.5×</text>
-<rect x="621" y="204" width="199.54" height="16" rx="3" fill="#59e1c1"/>
-<text x="828.54" y="218" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">34.5×</text>
-<rect x="621" y="227" width="212.74" height="16" rx="3" fill="#aaa3ff"/>
-<text x="841.74" y="241" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">36.8×</text>
-<rect x="621" y="274" width="241.658" height="16" rx="3" fill="#59e1c1"/>
-<text x="870.658" y="288" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">41.8×</text>
-<rect x="621" y="297" width="240.287" height="16" rx="3" fill="#aaa3ff"/>
-<text x="869.287" y="311" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">41.5×</text>
-<rect x="621" y="344" width="205.592" height="16" rx="3" fill="#59e1c1"/>
-<text x="834.592" y="358" fill="#59e1c1" font-size="16" font-weight="700" text-anchor="start">35.5×</text>
-<rect x="621" y="367" width="212.822" height="16" rx="3" fill="#aaa3ff"/>
-<text x="841.822" y="381" fill="#aaa3ff" font-size="16" font-weight="700" text-anchor="start">36.8×</text>
-<text x="30" y="449" fill="#b2c3dd" font-size="15" font-weight="400" text-anchor="start">Shared NVIDIA H100   /   20 shuffled batches per case   /   Ratio of median times   /   Model step excluded</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" font-family="DejaVu Sans,Arial,sans-serif" fill="#222" role="img">
+<title>BF16 loss and gradient on H100 · 128 groups</title><desc>Speedup over giotto-ph (12 workers) on a shared NVIDIA H100.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="480" y="30" font-size="22" text-anchor="middle">BF16 loss and gradient on H100 · 128 groups</text>
+<text x="68" y="66" font-size="17" text-anchor="start">Speedup over giotto-ph (12 workers)</text>
+<rect x="602.00" y="52.00" width="16" height="14.00" fill="#245886"/>
+<text x="626" y="65" font-size="17" text-anchor="start">PyTorch CUDA Graph</text>
+<rect x="835.00" y="52.00" width="16" height="14.00" fill="#80b5dc"/>
+<text x="859" y="65" font-size="17" text-anchor="start">JAX JIT</text>
+<text x="56" y="332" font-size="16" text-anchor="end">0×</text>
+<rect x="68.00" y="326.00" width="870" height="1.00" fill="#777"/>
+<text x="56" y="292.333" font-size="16" text-anchor="end">10×</text>
+<rect x="68.00" y="286.33" width="870" height="1.00" fill="#ddd"/>
+<text x="56" y="252.667" font-size="16" text-anchor="end">20×</text>
+<rect x="68.00" y="246.67" width="870" height="1.00" fill="#ddd"/>
+<text x="56" y="213" font-size="16" text-anchor="end">30×</text>
+<rect x="68.00" y="207.00" width="870" height="1.00" fill="#ddd"/>
+<text x="56" y="173.333" font-size="16" text-anchor="end">40×</text>
+<rect x="68.00" y="167.33" width="870" height="1.00" fill="#ddd"/>
+<text x="56" y="133.667" font-size="16" text-anchor="end">50×</text>
+<rect x="68.00" y="127.67" width="870" height="1.00" fill="#ddd"/>
+<text x="56" y="94" font-size="16" text-anchor="end">60×</text>
+<rect x="68.00" y="88.00" width="870" height="1.00" fill="#ddd"/>
+<text x="176.75" y="357" font-size="17" text-anchor="middle">H1 · MNIST</text>
+<rect x="110.75" y="118.13" width="64" height="207.87" fill="#245886"/>
+<rect x="110.75" y="97.13" width="64" height="20.00" fill="white"/>
+<text x="142.75" y="111.129" font-size="16" text-anchor="middle">52.4</text>
+<rect x="178.75" y="121.58" width="64" height="204.42" fill="#80b5dc"/>
+<rect x="178.75" y="100.58" width="64" height="20.00" fill="white"/>
+<text x="210.75" y="114.582" font-size="16" text-anchor="middle">51.5</text>
+<text x="394.25" y="357" font-size="17" text-anchor="middle">H1 · CIFAR-10</text>
+<rect x="328.25" y="189.14" width="64" height="136.86" fill="#245886"/>
+<rect x="328.25" y="168.14" width="64" height="20.00" fill="white"/>
+<text x="360.25" y="182.14" font-size="16" text-anchor="middle">34.5</text>
+<rect x="396.25" y="180.09" width="64" height="145.91" fill="#80b5dc"/>
+<rect x="396.25" y="159.09" width="64" height="20.00" fill="white"/>
+<text x="428.25" y="173.086" font-size="16" text-anchor="middle">36.8</text>
+<text x="611.75" y="357" font-size="17" text-anchor="middle">H2 · MNIST</text>
+<rect x="545.75" y="160.25" width="64" height="165.75" fill="#245886"/>
+<rect x="545.75" y="139.25" width="64" height="20.00" fill="white"/>
+<text x="577.75" y="153.252" font-size="16" text-anchor="middle">41.8</text>
+<rect x="613.75" y="161.19" width="64" height="164.81" fill="#80b5dc"/>
+<rect x="613.75" y="140.19" width="64" height="20.00" fill="white"/>
+<text x="645.75" y="154.192" font-size="16" text-anchor="middle">41.5</text>
+<text x="829.25" y="357" font-size="17" text-anchor="middle">H2 · CIFAR-10</text>
+<rect x="763.25" y="184.99" width="64" height="141.01" fill="#245886"/>
+<rect x="763.25" y="163.99" width="64" height="20.00" fill="white"/>
+<text x="795.25" y="177.989" font-size="16" text-anchor="middle">35.5</text>
+<rect x="831.25" y="180.03" width="64" height="145.97" fill="#80b5dc"/>
+<rect x="831.25" y="159.03" width="64" height="20.00" fill="white"/>
+<text x="863.25" y="173.03" font-size="16" text-anchor="middle">36.8</text>
 </svg>

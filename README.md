@@ -4,9 +4,9 @@
 
 [**Download v0.1.0**](https://github.com/Xenomirant/flashtda/releases/tag/v0.1.0) · [Quick start](#quick-start) · [Performance](#performance) · [Deployment and inference](docs/deployment.md) · [API guide](docs/api-guide.md) · [Stress testing](docs/assessment.md) · [MIT license](LICENSE)
 
-[![At 128 groups, the BF16 loss and gradient took 0.65–0.89 ms with PyTorch CUDA Graphs or JAX JIT versus 29.33–34.09 ms with 12 giotto-ph workers. This saved 97.1–98.1% of wall time on shared H100s.](docs/figures/overview.svg)](docs/timings.md#128-groups)
+On shared NVIDIA H100s, the BF16 feature loss and gradient took **0.65–0.89 ms** for 128 groups with PyTorch CUDA Graphs or JAX JIT, down from **29.33–34.09 ms** with 12 giotto-ph workers. That saved **97.1–98.1%** of wall time for this operation. The rest of the training step is excluded.
 
-**At 16 groups**, the same comparison gave **9.8–14.3×** with CUDA Graphs or JAX JIT and **3.6–3.8×** with eager PyTorch. These are feature-loss timings. The rest of the model step is excluded. [Compare wall times by batch size](docs/timings.md) · [See the training study](docs/promotion.md#training-and-refresh)
+[![BF16 loss and gradient speedups over giotto-ph for H1 and H2 on MNIST and CIFAR-10. PyTorch CUDA Graphs reached 34.5–52.4× and JAX JIT reached 36.8–51.5×.](docs/figures/feature-speedups.svg)](docs/timings.md#128-groups)
 
 ## What the loss measures
 
@@ -110,9 +110,7 @@ For **16 groups of 64 examples** from an MNIST classifier, the H1 loss and stude
 
 Each time is the median of 20 synchronized batches after warmup. Both paths used GPU normalization and a GPU backward pass. The baseline used 12 persistent giotto-ph workers and includes transfers for pairing. Throughput gain measures the increase in batches per second for the loss and gradient. Ratios use unrounded times.
 
-### How does it scale?
-
-[![Speedups over giotto-ph at 16 and 128 groups, by dataset and loss, for PyTorch CUDA Graphs and JAX JIT.](docs/figures/feature-speedups.svg)](docs/timings.md)
+At 16 groups across both datasets and losses, speedups ranged from **9.8–14.3×** with CUDA Graphs or JAX JIT and **3.6–3.8×** with eager PyTorch.
 
 [8 groups](docs/timings.md#8-groups) · [16 groups](docs/timings.md#16-groups) · [128 groups](docs/timings.md#128-groups) · [Overflow stress test](docs/timings.md#overflow-stress-test)
 
